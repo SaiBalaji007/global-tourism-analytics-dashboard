@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# next.js build files
+.next/
+out/
+
+# environment variables
+.env*.local
+
+# vercel
+.vercel
+
+# v0 runtime files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+
+# misc
+.DS_Store

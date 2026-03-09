@@ -1,0 +1,6013 @@
+Country,Country_Code,Month,Type,Temperature
+Italy,ITA,1,Avg,3.7
+Italy,ITA,1,Max,7.8
+Italy,ITA,1,Min,0.4
+Italy,ITA,2,Avg,7.1
+Italy,ITA,2,Max,12.0
+Italy,ITA,2,Min,2.8
+Italy,ITA,3,Avg,10.5
+Italy,ITA,3,Max,15.5
+Italy,ITA,3,Min,5.5
+Italy,ITA,4,Avg,13.8
+Italy,ITA,4,Max,18.9
+Italy,ITA,4,Min,8.7
+Italy,ITA,5,Avg,17.9
+Italy,ITA,5,Max,22.5
+Italy,ITA,5,Min,13.4
+Italy,ITA,6,Avg,23.5
+Italy,ITA,6,Max,28.5
+Italy,ITA,6,Min,18.1
+Italy,ITA,7,Avg,25.8
+Italy,ITA,7,Max,30.8
+Italy,ITA,7,Min,20.5
+Italy,ITA,8,Avg,25.2
+Italy,ITA,8,Max,30.4
+Italy,ITA,8,Min,20.2
+Italy,ITA,9,Avg,20.8
+Italy,ITA,9,Max,26.0
+Italy,ITA,9,Min,16.1
+Italy,ITA,10,Avg,15.2
+Italy,ITA,10,Max,19.6
+Italy,ITA,10,Min,11.5
+Italy,ITA,11,Avg,8.8
+Italy,ITA,11,Max,12.5
+Italy,ITA,11,Min,5.6
+Italy,ITA,12,Avg,4.7
+Italy,ITA,12,Max,8.2
+Italy,ITA,12,Min,1.9
+Fiji,FJI,1,Avg,28.0
+Fiji,FJI,1,Max,30.8
+Fiji,FJI,1,Min,25.8
+Fiji,FJI,2,Avg,28.0
+Fiji,FJI,2,Max,31.1
+Fiji,FJI,2,Min,25.6
+Fiji,FJI,3,Avg,26.9
+Fiji,FJI,3,Max,31.0
+Fiji,FJI,3,Min,22.8
+Fiji,FJI,4,Avg,28.0
+Fiji,FJI,4,Max,31.7
+Fiji,FJI,4,Min,26.0
+Fiji,FJI,5,Avg,27.4
+Fiji,FJI,5,Max,31.0
+Fiji,FJI,5,Min,23.1
+Fiji,FJI,6,Avg,26.2
+Fiji,FJI,6,Max,29.7
+Fiji,FJI,6,Min,23.7
+Fiji,FJI,7,Avg,26.1
+Fiji,FJI,7,Max,29.6
+Fiji,FJI,7,Min,23.6
+Fiji,FJI,8,Avg,25.5
+Fiji,FJI,8,Max,29.1
+Fiji,FJI,8,Min,23.7
+Fiji,FJI,9,Avg,26.3
+Fiji,FJI,9,Max,30.4
+Fiji,FJI,9,Min,24.5
+Fiji,FJI,10,Avg,26.0
+Fiji,FJI,10,Max,30.5
+Fiji,FJI,10,Min,19.0
+Fiji,FJI,11,Avg,27.1
+Fiji,FJI,11,Max,31.0
+Fiji,FJI,11,Min,24.8
+Fiji,FJI,12,Avg,28.2
+Fiji,FJI,12,Max,31.9
+Fiji,FJI,12,Min,26.0
+Canada,CAN,1,Avg,-2.5
+Canada,CAN,1,Max,0.4
+Canada,CAN,1,Min,-5.5
+Canada,CAN,2,Avg,-1.8
+Canada,CAN,2,Max,0.8
+Canada,CAN,2,Min,-7.2
+Canada,CAN,3,Avg,0.2
+Canada,CAN,3,Max,3.5
+Canada,CAN,3,Min,-5.0
+Canada,CAN,4,Avg,4.6
+Canada,CAN,4,Max,9.1
+Canada,CAN,4,Min,-0.6
+Canada,CAN,5,Avg,9.0
+Canada,CAN,5,Max,14.4
+Canada,CAN,5,Min,3.4
+Canada,CAN,6,Avg,14.1
+Canada,CAN,6,Max,18.8
+Canada,CAN,6,Min,9.1
+Canada,CAN,7,Avg,18.2
+Canada,CAN,7,Max,23.2
+Canada,CAN,7,Min,13.0
+Canada,CAN,8,Avg,17.8
+Canada,CAN,8,Max,23.3
+Canada,CAN,8,Min,12.8
+Canada,CAN,9,Avg,14.5
+Canada,CAN,9,Max,19.3
+Canada,CAN,9,Min,9.9
+Canada,CAN,10,Avg,7.6
+Canada,CAN,10,Max,11.6
+Canada,CAN,10,Min,4.4
+Canada,CAN,11,Avg,1.8
+Canada,CAN,11,Max,5.1
+Canada,CAN,11,Min,-1.6
+Canada,CAN,12,Avg,-1.8
+Canada,CAN,12,Max,0.9
+Canada,CAN,12,Min,-2.5
+Mexico,MEX,1,Avg,15.5
+Mexico,MEX,1,Max,22.8
+Mexico,MEX,1,Min,8.7
+Mexico,MEX,2,Avg,17.2
+Mexico,MEX,2,Max,25.6
+Mexico,MEX,2,Min,9.5
+Mexico,MEX,3,Avg,20.3
+Mexico,MEX,3,Max,29.3
+Mexico,MEX,3,Min,12.2
+Mexico,MEX,4,Avg,23.1
+Mexico,MEX,4,Max,31.8
+Mexico,MEX,4,Min,13.1
+Mexico,MEX,5,Avg,23.3
+Mexico,MEX,5,Max,31.6
+Mexico,MEX,5,Min,15.1
+Mexico,MEX,6,Avg,22.2
+Mexico,MEX,6,Max,30.2
+Mexico,MEX,6,Min,15.3
+Mexico,MEX,7,Avg,20.7
+Mexico,MEX,7,Max,28.2
+Mexico,MEX,7,Min,14.4
+Mexico,MEX,8,Avg,20.6
+Mexico,MEX,8,Max,27.9
+Mexico,MEX,8,Min,14.4
+Mexico,MEX,9,Avg,19.9
+Mexico,MEX,9,Max,27.2
+Mexico,MEX,9,Min,13.9
+Mexico,MEX,10,Avg,19.0
+Mexico,MEX,10,Max,26.2
+Mexico,MEX,10,Min,12.6
+Mexico,MEX,11,Avg,17.7
+Mexico,MEX,11,Max,25.5
+Mexico,MEX,11,Min,10.7
+Mexico,MEX,12,Avg,14.9
+Mexico,MEX,12,Max,22.1
+Mexico,MEX,12,Min,9.2
+Indonesia,IDN,1,Avg,28.1
+Indonesia,IDN,1,Max,32.5
+Indonesia,IDN,1,Min,25.5
+Indonesia,IDN,2,Avg,27.8
+Indonesia,IDN,2,Max,32.4
+Indonesia,IDN,2,Min,25.5
+Indonesia,IDN,3,Avg,28.3
+Indonesia,IDN,3,Max,32.8
+Indonesia,IDN,3,Min,25.8
+Indonesia,IDN,4,Avg,29.0
+Indonesia,IDN,4,Max,33.2
+Indonesia,IDN,4,Min,26.2
+Indonesia,IDN,5,Avg,29.3
+Indonesia,IDN,5,Max,33.7
+Indonesia,IDN,5,Min,26.2
+Indonesia,IDN,6,Avg,28.7
+Indonesia,IDN,6,Max,33.1
+Indonesia,IDN,6,Min,25.4
+Indonesia,IDN,7,Avg,28.2
+Indonesia,IDN,7,Max,33.1
+Indonesia,IDN,7,Min,24.6
+Indonesia,IDN,8,Avg,28.4
+Indonesia,IDN,8,Max,33.2
+Indonesia,IDN,8,Min,24.7
+Indonesia,IDN,9,Avg,29.2
+Indonesia,IDN,9,Max,34.4
+Indonesia,IDN,9,Min,25.4
+Indonesia,IDN,10,Avg,29.8
+Indonesia,IDN,10,Max,35.1
+Indonesia,IDN,10,Min,26.2
+Indonesia,IDN,11,Avg,29.6
+Indonesia,IDN,11,Max,34.0
+Indonesia,IDN,11,Min,26.4
+Indonesia,IDN,12,Avg,28.7
+Indonesia,IDN,12,Max,33.2
+Indonesia,IDN,12,Min,25.8
+Greenland,GRL,1,Avg,-7.0
+Greenland,GRL,1,Max,-5.0
+Greenland,GRL,1,Min,-9.0
+Greenland,GRL,2,Avg,-8.9
+Greenland,GRL,2,Max,-6.3
+Greenland,GRL,2,Min,-11.0
+Greenland,GRL,3,Avg,-6.8
+Greenland,GRL,3,Max,-4.7
+Greenland,GRL,3,Min,-9.0
+Greenland,GRL,4,Avg,-1.7
+Greenland,GRL,4,Max,0.2
+Greenland,GRL,4,Min,-4.3
+Greenland,GRL,5,Avg,1.0
+Greenland,GRL,5,Max,3.3
+Greenland,GRL,5,Min,-1.6
+Greenland,GRL,6,Avg,5.0
+Greenland,GRL,6,Max,7.6
+Greenland,GRL,6,Min,1.6
+Greenland,GRL,7,Avg,7.9
+Greenland,GRL,7,Max,10.8
+Greenland,GRL,7,Min,4.4
+Greenland,GRL,8,Avg,7.4
+Greenland,GRL,8,Max,10.0
+Greenland,GRL,8,Min,4.6
+Greenland,GRL,9,Avg,4.3
+Greenland,GRL,9,Max,6.4
+Greenland,GRL,9,Min,2.2
+Greenland,GRL,10,Avg,0.1
+Greenland,GRL,10,Max,2.1
+Greenland,GRL,10,Min,-1.5
+Greenland,GRL,11,Avg,-3.2
+Greenland,GRL,11,Max,-1.0
+Greenland,GRL,11,Min,-4.5
+Greenland,GRL,12,Avg,-4.9
+Greenland,GRL,12,Max,-2.6
+Greenland,GRL,12,Min,-6.5
+Namibia,NAM,1,Avg,23.9
+Namibia,NAM,1,Max,32.3
+Namibia,NAM,1,Min,17.8
+Namibia,NAM,2,Avg,23.7
+Namibia,NAM,2,Max,32.0
+Namibia,NAM,2,Min,17.6
+Namibia,NAM,3,Avg,22.5
+Namibia,NAM,3,Max,30.8
+Namibia,NAM,3,Min,16.6
+Namibia,NAM,4,Avg,20.5
+Namibia,NAM,4,Max,28.7
+Namibia,NAM,4,Min,14.1
+Namibia,NAM,5,Avg,18.3
+Namibia,NAM,5,Max,26.5
+Namibia,NAM,5,Min,11.6
+Namibia,NAM,6,Avg,14.8
+Namibia,NAM,6,Max,22.7
+Namibia,NAM,6,Min,7.5
+Namibia,NAM,7,Avg,15.0
+Namibia,NAM,7,Max,23.7
+Namibia,NAM,7,Min,8.0
+Namibia,NAM,8,Avg,17.9
+Namibia,NAM,8,Max,26.2
+Namibia,NAM,8,Min,10.5
+Namibia,NAM,9,Avg,21.8
+Namibia,NAM,9,Max,29.8
+Namibia,NAM,9,Min,13.8
+Namibia,NAM,10,Avg,24.3
+Namibia,NAM,10,Max,32.1
+Namibia,NAM,10,Min,17.0
+Namibia,NAM,11,Avg,24.9
+Namibia,NAM,11,Max,33.0
+Namibia,NAM,11,Min,17.7
+Namibia,NAM,12,Avg,24.6
+Namibia,NAM,12,Max,32.5
+Namibia,NAM,12,Min,18.1
+Jamaica,JAM,1,Avg,27.0
+Jamaica,JAM,1,Max,31.2
+Jamaica,JAM,1,Min,22.3
+Jamaica,JAM,2,Avg,26.8
+Jamaica,JAM,2,Max,31.1
+Jamaica,JAM,2,Min,22.0
+Jamaica,JAM,3,Avg,27.3
+Jamaica,JAM,3,Max,31.1
+Jamaica,JAM,3,Min,22.6
+Jamaica,JAM,4,Avg,27.9
+Jamaica,JAM,4,Max,31.6
+Jamaica,JAM,4,Min,23.6
+Jamaica,JAM,5,Avg,28.7
+Jamaica,JAM,5,Max,32.1
+Jamaica,JAM,5,Min,24.5
+Jamaica,JAM,6,Avg,29.5
+Jamaica,JAM,6,Max,32.9
+Jamaica,JAM,6,Min,25.4
+Jamaica,JAM,7,Avg,29.8
+Jamaica,JAM,7,Max,33.4
+Jamaica,JAM,7,Min,25.5
+Jamaica,JAM,8,Avg,29.8
+Jamaica,JAM,8,Max,33.4
+Jamaica,JAM,8,Min,25.6
+Jamaica,JAM,9,Avg,29.6
+Jamaica,JAM,9,Max,33.3
+Jamaica,JAM,9,Min,25.3
+Jamaica,JAM,10,Avg,28.8
+Jamaica,JAM,10,Max,32.7
+Jamaica,JAM,10,Min,24.6
+Jamaica,JAM,11,Avg,28.0
+Jamaica,JAM,11,Max,32.1
+Jamaica,JAM,11,Min,23.7
+Jamaica,JAM,12,Avg,27.6
+Jamaica,JAM,12,Max,31.7
+Jamaica,JAM,12,Min,22.9
+Greece,GRC,1,Avg,8.0
+Greece,GRC,1,Max,11.7
+Greece,GRC,1,Min,4.5
+Greece,GRC,2,Avg,8.7
+Greece,GRC,2,Max,12.9
+Greece,GRC,2,Min,4.9
+Greece,GRC,3,Avg,11.4
+Greece,GRC,3,Max,16.4
+Greece,GRC,3,Min,6.6
+Greece,GRC,4,Avg,15.2
+Greece,GRC,4,Max,20.4
+Greece,GRC,4,Min,9.7
+Greece,GRC,5,Avg,20.3
+Greece,GRC,5,Max,25.8
+Greece,GRC,5,Min,14.3
+Greece,GRC,6,Avg,25.5
+Greece,GRC,6,Max,31.0
+Greece,GRC,6,Min,19.1
+Greece,GRC,7,Avg,28.3
+Greece,GRC,7,Max,33.7
+Greece,GRC,7,Min,22.0
+Greece,GRC,8,Avg,27.9
+Greece,GRC,8,Max,33.2
+Greece,GRC,8,Min,22.1
+Greece,GRC,9,Avg,23.6
+Greece,GRC,9,Max,28.4
+Greece,GRC,9,Min,18.9
+Greece,GRC,10,Avg,18.5
+Greece,GRC,10,Max,22.7
+Greece,GRC,10,Min,14.5
+Greece,GRC,11,Avg,13.7
+Greece,GRC,11,Max,17.6
+Greece,GRC,11,Min,10.2
+Greece,GRC,12,Avg,9.5
+Greece,GRC,12,Max,13.0
+Greece,GRC,12,Min,6.2
+Georgia,GEO,1,Avg,3.5
+Georgia,GEO,1,Max,8.1
+Georgia,GEO,1,Min,0.3
+Georgia,GEO,2,Avg,5.1
+Georgia,GEO,2,Max,9.6
+Georgia,GEO,2,Min,1.5
+Georgia,GEO,3,Avg,8.7
+Georgia,GEO,3,Max,14.0
+Georgia,GEO,3,Min,4.0
+Georgia,GEO,4,Avg,13.9
+Georgia,GEO,4,Max,19.6
+Georgia,GEO,4,Min,9.2
+Georgia,GEO,5,Avg,18.1
+Georgia,GEO,5,Max,23.7
+Georgia,GEO,5,Min,12.9
+Georgia,GEO,6,Avg,23.6
+Georgia,GEO,6,Max,30.0
+Georgia,GEO,6,Min,18.5
+Georgia,GEO,7,Avg,25.8
+Georgia,GEO,7,Max,31.9
+Georgia,GEO,7,Min,20.6
+Georgia,GEO,8,Avg,26.0
+Georgia,GEO,8,Max,32.7
+Georgia,GEO,8,Min,19.5
+Georgia,GEO,9,Avg,21.0
+Georgia,GEO,9,Max,27.2
+Georgia,GEO,9,Min,15.6
+Georgia,GEO,10,Avg,14.8
+Georgia,GEO,10,Max,20.6
+Georgia,GEO,10,Min,10.8
+Georgia,GEO,11,Avg,8.9
+Georgia,GEO,11,Max,14.0
+Georgia,GEO,11,Min,5.2
+Georgia,GEO,12,Avg,4.5
+Georgia,GEO,12,Max,8.8
+Georgia,GEO,12,Min,1.3
+Germany,DEU,1,Avg,3.1
+Germany,DEU,1,Max,6.0
+Germany,DEU,1,Min,0.4
+Germany,DEU,2,Avg,5.0
+Germany,DEU,2,Max,9.0
+Germany,DEU,2,Min,1.8
+Germany,DEU,3,Avg,7.1
+Germany,DEU,3,Max,11.5
+Germany,DEU,3,Min,3.5
+Germany,DEU,4,Avg,9.2
+Germany,DEU,4,Max,14.1
+Germany,DEU,4,Min,4.5
+Germany,DEU,5,Avg,14.8
+Germany,DEU,5,Max,19.6
+Germany,DEU,5,Min,10.0
+Germany,DEU,6,Avg,20.3
+Germany,DEU,6,Max,25.4
+Germany,DEU,6,Min,14.8
+Germany,DEU,7,Avg,20.8
+Germany,DEU,7,Max,25.8
+Germany,DEU,7,Min,15.6
+Germany,DEU,8,Avg,21.0
+Germany,DEU,8,Max,26.2
+Germany,DEU,8,Min,16.2
+Germany,DEU,9,Avg,17.1
+Germany,DEU,9,Max,22.2
+Germany,DEU,9,Min,12.7
+Germany,DEU,10,Avg,12.7
+Germany,DEU,10,Max,17.1
+Germany,DEU,10,Min,9.0
+Germany,DEU,11,Avg,6.6
+Germany,DEU,11,Max,9.4
+Germany,DEU,11,Min,3.9
+Germany,DEU,12,Avg,4.1
+Germany,DEU,12,Max,6.4
+Germany,DEU,12,Min,1.8
+Australia,AUS,1,Avg,16.8
+Australia,AUS,1,Max,23.2
+Australia,AUS,1,Min,13.8
+Australia,AUS,2,Avg,16.4
+Australia,AUS,2,Max,22.7
+Australia,AUS,2,Min,13.0
+Australia,AUS,3,Avg,15.0
+Australia,AUS,3,Max,21.2
+Australia,AUS,3,Min,11.8
+Australia,AUS,4,Avg,12.8
+Australia,AUS,4,Max,18.8
+Australia,AUS,4,Min,9.7
+Australia,AUS,5,Avg,10.4
+Australia,AUS,5,Max,15.4
+Australia,AUS,5,Min,7.7
+Australia,AUS,6,Avg,8.8
+Australia,AUS,6,Max,13.2
+Australia,AUS,6,Min,5.9
+Australia,AUS,7,Avg,8.5
+Australia,AUS,7,Max,13.0
+Australia,AUS,7,Min,5.4
+Australia,AUS,8,Avg,9.2
+Australia,AUS,8,Max,14.1
+Australia,AUS,8,Min,5.7
+Australia,AUS,9,Avg,10.1
+Australia,AUS,9,Max,16.1
+Australia,AUS,9,Min,7.0
+Australia,AUS,10,Avg,11.5
+Australia,AUS,10,Max,18.0
+Australia,AUS,10,Min,8.6
+Australia,AUS,11,Avg,12.9
+Australia,AUS,11,Max,20.0
+Australia,AUS,11,Min,10.4
+Australia,AUS,12,Avg,14.5
+Australia,AUS,12,Max,21.6
+Australia,AUS,12,Min,12.1
+Japan,JPN,1,Avg,7.6
+Japan,JPN,1,Max,11.1
+Japan,JPN,1,Min,4.6
+Japan,JPN,2,Avg,8.4
+Japan,JPN,2,Max,12.6
+Japan,JPN,2,Min,5.8
+Japan,JPN,3,Avg,11.8
+Japan,JPN,3,Max,15.9
+Japan,JPN,3,Min,9.0
+Japan,JPN,4,Avg,15.9
+Japan,JPN,4,Max,20.3
+Japan,JPN,4,Min,12.5
+Japan,JPN,5,Avg,19.8
+Japan,JPN,5,Max,23.8
+Japan,JPN,5,Min,17.0
+Japan,JPN,6,Avg,23.1
+Japan,JPN,6,Max,26.9
+Japan,JPN,6,Min,21.4
+Japan,JPN,7,Avg,26.9
+Japan,JPN,7,Max,30.2
+Japan,JPN,7,Min,25.3
+Japan,JPN,8,Avg,28.4
+Japan,JPN,8,Max,32.1
+Japan,JPN,8,Min,26.2
+Japan,JPN,9,Avg,25.2
+Japan,JPN,9,Max,29.6
+Japan,JPN,9,Min,23.4
+Japan,JPN,10,Avg,20.3
+Japan,JPN,10,Max,24.3
+Japan,JPN,10,Min,17.3
+Japan,JPN,11,Avg,15.1
+Japan,JPN,11,Max,19.2
+Japan,JPN,11,Min,11.9
+Japan,JPN,12,Avg,9.5
+Japan,JPN,12,Max,12.7
+Japan,JPN,12,Min,6.4
+Netherlands,NLD,1,Avg,4.3
+Netherlands,NLD,1,Max,6.8
+Netherlands,NLD,1,Min,1.6
+Netherlands,NLD,2,Avg,5.1
+Netherlands,NLD,2,Max,8.3
+Netherlands,NLD,2,Min,1.8
+Netherlands,NLD,3,Avg,6.7
+Netherlands,NLD,3,Max,11.1
+Netherlands,NLD,3,Min,2.6
+Netherlands,NLD,4,Avg,9.5
+Netherlands,NLD,4,Max,14.5
+Netherlands,NLD,4,Min,4.2
+Netherlands,NLD,5,Avg,13.8
+Netherlands,NLD,5,Max,18.8
+Netherlands,NLD,5,Min,7.9
+Netherlands,NLD,6,Avg,17.4
+Netherlands,NLD,6,Max,22.3
+Netherlands,NLD,6,Min,11.8
+Netherlands,NLD,7,Avg,18.4
+Netherlands,NLD,7,Max,23.2
+Netherlands,NLD,7,Min,12.8
+Netherlands,NLD,8,Avg,18.4
+Netherlands,NLD,8,Max,23.6
+Netherlands,NLD,8,Min,13.0
+Netherlands,NLD,9,Avg,15.3
+Netherlands,NLD,9,Max,20.4
+Netherlands,NLD,9,Min,10.2
+Netherlands,NLD,10,Avg,11.8
+Netherlands,NLD,10,Max,15.6
+Netherlands,NLD,10,Min,7.9
+Netherlands,NLD,11,Avg,7.5
+Netherlands,NLD,11,Max,10.6
+Netherlands,NLD,11,Min,4.3
+Netherlands,NLD,12,Avg,5.9
+Netherlands,NLD,12,Max,8.2
+Netherlands,NLD,12,Min,3.3
+Myanmar,MMR,1,Avg,21.4
+Myanmar,MMR,1,Max,27.3
+Myanmar,MMR,1,Min,15.7
+Myanmar,MMR,2,Avg,24.6
+Myanmar,MMR,2,Max,31.1
+Myanmar,MMR,2,Min,18.0
+Myanmar,MMR,3,Avg,28.4
+Myanmar,MMR,3,Max,34.9
+Myanmar,MMR,3,Min,21.5
+Myanmar,MMR,4,Avg,31.3
+Myanmar,MMR,4,Max,37.5
+Myanmar,MMR,4,Min,25.3
+Myanmar,MMR,5,Avg,30.1
+Myanmar,MMR,5,Max,35.0
+Myanmar,MMR,5,Min,26.1
+Myanmar,MMR,6,Avg,28.0
+Myanmar,MMR,6,Max,31.7
+Myanmar,MMR,6,Min,25.4
+Myanmar,MMR,7,Avg,27.5
+Myanmar,MMR,7,Max,31.1
+Myanmar,MMR,7,Min,25.0
+Myanmar,MMR,8,Avg,27.1
+Myanmar,MMR,8,Max,30.5
+Myanmar,MMR,8,Min,24.8
+Myanmar,MMR,9,Avg,27.0
+Myanmar,MMR,9,Max,30.5
+Myanmar,MMR,9,Min,24.5
+Myanmar,MMR,10,Avg,26.2
+Myanmar,MMR,10,Max,29.7
+Myanmar,MMR,10,Min,23.4
+Myanmar,MMR,11,Avg,24.0
+Myanmar,MMR,11,Max,28.4
+Myanmar,MMR,11,Min,19.9
+Myanmar,MMR,12,Avg,21.5
+Myanmar,MMR,12,Max,26.7
+Myanmar,MMR,12,Min,16.7
+Sweden,SWE,1,Avg,2.4
+Sweden,SWE,1,Max,4.1
+Sweden,SWE,1,Min,0.3
+Sweden,SWE,2,Avg,2.6
+Sweden,SWE,2,Max,4.7
+Sweden,SWE,2,Min,0.2
+Sweden,SWE,3,Avg,4.5
+Sweden,SWE,3,Max,7.0
+Sweden,SWE,3,Min,2.0
+Sweden,SWE,4,Avg,7.4
+Sweden,SWE,4,Max,11.5
+Sweden,SWE,4,Min,3.3
+Sweden,SWE,5,Avg,12.9
+Sweden,SWE,5,Max,17.3
+Sweden,SWE,5,Min,8.3
+Sweden,SWE,6,Avg,17.0
+Sweden,SWE,6,Max,21.1
+Sweden,SWE,6,Min,12.4
+Sweden,SWE,7,Avg,18.0
+Sweden,SWE,7,Max,21.7
+Sweden,SWE,7,Min,14.2
+Sweden,SWE,8,Avg,18.1
+Sweden,SWE,8,Max,22.1
+Sweden,SWE,8,Min,13.9
+Sweden,SWE,9,Avg,15.1
+Sweden,SWE,9,Max,18.6
+Sweden,SWE,9,Min,11.6
+Sweden,SWE,10,Avg,10.7
+Sweden,SWE,10,Max,13.1
+Sweden,SWE,10,Min,8.1
+Sweden,SWE,11,Avg,6.4
+Sweden,SWE,11,Max,8.2
+Sweden,SWE,11,Min,4.2
+Sweden,SWE,12,Avg,4.0
+Sweden,SWE,12,Max,5.5
+Sweden,SWE,12,Min,2.1
+United States,USA,1,Avg,1.3
+United States,USA,1,Max,5.1
+United States,USA,1,Min,-2.4
+United States,USA,2,Avg,3.0
+United States,USA,2,Max,7.0
+United States,USA,2,Min,-1.0
+United States,USA,3,Avg,6.6
+United States,USA,3,Max,11.4
+United States,USA,3,Min,2.0
+United States,USA,4,Avg,12.0
+United States,USA,4,Max,16.7
+United States,USA,4,Min,7.6
+United States,USA,5,Avg,17.5
+United States,USA,5,Max,22.4
+United States,USA,5,Min,13.1
+United States,USA,6,Avg,22.5
+United States,USA,6,Max,27.3
+United States,USA,6,Min,18.1
+United States,USA,7,Avg,26.1
+United States,USA,7,Max,30.7
+United States,USA,7,Min,22.0
+United States,USA,8,Avg,25.2
+United States,USA,8,Max,29.6
+United States,USA,8,Min,21.4
+United States,USA,9,Avg,21.7
+United States,USA,9,Max,26.1
+United States,USA,9,Min,17.8
+United States,USA,10,Avg,15.6
+United States,USA,10,Max,20.0
+United States,USA,10,Min,11.5
+United States,USA,11,Avg,9.3
+United States,USA,11,Max,13.5
+United States,USA,11,Min,5.2
+United States,USA,12,Avg,4.4
+United States,USA,12,Max,8.0
+United States,USA,12,Min,0.7
+Norway,NOR,1,Avg,-0.8
+Norway,NOR,1,Max,1.8
+Norway,NOR,1,Min,-3.5
+Norway,NOR,2,Avg,-0.4
+Norway,NOR,2,Max,2.2
+Norway,NOR,2,Min,-3.0
+Norway,NOR,3,Avg,1.4
+Norway,NOR,3,Max,5.5
+Norway,NOR,3,Min,-1.8
+Norway,NOR,4,Avg,4.6
+Norway,NOR,4,Max,8.5
+Norway,NOR,4,Min,1.0
+Norway,NOR,5,Avg,9.9
+Norway,NOR,5,Max,14.3
+Norway,NOR,5,Min,5.7
+Norway,NOR,6,Avg,13.5
+Norway,NOR,6,Max,17.7
+Norway,NOR,6,Min,9.6
+Norway,NOR,7,Avg,15.1
+Norway,NOR,7,Max,19.3
+Norway,NOR,7,Min,11.4
+Norway,NOR,8,Avg,14.5
+Norway,NOR,8,Max,18.6
+Norway,NOR,8,Min,10.8
+Norway,NOR,9,Avg,11.5
+Norway,NOR,9,Max,15.2
+Norway,NOR,9,Min,8.3
+Norway,NOR,10,Avg,6.3
+Norway,NOR,10,Max,9.3
+Norway,NOR,10,Min,3.6
+Norway,NOR,11,Avg,1.8
+Norway,NOR,11,Max,4.3
+Norway,NOR,11,Min,-0.6
+Norway,NOR,12,Avg,0.0
+Norway,NOR,12,Max,2.5
+Norway,NOR,12,Min,-2.7
+Belgium,BEL,1,Avg,5.4
+Belgium,BEL,1,Max,7.2
+Belgium,BEL,1,Min,3.3
+Belgium,BEL,2,Avg,5.7
+Belgium,BEL,2,Max,8.3
+Belgium,BEL,2,Min,3.2
+Belgium,BEL,3,Avg,7.7
+Belgium,BEL,3,Max,10.0
+Belgium,BEL,3,Min,5.5
+Belgium,BEL,4,Avg,9.7
+Belgium,BEL,4,Max,12.6
+Belgium,BEL,4,Min,6.7
+Belgium,BEL,5,Avg,12.9
+Belgium,BEL,5,Max,15.8
+Belgium,BEL,5,Min,9.9
+Belgium,BEL,6,Avg,16.3
+Belgium,BEL,6,Max,19.3
+Belgium,BEL,6,Min,13.2
+Belgium,BEL,7,Avg,18.1
+Belgium,BEL,7,Max,21.0
+Belgium,BEL,7,Min,14.8
+Belgium,BEL,8,Avg,18.4
+Belgium,BEL,8,Max,21.7
+Belgium,BEL,8,Min,15.0
+Belgium,BEL,9,Avg,15.9
+Belgium,BEL,9,Max,19.1
+Belgium,BEL,9,Min,12.7
+Belgium,BEL,10,Avg,12.9
+Belgium,BEL,10,Max,15.7
+Belgium,BEL,10,Min,10.3
+Belgium,BEL,11,Avg,8.8
+Belgium,BEL,11,Max,11.0
+Belgium,BEL,11,Min,6.6
+Belgium,BEL,12,Avg,6.4
+Belgium,BEL,12,Max,8.3
+Belgium,BEL,12,Min,4.3
+Iceland,ISL,1,Avg,0.1
+Iceland,ISL,1,Max,2.8
+Iceland,ISL,1,Min,-2.8
+Iceland,ISL,2,Avg,1.0
+Iceland,ISL,2,Max,3.7
+Iceland,ISL,2,Min,-1.8
+Iceland,ISL,3,Avg,1.6
+Iceland,ISL,3,Max,4.5
+Iceland,ISL,3,Min,-1.0
+Iceland,ISL,4,Avg,4.3
+Iceland,ISL,4,Max,7.5
+Iceland,ISL,4,Min,1.6
+Iceland,ISL,5,Avg,6.9
+Iceland,ISL,5,Max,10.2
+Iceland,ISL,5,Min,4.0
+Iceland,ISL,6,Avg,9.7
+Iceland,ISL,6,Max,12.9
+Iceland,ISL,6,Min,7.0
+Iceland,ISL,7,Avg,11.6
+Iceland,ISL,7,Max,14.9
+Iceland,ISL,7,Min,9.1
+Iceland,ISL,8,Avg,11.2
+Iceland,ISL,8,Max,14.5
+Iceland,ISL,8,Min,8.5
+Iceland,ISL,9,Avg,8.6
+Iceland,ISL,9,Max,11.6
+Iceland,ISL,9,Min,6.0
+Iceland,ISL,10,Avg,5.5
+Iceland,ISL,10,Max,8.2
+Iceland,ISL,10,Min,3.1
+Iceland,ISL,11,Avg,2.7
+Iceland,ISL,11,Max,5.1
+Iceland,ISL,11,Min,0.2
+Iceland,ISL,12,Avg,0.4
+Iceland,ISL,12,Max,2.9
+Iceland,ISL,12,Min,-2.4
+South Korea,,1,Avg,-1.5
+South Korea,,1,Max,3.5
+South Korea,,1,Min,-4.5
+South Korea,,2,Avg,1.1
+South Korea,,2,Max,6.5
+South Korea,,2,Min,-2.2
+South Korea,,3,Avg,7.6
+South Korea,,3,Max,13.4
+South Korea,,3,Min,3.4
+South Korea,,4,Avg,13.7
+South Korea,,4,Max,19.1
+South Korea,,4,Min,9.0
+South Korea,,5,Avg,18.8
+South Korea,,5,Max,24.3
+South Korea,,5,Min,13.9
+South Korea,,6,Avg,23.4
+South Korea,,6,Max,28.4
+South Korea,,6,Min,19.4
+South Korea,,7,Avg,26.6
+South Korea,,7,Max,30.1
+South Korea,,7,Min,23.5
+South Korea,,8,Avg,27.0
+South Korea,,8,Max,31.1
+South Korea,,8,Min,24.3
+South Korea,,9,Avg,22.7
+South Korea,,9,Max,27.1
+South Korea,,9,Min,19.1
+South Korea,,10,Avg,15.4
+South Korea,,10,Max,20.3
+South Korea,,10,Min,11.0
+South Korea,,11,Avg,7.9
+South Korea,,11,Max,13.2
+South Korea,,11,Min,4.2
+South Korea,,12,Avg,0.1
+South Korea,,12,Max,4.2
+South Korea,,12,Min,-3.6
+Turkey,,1,Avg,2.0
+Turkey,,1,Max,5.7
+Turkey,,1,Min,-2.0
+Turkey,,2,Avg,4.5
+Turkey,,2,Max,8.6
+Turkey,,2,Min,-0.9
+Turkey,,3,Avg,7.7
+Turkey,,3,Max,12.9
+Turkey,,3,Min,1.6
+Turkey,,4,Avg,12.7
+Turkey,,4,Max,17.9
+Turkey,,4,Min,5.5
+Turkey,,5,Avg,16.8
+Turkey,,5,Max,22.8
+Turkey,,5,Min,10.2
+Turkey,,6,Avg,21.0
+Turkey,,6,Max,26.9
+Turkey,,6,Min,13.9
+Turkey,,7,Avg,24.8
+Turkey,,7,Max,31.2
+Turkey,,7,Min,16.6
+Turkey,,8,Avg,25.4
+Turkey,,8,Max,31.8
+Turkey,,8,Min,17.7
+Turkey,,9,Avg,20.6
+Turkey,,9,Max,27.4
+Turkey,,9,Min,12.9
+Turkey,,10,Avg,14.7
+Turkey,,10,Max,21.0
+Turkey,,10,Min,7.6
+Turkey,,11,Avg,8.6
+Turkey,,11,Max,14.2
+Turkey,,11,Min,2.1
+Turkey,,12,Avg,4.0
+Turkey,,12,Max,7.7
+Turkey,,12,Min,-0.2
+Ireland,IRL,1,Avg,5.4
+Ireland,IRL,1,Max,8.3
+Ireland,IRL,1,Min,2.4
+Ireland,IRL,2,Avg,6.0
+Ireland,IRL,2,Max,9.4
+Ireland,IRL,2,Min,3.0
+Ireland,IRL,3,Avg,6.5
+Ireland,IRL,3,Max,10.9
+Ireland,IRL,3,Min,3.3
+Ireland,IRL,4,Avg,7.9
+Ireland,IRL,4,Max,12.8
+Ireland,IRL,4,Min,4.2
+Ireland,IRL,5,Avg,11.3
+Ireland,IRL,5,Max,16.5
+Ireland,IRL,5,Min,7.3
+Ireland,IRL,6,Avg,13.9
+Ireland,IRL,6,Max,18.9
+Ireland,IRL,6,Min,10.0
+Ireland,IRL,7,Avg,15.4
+Ireland,IRL,7,Max,20.3
+Ireland,IRL,7,Min,11.7
+Ireland,IRL,8,Avg,15.1
+Ireland,IRL,8,Max,19.9
+Ireland,IRL,8,Min,11.4
+Ireland,IRL,9,Avg,13.2
+Ireland,IRL,9,Max,17.8
+Ireland,IRL,9,Min,9.6
+Ireland,IRL,10,Avg,10.8
+Ireland,IRL,10,Max,14.6
+Ireland,IRL,10,Min,7.6
+Ireland,IRL,11,Avg,7.7
+Ireland,IRL,11,Max,11.0
+Ireland,IRL,11,Min,4.8
+Ireland,IRL,12,Avg,6.7
+Ireland,IRL,12,Max,9.5
+Ireland,IRL,12,Min,3.8
+Zambia,ZMB,1,Avg,23.8
+Zambia,ZMB,1,Max,27.5
+Zambia,ZMB,1,Min,20.2
+Zambia,ZMB,2,Avg,24.6
+Zambia,ZMB,2,Max,30.1
+Zambia,ZMB,2,Min,19.6
+Zambia,ZMB,3,Avg,24.5
+Zambia,ZMB,3,Max,30.8
+Zambia,ZMB,3,Min,18.7
+Zambia,ZMB,4,Avg,23.3
+Zambia,ZMB,4,Max,29.8
+Zambia,ZMB,4,Min,16.5
+Zambia,ZMB,5,Avg,20.3
+Zambia,ZMB,5,Max,28.1
+Zambia,ZMB,5,Min,11.7
+Zambia,ZMB,6,Avg,17.6
+Zambia,ZMB,6,Max,25.4
+Zambia,ZMB,6,Min,9.4
+Zambia,ZMB,7,Avg,16.9
+Zambia,ZMB,7,Max,25.8
+Zambia,ZMB,7,Min,7.8
+Zambia,ZMB,8,Avg,21.0
+Zambia,ZMB,8,Max,29.8
+Zambia,ZMB,8,Min,11.9
+Zambia,ZMB,9,Avg,25.2
+Zambia,ZMB,9,Max,33.2
+Zambia,ZMB,9,Min,16.7
+Zambia,ZMB,10,Avg,28.0
+Zambia,ZMB,10,Max,34.5
+Zambia,ZMB,10,Min,20.2
+Zambia,ZMB,11,Avg,27.0
+Zambia,ZMB,11,Max,32.6
+Zambia,ZMB,11,Min,21.0
+Zambia,ZMB,12,Avg,25.8
+Zambia,ZMB,12,Max,30.8
+Zambia,ZMB,12,Min,20.9
+Poland,POL,1,Avg,-0.4
+Poland,POL,1,Max,2.9
+Poland,POL,1,Min,-3.5
+Poland,POL,2,Avg,1.6
+Poland,POL,2,Max,5.8
+Poland,POL,2,Min,-2.0
+Poland,POL,3,Avg,4.3
+Poland,POL,3,Max,10.2
+Poland,POL,3,Min,-0.9
+Poland,POL,4,Avg,9.1
+Poland,POL,4,Max,15.0
+Poland,POL,4,Min,3.5
+Poland,POL,5,Avg,13.9
+Poland,POL,5,Max,19.7
+Poland,POL,5,Min,8.2
+Poland,POL,6,Avg,19.1
+Poland,POL,6,Max,25.0
+Poland,POL,6,Min,13.3
+Poland,POL,7,Avg,20.0
+Poland,POL,7,Max,26.0
+Poland,POL,7,Min,14.3
+Poland,POL,8,Avg,20.0
+Poland,POL,8,Max,26.2
+Poland,POL,8,Min,14.5
+Poland,POL,9,Avg,15.1
+Poland,POL,9,Max,20.7
+Poland,POL,9,Min,10.3
+Poland,POL,10,Avg,9.8
+Poland,POL,10,Max,15.3
+Poland,POL,10,Min,5.3
+Poland,POL,11,Avg,4.6
+Poland,POL,11,Max,8.3
+Poland,POL,11,Min,1.3
+Poland,POL,12,Avg,1.5
+Poland,POL,12,Max,4.5
+Poland,POL,12,Min,-1.5
+Jordan,JOR,1,Avg,9.5
+Jordan,JOR,1,Max,17.0
+Jordan,JOR,1,Min,5.2
+Jordan,JOR,2,Avg,10.9
+Jordan,JOR,2,Max,17.6
+Jordan,JOR,2,Min,5.7
+Jordan,JOR,3,Avg,14.0
+Jordan,JOR,3,Max,18.5
+Jordan,JOR,3,Min,6.0
+Jordan,JOR,4,Avg,19.4
+Jordan,JOR,4,Max,27.8
+Jordan,JOR,4,Min,12.3
+Jordan,JOR,5,Avg,24.0
+Jordan,JOR,5,Max,31.6
+Jordan,JOR,5,Min,15.8
+Jordan,JOR,6,Avg,27.1
+Jordan,JOR,6,Max,34.8
+Jordan,JOR,6,Min,19.2
+Jordan,JOR,7,Avg,28.7
+Jordan,JOR,7,Max,35.9
+Jordan,JOR,7,Min,21.8
+Jordan,JOR,8,Avg,28.6
+Jordan,JOR,8,Max,35.7
+Jordan,JOR,8,Min,21.8
+Jordan,JOR,9,Avg,26.8
+Jordan,JOR,9,Max,34.5
+Jordan,JOR,9,Min,19.9
+Jordan,JOR,10,Avg,22.4
+Jordan,JOR,10,Max,29.7
+Jordan,JOR,10,Min,16.1
+Jordan,JOR,11,Avg,15.9
+Jordan,JOR,11,Max,23.6
+Jordan,JOR,11,Min,11.0
+Jordan,JOR,12,Avg,11.8
+Jordan,JOR,12,Max,19.0
+Jordan,JOR,12,Min,6.9
+Maldives,MDV,1,Avg,28.6
+Maldives,MDV,1,Max,31.1
+Maldives,MDV,1,Min,26.6
+Maldives,MDV,2,Avg,29.0
+Maldives,MDV,2,Max,31.5
+Maldives,MDV,2,Min,27.0
+Maldives,MDV,3,Avg,29.6
+Maldives,MDV,3,Max,32.0
+Maldives,MDV,3,Min,27.3
+Maldives,MDV,4,Avg,30.2
+Maldives,MDV,4,Max,32.6
+Maldives,MDV,4,Min,27.7
+Maldives,MDV,5,Avg,29.7
+Maldives,MDV,5,Max,32.1
+Maldives,MDV,5,Min,27.4
+Maldives,MDV,6,Avg,29.7
+Maldives,MDV,6,Max,32.0
+Maldives,MDV,6,Min,27.6
+Maldives,MDV,7,Avg,29.3
+Maldives,MDV,7,Max,31.7
+Maldives,MDV,7,Min,27.0
+Maldives,MDV,8,Avg,29.1
+Maldives,MDV,8,Max,31.4
+Maldives,MDV,8,Min,26.7
+Maldives,MDV,9,Avg,28.8
+Maldives,MDV,9,Max,31.2
+Maldives,MDV,9,Min,26.4
+Maldives,MDV,10,Avg,28.7
+Maldives,MDV,10,Max,30.9
+Maldives,MDV,10,Min,26.2
+Maldives,MDV,11,Avg,28.6
+Maldives,MDV,11,Max,30.9
+Maldives,MDV,11,Min,26.2
+Maldives,MDV,12,Avg,28.6
+Maldives,MDV,12,Max,31.0
+Maldives,MDV,12,Min,26.4
+American Samoa,ASM,1,Avg,28.4
+American Samoa,ASM,1,Max,31.0
+American Samoa,ASM,1,Min,25.8
+American Samoa,ASM,2,Avg,28.1
+American Samoa,ASM,2,Max,30.9
+American Samoa,ASM,2,Min,25.7
+American Samoa,ASM,3,Avg,28.4
+American Samoa,ASM,3,Max,31.4
+American Samoa,ASM,3,Min,25.7
+American Samoa,ASM,4,Avg,28.2
+American Samoa,ASM,4,Max,30.7
+American Samoa,ASM,4,Min,25.8
+American Samoa,ASM,5,Avg,28.0
+American Samoa,ASM,5,Max,30.2
+American Samoa,ASM,5,Min,25.7
+American Samoa,ASM,6,Avg,27.5
+American Samoa,ASM,6,Max,29.5
+American Samoa,ASM,6,Min,25.6
+American Samoa,ASM,7,Avg,27.1
+American Samoa,ASM,7,Max,29.1
+American Samoa,ASM,7,Min,25.2
+American Samoa,ASM,8,Avg,27.0
+American Samoa,ASM,8,Max,29.2
+American Samoa,ASM,8,Min,24.9
+American Samoa,ASM,9,Avg,27.4
+American Samoa,ASM,9,Max,29.8
+American Samoa,ASM,9,Min,25.1
+American Samoa,ASM,10,Avg,27.7
+American Samoa,ASM,10,Max,30.1
+American Samoa,ASM,10,Min,25.4
+American Samoa,ASM,11,Avg,27.9
+American Samoa,ASM,11,Max,30.5
+American Samoa,ASM,11,Min,25.5
+American Samoa,ASM,12,Avg,28.0
+American Samoa,ASM,12,Max,30.6
+American Samoa,ASM,12,Min,25.6
+Angola,AGO,1,Avg,27.4
+Angola,AGO,1,Max,31.0
+Angola,AGO,1,Min,24.7
+Angola,AGO,2,Avg,27.7
+Angola,AGO,2,Max,31.4
+Angola,AGO,2,Min,25.0
+Angola,AGO,3,Avg,28.0
+Angola,AGO,3,Max,31.8
+Angola,AGO,3,Min,25.2
+Angola,AGO,4,Avg,27.6
+Angola,AGO,4,Max,31.5
+Angola,AGO,4,Min,24.7
+Angola,AGO,5,Avg,26.6
+Angola,AGO,5,Max,30.5
+Angola,AGO,5,Min,24.4
+Angola,AGO,6,Avg,23.8
+Angola,AGO,6,Max,27.6
+Angola,AGO,6,Min,21.6
+Angola,AGO,7,Avg,22.3
+Angola,AGO,7,Max,25.7
+Angola,AGO,7,Min,20.0
+Angola,AGO,8,Avg,22.1
+Angola,AGO,8,Max,25.8
+Angola,AGO,8,Min,19.9
+Angola,AGO,9,Avg,23.4
+Angola,AGO,9,Max,27.0
+Angola,AGO,9,Min,21.2
+Angola,AGO,10,Avg,25.4
+Angola,AGO,10,Max,28.7
+Angola,AGO,10,Min,23.2
+Angola,AGO,11,Avg,26.7
+Angola,AGO,11,Max,29.8
+Angola,AGO,11,Min,24.3
+Angola,AGO,12,Avg,27.0
+Angola,AGO,12,Max,30.5
+Angola,AGO,12,Min,24.4
+Barbados,BRB,1,Avg,26.3
+Barbados,BRB,1,Max,29.1
+Barbados,BRB,1,Min,24.1
+Barbados,BRB,2,Avg,26.0
+Barbados,BRB,2,Max,29.0
+Barbados,BRB,2,Min,23.9
+Barbados,BRB,3,Avg,26.2
+Barbados,BRB,3,Max,29.3
+Barbados,BRB,3,Min,24.0
+Barbados,BRB,4,Avg,26.8
+Barbados,BRB,4,Max,29.8
+Barbados,BRB,4,Min,24.8
+Barbados,BRB,5,Avg,27.8
+Barbados,BRB,5,Max,30.6
+Barbados,BRB,5,Min,25.9
+Barbados,BRB,6,Avg,28.1
+Barbados,BRB,6,Max,30.7
+Barbados,BRB,6,Min,26.2
+Barbados,BRB,7,Avg,28.0
+Barbados,BRB,7,Max,30.6
+Barbados,BRB,7,Min,26.0
+Barbados,BRB,8,Avg,28.0
+Barbados,BRB,8,Max,30.7
+Barbados,BRB,8,Min,25.7
+Barbados,BRB,9,Avg,28.4
+Barbados,BRB,9,Max,31.2
+Barbados,BRB,9,Min,25.7
+Barbados,BRB,10,Avg,28.1
+Barbados,BRB,10,Max,30.8
+Barbados,BRB,10,Min,25.7
+Barbados,BRB,11,Avg,27.5
+Barbados,BRB,11,Max,30.3
+Barbados,BRB,11,Min,25.0
+Barbados,BRB,12,Avg,26.7
+Barbados,BRB,12,Max,29.5
+Barbados,BRB,12,Min,24.5
+Spain,ESP,1,Avg,8.6
+Spain,ESP,1,Max,11.4
+Spain,ESP,1,Min,6.0
+Spain,ESP,2,Avg,9.9
+Spain,ESP,2,Max,13.0
+Spain,ESP,2,Min,6.8
+Spain,ESP,3,Avg,11.0
+Spain,ESP,3,Max,14.2
+Spain,ESP,3,Min,7.7
+Spain,ESP,4,Avg,12.6
+Spain,ESP,4,Max,16.0
+Spain,ESP,4,Min,9.3
+Spain,ESP,5,Avg,14.6
+Spain,ESP,5,Max,18.2
+Spain,ESP,5,Min,11.4
+Spain,ESP,6,Avg,17.6
+Spain,ESP,6,Max,20.9
+Spain,ESP,6,Min,14.7
+Spain,ESP,7,Avg,19.7
+Spain,ESP,7,Max,22.6
+Spain,ESP,7,Min,16.7
+Spain,ESP,8,Avg,19.9
+Spain,ESP,8,Max,23.4
+Spain,ESP,8,Min,16.9
+Spain,ESP,9,Avg,18.4
+Spain,ESP,9,Max,21.7
+Spain,ESP,9,Min,15.1
+Spain,ESP,10,Avg,16.2
+Spain,ESP,10,Max,19.4
+Spain,ESP,10,Min,13.1
+Spain,ESP,11,Avg,12.1
+Spain,ESP,11,Max,15.0
+Spain,ESP,11,Min,9.5
+Spain,ESP,12,Avg,10.8
+Spain,ESP,12,Max,13.5
+Spain,ESP,12,Min,8.2
+Benin,BEN,1,Avg,28.1
+Benin,BEN,1,Max,32.3
+Benin,BEN,1,Min,25.2
+Benin,BEN,2,Avg,29.2
+Benin,BEN,2,Max,32.7
+Benin,BEN,2,Min,26.6
+Benin,BEN,3,Avg,29.4
+Benin,BEN,3,Max,32.1
+Benin,BEN,3,Min,27.1
+Benin,BEN,4,Avg,29.4
+Benin,BEN,4,Max,32.2
+Benin,BEN,4,Min,27.0
+Benin,BEN,5,Avg,28.6
+Benin,BEN,5,Max,31.5
+Benin,BEN,5,Min,26.3
+Benin,BEN,6,Avg,27.1
+Benin,BEN,6,Max,30.0
+Benin,BEN,6,Min,25.1
+Benin,BEN,7,Avg,26.3
+Benin,BEN,7,Max,28.7
+Benin,BEN,7,Min,24.9
+Benin,BEN,8,Avg,25.9
+Benin,BEN,8,Max,28.7
+Benin,BEN,8,Min,24.8
+Benin,BEN,9,Avg,26.5
+Benin,BEN,9,Max,28.7
+Benin,BEN,9,Min,24.4
+Benin,BEN,10,Avg,27.4
+Benin,BEN,10,Max,29.9
+Benin,BEN,10,Min,24.9
+Benin,BEN,11,Avg,28.6
+Benin,BEN,11,Max,31.6
+Benin,BEN,11,Min,25.5
+Benin,BEN,12,Avg,28.4
+Benin,BEN,12,Max,32.3
+Benin,BEN,12,Min,25.6
+Bosnia and Herzegovina,BIH,1,Avg,0.8
+Bosnia and Herzegovina,BIH,1,Max,4.6
+Bosnia and Herzegovina,BIH,1,Min,-2.7
+Bosnia and Herzegovina,BIH,2,Avg,4.2
+Bosnia and Herzegovina,BIH,2,Max,9.4
+Bosnia and Herzegovina,BIH,2,Min,0.1
+Bosnia and Herzegovina,BIH,3,Avg,6.6
+Bosnia and Herzegovina,BIH,3,Max,12.7
+Bosnia and Herzegovina,BIH,3,Min,1.8
+Bosnia and Herzegovina,BIH,4,Avg,11.1
+Bosnia and Herzegovina,BIH,4,Max,17.8
+Bosnia and Herzegovina,BIH,4,Min,5.0
+Bosnia and Herzegovina,BIH,5,Avg,15.3
+Bosnia and Herzegovina,BIH,5,Max,22.0
+Bosnia and Herzegovina,BIH,5,Min,9.7
+Bosnia and Herzegovina,BIH,6,Avg,20.0
+Bosnia and Herzegovina,BIH,6,Max,27.0
+Bosnia and Herzegovina,BIH,6,Min,13.8
+Bosnia and Herzegovina,BIH,7,Avg,22.4
+Bosnia and Herzegovina,BIH,7,Max,29.9
+Bosnia and Herzegovina,BIH,7,Min,15.3
+Bosnia and Herzegovina,BIH,8,Avg,21.8
+Bosnia and Herzegovina,BIH,8,Max,29.6
+Bosnia and Herzegovina,BIH,8,Min,15.3
+Bosnia and Herzegovina,BIH,9,Avg,17.2
+Bosnia and Herzegovina,BIH,9,Max,24.1
+Bosnia and Herzegovina,BIH,9,Min,11.4
+Bosnia and Herzegovina,BIH,10,Avg,12.4
+Bosnia and Herzegovina,BIH,10,Max,17.0
+Bosnia and Herzegovina,BIH,10,Min,6.7
+Bosnia and Herzegovina,BIH,11,Avg,6.8
+Bosnia and Herzegovina,BIH,11,Max,11.2
+Bosnia and Herzegovina,BIH,11,Min,3.0
+Bosnia and Herzegovina,BIH,12,Avg,2.4
+Bosnia and Herzegovina,BIH,12,Max,5.7
+Bosnia and Herzegovina,BIH,12,Min,-0.5
+Albania,ALB,1,Avg,7.1
+Albania,ALB,1,Max,13.2
+Albania,ALB,1,Min,2.0
+Albania,ALB,2,Avg,9.2
+Albania,ALB,2,Max,15.6
+Albania,ALB,2,Min,3.8
+Albania,ALB,3,Avg,11.0
+Albania,ALB,3,Max,18.5
+Albania,ALB,3,Min,5.6
+Albania,ALB,4,Avg,14.6
+Albania,ALB,4,Max,21.5
+Albania,ALB,4,Min,8.6
+Albania,ALB,5,Avg,18.9
+Albania,ALB,5,Max,25.3
+Albania,ALB,5,Min,13.0
+Albania,ALB,6,Avg,23.8
+Albania,ALB,6,Max,30.8
+Albania,ALB,6,Min,18.0
+Albania,ALB,7,Avg,26.6
+Albania,ALB,7,Max,34.0
+Albania,ALB,7,Min,20.2
+Albania,ALB,8,Avg,26.3
+Albania,ALB,8,Max,34.4
+Albania,ALB,8,Min,19.7
+Albania,ALB,9,Avg,22.0
+Albania,ALB,9,Max,29.6
+Albania,ALB,9,Min,16.0
+Albania,ALB,10,Avg,17.4
+Albania,ALB,10,Max,24.8
+Albania,ALB,10,Min,11.8
+Albania,ALB,11,Avg,12.9
+Albania,ALB,11,Max,19.5
+Albania,ALB,11,Min,7.8
+Albania,ALB,12,Avg,8.5
+Albania,ALB,12,Max,15.2
+Albania,ALB,12,Min,3.9
+Brazil,BRA,1,Avg,27.3
+Brazil,BRA,1,Max,31.3
+Brazil,BRA,1,Min,24.2
+Brazil,BRA,2,Avg,27.0
+Brazil,BRA,2,Max,31.3
+Brazil,BRA,2,Min,23.9
+Brazil,BRA,3,Avg,26.6
+Brazil,BRA,3,Max,31.0
+Brazil,BRA,3,Min,23.5
+Brazil,BRA,4,Avg,24.8
+Brazil,BRA,4,Max,29.3
+Brazil,BRA,4,Min,21.5
+Brazil,BRA,5,Avg,22.7
+Brazil,BRA,5,Max,27.6
+Brazil,BRA,5,Min,19.3
+Brazil,BRA,6,Avg,21.7
+Brazil,BRA,6,Max,26.4
+Brazil,BRA,6,Min,18.4
+Brazil,BRA,7,Avg,21.4
+Brazil,BRA,7,Max,26.5
+Brazil,BRA,7,Min,17.9
+Brazil,BRA,8,Avg,21.4
+Brazil,BRA,8,Max,26.4
+Brazil,BRA,8,Min,17.8
+Brazil,BRA,9,Avg,23.2
+Brazil,BRA,9,Max,27.7
+Brazil,BRA,9,Min,19.7
+Brazil,BRA,10,Avg,24.1
+Brazil,BRA,10,Max,27.5
+Brazil,BRA,10,Min,21.0
+Brazil,BRA,11,Avg,24.6
+Brazil,BRA,11,Max,27.9
+Brazil,BRA,11,Min,21.5
+Brazil,BRA,12,Avg,26.0
+Brazil,BRA,12,Max,30.0
+Brazil,BRA,12,Min,23.1
+Cambodia,KHM,1,Avg,27.6
+Cambodia,KHM,1,Max,31.8
+Cambodia,KHM,1,Min,23.2
+Cambodia,KHM,2,Avg,28.4
+Cambodia,KHM,2,Max,33.4
+Cambodia,KHM,2,Min,23.9
+Cambodia,KHM,3,Avg,30.0
+Cambodia,KHM,3,Max,35.1
+Cambodia,KHM,3,Min,25.2
+Cambodia,KHM,4,Avg,30.9
+Cambodia,KHM,4,Max,35.9
+Cambodia,KHM,4,Min,26.3
+Cambodia,KHM,5,Avg,30.5
+Cambodia,KHM,5,Max,35.6
+Cambodia,KHM,5,Min,26.4
+Cambodia,KHM,6,Avg,29.8
+Cambodia,KHM,6,Max,34.8
+Cambodia,KHM,6,Min,26.0
+Cambodia,KHM,7,Avg,29.2
+Cambodia,KHM,7,Max,33.5
+Cambodia,KHM,7,Min,25.5
+Cambodia,KHM,8,Avg,29.2
+Cambodia,KHM,8,Max,33.5
+Cambodia,KHM,8,Min,25.4
+Cambodia,KHM,9,Avg,28.5
+Cambodia,KHM,9,Max,32.5
+Cambodia,KHM,9,Min,25.1
+Cambodia,KHM,10,Avg,28.4
+Cambodia,KHM,10,Max,32.1
+Cambodia,KHM,10,Min,25.0
+Cambodia,KHM,11,Avg,28.5
+Cambodia,KHM,11,Max,31.9
+Cambodia,KHM,11,Min,25.0
+Cambodia,KHM,12,Avg,27.6
+Cambodia,KHM,12,Max,31.2
+Cambodia,KHM,12,Min,23.9
+Morocco,MAR,1,Avg,10.2
+Morocco,MAR,1,Max,17.0
+Morocco,MAR,1,Min,4.6
+Morocco,MAR,2,Avg,12.0
+Morocco,MAR,2,Max,19.2
+Morocco,MAR,2,Min,5.5
+Morocco,MAR,3,Avg,13.8
+Morocco,MAR,3,Max,20.5
+Morocco,MAR,3,Min,7.6
+Morocco,MAR,4,Avg,15.3
+Morocco,MAR,4,Max,21.8
+Morocco,MAR,4,Min,9.5
+Morocco,MAR,5,Avg,20.4
+Morocco,MAR,5,Max,28.3
+Morocco,MAR,5,Min,12.8
+Morocco,MAR,6,Avg,23.6
+Morocco,MAR,6,Max,31.3
+Morocco,MAR,6,Min,16.1
+Morocco,MAR,7,Avg,27.7
+Morocco,MAR,7,Max,36.3
+Morocco,MAR,7,Min,19.3
+Morocco,MAR,8,Avg,27.9
+Morocco,MAR,8,Max,36.3
+Morocco,MAR,8,Min,19.6
+Morocco,MAR,9,Avg,23.9
+Morocco,MAR,9,Max,31.4
+Morocco,MAR,9,Min,16.9
+Morocco,MAR,10,Avg,20.1
+Morocco,MAR,10,Max,27.2
+Morocco,MAR,10,Min,13.8
+Morocco,MAR,11,Avg,14.8
+Morocco,MAR,11,Max,21.7
+Morocco,MAR,11,Min,8.9
+Morocco,MAR,12,Avg,11.9
+Morocco,MAR,12,Max,18.5
+Morocco,MAR,12,Min,6.6
+Mozambique,MOZ,1,Avg,26.8
+Mozambique,MOZ,1,Max,31.4
+Mozambique,MOZ,1,Min,23.0
+Mozambique,MOZ,2,Avg,26.9
+Mozambique,MOZ,2,Max,31.3
+Mozambique,MOZ,2,Min,23.1
+Mozambique,MOZ,3,Avg,26.3
+Mozambique,MOZ,3,Max,31.0
+Mozambique,MOZ,3,Min,22.1
+Mozambique,MOZ,4,Avg,24.3
+Mozambique,MOZ,4,Max,29.6
+Mozambique,MOZ,4,Min,19.8
+Mozambique,MOZ,5,Avg,22.3
+Mozambique,MOZ,5,Max,28.4
+Mozambique,MOZ,5,Min,17.0
+Mozambique,MOZ,6,Avg,20.2
+Mozambique,MOZ,6,Max,26.3
+Mozambique,MOZ,6,Min,14.4
+Mozambique,MOZ,7,Avg,19.7
+Mozambique,MOZ,7,Max,26.5
+Mozambique,MOZ,7,Min,13.9
+Mozambique,MOZ,8,Avg,20.9
+Mozambique,MOZ,8,Max,27.5
+Mozambique,MOZ,8,Min,15.6
+Mozambique,MOZ,9,Avg,22.4
+Mozambique,MOZ,9,Max,28.5
+Mozambique,MOZ,9,Min,17.3
+Mozambique,MOZ,10,Avg,23.4
+Mozambique,MOZ,10,Max,28.5
+Mozambique,MOZ,10,Min,18.7
+Mozambique,MOZ,11,Avg,24.7
+Mozambique,MOZ,11,Max,30.0
+Mozambique,MOZ,11,Min,20.6
+Mozambique,MOZ,12,Avg,26.5
+Mozambique,MOZ,12,Max,31.1
+Mozambique,MOZ,12,Min,22.4
+Tanzania,TZA,1,Avg,28.3
+Tanzania,TZA,1,Max,32.2
+Tanzania,TZA,1,Min,25.2
+Tanzania,TZA,2,Avg,28.6
+Tanzania,TZA,2,Max,32.8
+Tanzania,TZA,2,Min,25.6
+Tanzania,TZA,3,Avg,28.2
+Tanzania,TZA,3,Max,33.0
+Tanzania,TZA,3,Min,24.9
+Tanzania,TZA,4,Avg,26.6
+Tanzania,TZA,4,Max,30.7
+Tanzania,TZA,4,Min,24.0
+Tanzania,TZA,5,Avg,25.9
+Tanzania,TZA,5,Max,30.8
+Tanzania,TZA,5,Min,22.7
+Tanzania,TZA,6,Avg,25.1
+Tanzania,TZA,6,Max,30.6
+Tanzania,TZA,6,Min,21.1
+Tanzania,TZA,7,Avg,24.4
+Tanzania,TZA,7,Max,30.0
+Tanzania,TZA,7,Min,19.9
+Tanzania,TZA,8,Avg,24.7
+Tanzania,TZA,8,Max,30.5
+Tanzania,TZA,8,Min,20.0
+Tanzania,TZA,9,Avg,25.3
+Tanzania,TZA,9,Max,31.3
+Tanzania,TZA,9,Min,20.9
+Tanzania,TZA,10,Avg,26.4
+Tanzania,TZA,10,Max,31.6
+Tanzania,TZA,10,Min,22.0
+Tanzania,TZA,11,Avg,27.4
+Tanzania,TZA,11,Max,32.1
+Tanzania,TZA,11,Min,23.6
+Tanzania,TZA,12,Avg,28.2
+Tanzania,TZA,12,Max,32.4
+Tanzania,TZA,12,Min,24.8
+Bermuda,BMU,1,Avg,18.6
+Bermuda,BMU,1,Max,20.9
+Bermuda,BMU,1,Min,15.8
+Bermuda,BMU,2,Avg,18.5
+Bermuda,BMU,2,Max,21.0
+Bermuda,BMU,2,Min,15.9
+Bermuda,BMU,3,Avg,18.5
+Bermuda,BMU,3,Max,20.8
+Bermuda,BMU,3,Min,15.7
+Bermuda,BMU,4,Avg,19.9
+Bermuda,BMU,4,Max,22.4
+Bermuda,BMU,4,Min,17.3
+Bermuda,BMU,5,Avg,22.3
+Bermuda,BMU,5,Max,24.7
+Bermuda,BMU,5,Min,19.9
+Bermuda,BMU,6,Avg,25.0
+Bermuda,BMU,6,Max,27.4
+Bermuda,BMU,6,Min,22.7
+Bermuda,BMU,7,Avg,27.2
+Bermuda,BMU,7,Max,29.7
+Bermuda,BMU,7,Min,24.9
+Bermuda,BMU,8,Avg,28.0
+Bermuda,BMU,8,Max,30.4
+Bermuda,BMU,8,Min,25.5
+Bermuda,BMU,9,Avg,27.0
+Bermuda,BMU,9,Max,29.3
+Bermuda,BMU,9,Min,24.4
+Bermuda,BMU,10,Avg,24.6
+Bermuda,BMU,10,Max,26.9
+Bermuda,BMU,10,Min,22.1
+Bermuda,BMU,11,Avg,21.8
+Bermuda,BMU,11,Max,24.1
+Bermuda,BMU,11,Min,19.4
+Bermuda,BMU,12,Avg,19.8
+Bermuda,BMU,12,Max,22.1
+Bermuda,BMU,12,Min,17.1
+Chile,CHL,1,Avg,21.5
+Chile,CHL,1,Max,30.2
+Chile,CHL,1,Min,14.2
+Chile,CHL,2,Avg,20.9
+Chile,CHL,2,Max,30.6
+Chile,CHL,2,Min,13.9
+Chile,CHL,3,Avg,19.0
+Chile,CHL,3,Max,28.7
+Chile,CHL,3,Min,12.0
+Chile,CHL,4,Avg,15.2
+Chile,CHL,4,Max,23.2
+Chile,CHL,4,Min,9.0
+Chile,CHL,5,Avg,11.6
+Chile,CHL,5,Max,19.4
+Chile,CHL,5,Min,6.1
+Chile,CHL,6,Avg,9.2
+Chile,CHL,6,Max,16.0
+Chile,CHL,6,Min,4.4
+Chile,CHL,7,Avg,8.6
+Chile,CHL,7,Max,16.0
+Chile,CHL,7,Min,3.5
+Chile,CHL,8,Avg,10.4
+Chile,CHL,8,Max,18.2
+Chile,CHL,8,Min,4.8
+Chile,CHL,9,Avg,12.6
+Chile,CHL,9,Max,20.6
+Chile,CHL,9,Min,6.4
+Chile,CHL,10,Avg,15.3
+Chile,CHL,10,Max,23.5
+Chile,CHL,10,Min,8.5
+Chile,CHL,11,Avg,18.5
+Chile,CHL,11,Max,26.9
+Chile,CHL,11,Min,10.8
+Chile,CHL,12,Avg,20.8
+Chile,CHL,12,Max,28.9
+Chile,CHL,12,Min,12.8
+China,CHN,1,Avg,6.5
+China,CHN,1,Max,9.8
+China,CHN,1,Min,3.2
+China,CHN,2,Avg,7.6
+China,CHN,2,Max,11.2
+China,CHN,2,Min,4.2
+China,CHN,3,Avg,12.4
+China,CHN,3,Max,16.6
+China,CHN,3,Min,8.5
+China,CHN,4,Avg,17.4
+China,CHN,4,Max,22.0
+China,CHN,4,Min,13.4
+China,CHN,5,Avg,22.0
+China,CHN,5,Max,26.3
+China,CHN,5,Min,18.1
+China,CHN,6,Avg,25.4
+China,CHN,6,Max,29.1
+China,CHN,6,Min,22.3
+China,CHN,7,Avg,29.8
+China,CHN,7,Max,33.9
+China,CHN,7,Min,26.9
+China,CHN,8,Avg,30.0
+China,CHN,8,Max,34.2
+China,CHN,8,Min,27.1
+China,CHN,9,Avg,25.8
+China,CHN,9,Max,29.3
+China,CHN,9,Min,22.9
+China,CHN,10,Avg,20.2
+China,CHN,10,Max,23.8
+China,CHN,10,Min,17.0
+China,CHN,11,Avg,15.0
+China,CHN,11,Max,18.6
+China,CHN,11,Min,11.6
+China,CHN,12,Avg,8.2
+China,CHN,12,Max,11.8
+China,CHN,12,Min,4.7
+Nepal,NPL,1,Avg,10.4
+Nepal,NPL,1,Max,18.6
+Nepal,NPL,1,Min,4.7
+Nepal,NPL,2,Avg,13.0
+Nepal,NPL,2,Max,21.4
+Nepal,NPL,2,Min,6.7
+Nepal,NPL,3,Avg,16.7
+Nepal,NPL,3,Max,25.5
+Nepal,NPL,3,Min,10.6
+Nepal,NPL,4,Avg,20.2
+Nepal,NPL,4,Max,28.9
+Nepal,NPL,4,Min,13.7
+Nepal,NPL,5,Avg,21.8
+Nepal,NPL,5,Max,28.4
+Nepal,NPL,5,Min,16.5
+Nepal,NPL,6,Avg,24.0
+Nepal,NPL,6,Max,29.5
+Nepal,NPL,6,Min,19.9
+Nepal,NPL,7,Avg,23.7
+Nepal,NPL,7,Max,28.6
+Nepal,NPL,7,Min,20.9
+Nepal,NPL,8,Avg,23.6
+Nepal,NPL,8,Max,29.2
+Nepal,NPL,8,Min,20.6
+Nepal,NPL,9,Avg,23.0
+Nepal,NPL,9,Max,28.5
+Nepal,NPL,9,Min,19.5
+Nepal,NPL,10,Avg,20.1
+Nepal,NPL,10,Max,26.9
+Nepal,NPL,10,Min,15.3
+Nepal,NPL,11,Avg,15.3
+Nepal,NPL,11,Max,22.9
+Nepal,NPL,11,Min,9.7
+Nepal,NPL,12,Avg,11.3
+Nepal,NPL,12,Max,19.0
+Nepal,NPL,12,Min,5.7
+New Zealand,NZL,1,Avg,20.1
+New Zealand,NZL,1,Max,23.6
+New Zealand,NZL,1,Min,16.4
+New Zealand,NZL,2,Avg,20.3
+New Zealand,NZL,2,Max,24.1
+New Zealand,NZL,2,Min,16.8
+New Zealand,NZL,3,Avg,18.8
+New Zealand,NZL,3,Max,22.6
+New Zealand,NZL,3,Min,15.2
+New Zealand,NZL,4,Avg,16.6
+New Zealand,NZL,4,Max,20.1
+New Zealand,NZL,4,Min,13.3
+New Zealand,NZL,5,Avg,14.3
+New Zealand,NZL,5,Max,17.9
+New Zealand,NZL,5,Min,11.2
+New Zealand,NZL,6,Avg,12.4
+New Zealand,NZL,6,Max,15.5
+New Zealand,NZL,6,Min,9.5
+New Zealand,NZL,7,Avg,11.5
+New Zealand,NZL,7,Max,14.8
+New Zealand,NZL,7,Min,8.6
+New Zealand,NZL,8,Avg,11.7
+New Zealand,NZL,8,Max,15.2
+New Zealand,NZL,8,Min,8.5
+New Zealand,NZL,9,Avg,13.3
+New Zealand,NZL,9,Max,16.9
+New Zealand,NZL,9,Min,9.9
+New Zealand,NZL,10,Avg,14.4
+New Zealand,NZL,10,Max,17.6
+New Zealand,NZL,10,Min,11.5
+New Zealand,NZL,11,Avg,16.4
+New Zealand,NZL,11,Max,19.9
+New Zealand,NZL,11,Min,13.0
+New Zealand,NZL,12,Avg,18.8
+New Zealand,NZL,12,Max,22.4
+New Zealand,NZL,12,Min,15.4
+Colombia,COL,1,Avg,13.7
+Colombia,COL,1,Max,20.6
+Colombia,COL,1,Min,7.3
+Colombia,COL,2,Avg,14.3
+Colombia,COL,2,Max,21.0
+Colombia,COL,2,Min,8.5
+Colombia,COL,3,Avg,14.4
+Colombia,COL,3,Max,20.3
+Colombia,COL,3,Min,9.8
+Colombia,COL,4,Avg,14.5
+Colombia,COL,4,Max,20.3
+Colombia,COL,4,Min,10.2
+Colombia,COL,5,Avg,14.6
+Colombia,COL,5,Max,19.9
+Colombia,COL,5,Min,10.2
+Colombia,COL,6,Avg,14.1
+Colombia,COL,6,Max,19.3
+Colombia,COL,6,Min,9.7
+Colombia,COL,7,Avg,14.0
+Colombia,COL,7,Max,19.2
+Colombia,COL,7,Min,9.5
+Colombia,COL,8,Avg,14.0
+Colombia,COL,8,Max,19.5
+Colombia,COL,8,Min,8.8
+Colombia,COL,9,Avg,14.0
+Colombia,COL,9,Max,20.1
+Colombia,COL,9,Min,8.3
+Colombia,COL,10,Avg,14.1
+Colombia,COL,10,Max,20.1
+Colombia,COL,10,Min,9.0
+Colombia,COL,11,Avg,14.2
+Colombia,COL,11,Max,20.0
+Colombia,COL,11,Min,9.8
+Colombia,COL,12,Avg,13.9
+Colombia,COL,12,Max,20.5
+Colombia,COL,12,Min,8.0
+Cook Islands,,1,Avg,26.6
+Cook Islands,,1,Max,29.1
+Cook Islands,,1,Min,23.9
+Cook Islands,,2,Avg,26.7
+Cook Islands,,2,Max,29.7
+Cook Islands,,2,Min,23.9
+Cook Islands,,3,Avg,26.8
+Cook Islands,,3,Max,30.2
+Cook Islands,,3,Min,23.7
+Cook Islands,,4,Avg,26.0
+Cook Islands,,4,Max,29.1
+Cook Islands,,4,Min,23.0
+Cook Islands,,5,Avg,24.8
+Cook Islands,,5,Max,27.7
+Cook Islands,,5,Min,22.2
+Cook Islands,,6,Avg,23.6
+Cook Islands,,6,Max,26.8
+Cook Islands,,6,Min,20.6
+Cook Islands,,7,Avg,22.9
+Cook Islands,,7,Max,26.1
+Cook Islands,,7,Min,20.5
+Cook Islands,,8,Avg,22.7
+Cook Islands,,8,Max,25.9
+Cook Islands,,8,Min,19.9
+Cook Islands,,9,Avg,23.1
+Cook Islands,,9,Max,26.1
+Cook Islands,,9,Min,20.3
+Cook Islands,,10,Avg,23.4
+Cook Islands,,10,Max,26.6
+Cook Islands,,10,Min,20.5
+Cook Islands,,11,Avg,24.6
+Cook Islands,,11,Max,27.3
+Cook Islands,,11,Min,21.8
+Cook Islands,,12,Avg,25.7
+Cook Islands,,12,Max,28.5
+Cook Islands,,12,Min,23.0
+North Macedonia,MKD,1,Avg,1.5
+North Macedonia,MKD,1,Max,6.5
+North Macedonia,MKD,1,Min,-1.1
+North Macedonia,MKD,2,Avg,5.5
+North Macedonia,MKD,2,Max,11.6
+North Macedonia,MKD,2,Min,0.5
+North Macedonia,MKD,3,Avg,8.6
+North Macedonia,MKD,3,Max,14.4
+North Macedonia,MKD,3,Min,3.2
+North Macedonia,MKD,4,Avg,13.3
+North Macedonia,MKD,4,Max,19.4
+North Macedonia,MKD,4,Min,6.8
+North Macedonia,MKD,5,Avg,17.7
+North Macedonia,MKD,5,Max,24.2
+North Macedonia,MKD,5,Min,11.2
+North Macedonia,MKD,6,Avg,23.0
+North Macedonia,MKD,6,Max,30.1
+North Macedonia,MKD,6,Min,16.4
+North Macedonia,MKD,7,Avg,25.4
+North Macedonia,MKD,7,Max,33.0
+North Macedonia,MKD,7,Min,18.5
+North Macedonia,MKD,8,Avg,25.4
+North Macedonia,MKD,8,Max,33.4
+North Macedonia,MKD,8,Min,17.8
+North Macedonia,MKD,9,Avg,20.0
+North Macedonia,MKD,9,Max,27.5
+North Macedonia,MKD,9,Min,13.6
+North Macedonia,MKD,10,Avg,14.3
+North Macedonia,MKD,10,Max,21.8
+North Macedonia,MKD,10,Min,8.8
+North Macedonia,MKD,11,Avg,8.3
+North Macedonia,MKD,11,Max,13.9
+North Macedonia,MKD,11,Min,4.5
+North Macedonia,MKD,12,Avg,3.6
+North Macedonia,MKD,12,Max,7.9
+North Macedonia,MKD,12,Min,0.7
+Croatia,HRV,1,Avg,8.9
+Croatia,HRV,1,Max,12.3
+Croatia,HRV,1,Min,4.8
+Croatia,HRV,2,Avg,9.8
+Croatia,HRV,2,Max,13.7
+Croatia,HRV,2,Min,5.4
+Croatia,HRV,3,Avg,11.8
+Croatia,HRV,3,Max,15.3
+Croatia,HRV,3,Min,7.9
+Croatia,HRV,4,Avg,14.1
+Croatia,HRV,4,Max,17.7
+Croatia,HRV,4,Min,9.7
+Croatia,HRV,5,Avg,18.7
+Croatia,HRV,5,Max,22.1
+Croatia,HRV,5,Min,14.2
+Croatia,HRV,6,Avg,23.9
+Croatia,HRV,6,Max,27.5
+Croatia,HRV,6,Min,19.0
+Croatia,HRV,7,Avg,26.3
+Croatia,HRV,7,Max,29.8
+Croatia,HRV,7,Min,21.7
+Croatia,HRV,8,Avg,26.9
+Croatia,HRV,8,Max,30.4
+Croatia,HRV,8,Min,22.6
+Croatia,HRV,9,Avg,22.6
+Croatia,HRV,9,Max,26.2
+Croatia,HRV,9,Min,18.4
+Croatia,HRV,10,Avg,18.0
+Croatia,HRV,10,Max,21.9
+Croatia,HRV,10,Min,13.7
+Croatia,HRV,11,Avg,14.3
+Croatia,HRV,11,Max,17.9
+Croatia,HRV,11,Min,10.0
+Croatia,HRV,12,Avg,10.4
+Croatia,HRV,12,Max,13.6
+Croatia,HRV,12,Min,6.8
+Panama,PAN,1,Avg,25.0
+Panama,PAN,1,Max,28.5
+Panama,PAN,1,Min,22.6
+Panama,PAN,2,Avg,24.9
+Panama,PAN,2,Max,28.1
+Panama,PAN,2,Min,22.6
+Panama,PAN,3,Avg,25.5
+Panama,PAN,3,Max,28.7
+Panama,PAN,3,Min,23.1
+Panama,PAN,4,Avg,26.0
+Panama,PAN,4,Max,29.1
+Panama,PAN,4,Min,23.8
+Panama,PAN,5,Avg,26.9
+Panama,PAN,5,Max,29.9
+Panama,PAN,5,Min,24.7
+Panama,PAN,6,Avg,26.6
+Panama,PAN,6,Max,29.6
+Panama,PAN,6,Min,24.6
+Panama,PAN,7,Avg,26.2
+Panama,PAN,7,Max,29.0
+Panama,PAN,7,Min,24.2
+Panama,PAN,8,Avg,26.5
+Panama,PAN,8,Max,29.4
+Panama,PAN,8,Min,24.2
+Panama,PAN,9,Avg,26.7
+Panama,PAN,9,Max,29.6
+Panama,PAN,9,Min,24.4
+Panama,PAN,10,Avg,26.4
+Panama,PAN,10,Max,29.3
+Panama,PAN,10,Min,24.3
+Panama,PAN,11,Avg,25.7
+Panama,PAN,11,Max,28.6
+Panama,PAN,11,Min,23.7
+Panama,PAN,12,Avg,25.1
+Panama,PAN,12,Max,28.5
+Panama,PAN,12,Min,22.8
+Dominican Republic,DOM,1,Avg,24.8
+Dominican Republic,DOM,1,Max,29.4
+Dominican Republic,DOM,1,Min,21.1
+Dominican Republic,DOM,2,Avg,24.6
+Dominican Republic,DOM,2,Max,29.4
+Dominican Republic,DOM,2,Min,21.0
+Dominican Republic,DOM,3,Avg,25.2
+Dominican Republic,DOM,3,Max,29.7
+Dominican Republic,DOM,3,Min,21.2
+Dominican Republic,DOM,4,Avg,25.7
+Dominican Republic,DOM,4,Max,29.6
+Dominican Republic,DOM,4,Min,22.0
+Dominican Republic,DOM,5,Avg,26.7
+Dominican Republic,DOM,5,Max,30.7
+Dominican Republic,DOM,5,Min,23.5
+Dominican Republic,DOM,6,Avg,27.4
+Dominican Republic,DOM,6,Max,31.1
+Dominican Republic,DOM,6,Min,24.3
+Dominican Republic,DOM,7,Avg,27.6
+Dominican Republic,DOM,7,Max,31.5
+Dominican Republic,DOM,7,Min,23.9
+Dominican Republic,DOM,8,Avg,27.7
+Dominican Republic,DOM,8,Max,32.0
+Dominican Republic,DOM,8,Min,24.5
+Dominican Republic,DOM,9,Avg,27.8
+Dominican Republic,DOM,9,Max,32.1
+Dominican Republic,DOM,9,Min,24.3
+Dominican Republic,DOM,10,Avg,26.9
+Dominican Republic,DOM,10,Max,31.5
+Dominican Republic,DOM,10,Min,23.7
+Dominican Republic,DOM,11,Avg,26.0
+Dominican Republic,DOM,11,Max,30.5
+Dominican Republic,DOM,11,Min,22.8
+Dominican Republic,DOM,12,Avg,25.4
+Dominican Republic,DOM,12,Max,30.0
+Dominican Republic,DOM,12,Min,22.0
+Ecuador,ECU,1,Avg,20.6
+Ecuador,ECU,1,Max,24.5
+Ecuador,ECU,1,Min,17.2
+Ecuador,ECU,2,Avg,20.5
+Ecuador,ECU,2,Max,24.3
+Ecuador,ECU,2,Min,17.6
+Ecuador,ECU,3,Avg,20.7
+Ecuador,ECU,3,Max,24.5
+Ecuador,ECU,3,Min,17.7
+Ecuador,ECU,4,Avg,20.6
+Ecuador,ECU,4,Max,24.4
+Ecuador,ECU,4,Min,17.6
+Ecuador,ECU,5,Avg,20.5
+Ecuador,ECU,5,Max,24.0
+Ecuador,ECU,5,Min,17.8
+Ecuador,ECU,6,Avg,19.5
+Ecuador,ECU,6,Max,23.2
+Ecuador,ECU,6,Min,16.6
+Ecuador,ECU,7,Avg,19.5
+Ecuador,ECU,7,Max,23.5
+Ecuador,ECU,7,Min,16.3
+Ecuador,ECU,8,Avg,19.6
+Ecuador,ECU,8,Max,24.2
+Ecuador,ECU,8,Min,15.8
+Ecuador,ECU,9,Avg,20.4
+Ecuador,ECU,9,Max,25.3
+Ecuador,ECU,9,Min,16.2
+Ecuador,ECU,10,Avg,20.8
+Ecuador,ECU,10,Max,25.4
+Ecuador,ECU,10,Min,17.1
+Ecuador,ECU,11,Avg,20.6
+Ecuador,ECU,11,Max,24.8
+Ecuador,ECU,11,Min,17.2
+Ecuador,ECU,12,Avg,20.5
+Ecuador,ECU,12,Max,24.4
+Ecuador,ECU,12,Min,17.1
+Egypt,,1,Avg,15.0
+Egypt,,1,Max,19.0
+Egypt,,1,Min,11.2
+Egypt,,2,Avg,16.1
+Egypt,,2,Max,20.7
+Egypt,,2,Min,11.8
+Egypt,,3,Avg,19.1
+Egypt,,3,Max,24.1
+Egypt,,3,Min,14.5
+Egypt,,4,Avg,22.6
+Egypt,,4,Max,28.8
+Egypt,,4,Min,17.0
+Egypt,,5,Avg,26.5
+Egypt,,5,Max,32.9
+Egypt,,5,Min,20.7
+Egypt,,6,Avg,29.3
+Egypt,,6,Max,35.2
+Egypt,,6,Min,23.8
+Egypt,,7,Avg,30.3
+Egypt,,7,Max,35.7
+Egypt,,7,Min,25.4
+Egypt,,8,Avg,30.4
+Egypt,,8,Max,35.6
+Egypt,,8,Min,25.8
+Egypt,,9,Avg,28.8
+Egypt,,9,Max,34.0
+Egypt,,9,Min,24.4
+Egypt,,10,Avg,25.3
+Egypt,,10,Max,30.0
+Egypt,,10,Min,21.3
+Egypt,,11,Avg,21.0
+Egypt,,11,Max,25.3
+Egypt,,11,Min,17.1
+Egypt,,12,Avg,17.1
+Egypt,,12,Max,21.0
+Egypt,,12,Min,13.4
+Peru,PER,1,Avg,26.2
+Peru,PER,1,Max,31.9
+Peru,PER,1,Min,23.1
+Peru,PER,2,Avg,26.2
+Peru,PER,2,Max,31.9
+Peru,PER,2,Min,23.2
+Peru,PER,3,Avg,26.1
+Peru,PER,3,Max,31.4
+Peru,PER,3,Min,23.1
+Peru,PER,4,Avg,26.2
+Peru,PER,4,Max,31.5
+Peru,PER,4,Min,23.2
+Peru,PER,5,Avg,25.8
+Peru,PER,5,Max,31.2
+Peru,PER,5,Min,22.9
+Peru,PER,6,Avg,25.6
+Peru,PER,6,Max,31.0
+Peru,PER,6,Min,22.2
+Peru,PER,7,Avg,25.5
+Peru,PER,7,Max,31.3
+Peru,PER,7,Min,21.9
+Peru,PER,8,Avg,26.0
+Peru,PER,8,Max,32.6
+Peru,PER,8,Min,21.6
+Peru,PER,9,Avg,26.8
+Peru,PER,9,Max,33.6
+Peru,PER,9,Min,22.4
+Peru,PER,10,Avg,26.7
+Peru,PER,10,Max,32.8
+Peru,PER,10,Min,22.8
+Peru,PER,11,Avg,26.6
+Peru,PER,11,Max,32.4
+Peru,PER,11,Min,23.2
+Peru,PER,12,Avg,26.1
+Peru,PER,12,Max,31.4
+Peru,PER,12,Min,23.2
+France,FRA,1,Avg,7.7
+France,FRA,1,Max,12.3
+France,FRA,1,Min,3.6
+France,FRA,2,Avg,9.3
+France,FRA,2,Max,14.2
+France,FRA,2,Min,4.9
+France,FRA,3,Avg,11.5
+France,FRA,3,Max,16.8
+France,FRA,3,Min,6.6
+France,FRA,4,Avg,14.4
+France,FRA,4,Max,19.8
+France,FRA,4,Min,9.2
+France,FRA,5,Avg,18.5
+France,FRA,5,Max,23.9
+France,FRA,5,Min,13.3
+France,FRA,6,Avg,23.6
+France,FRA,6,Max,29.2
+France,FRA,6,Min,18.2
+France,FRA,7,Avg,26.3
+France,FRA,7,Max,32.3
+France,FRA,7,Min,20.7
+France,FRA,8,Avg,25.5
+France,FRA,8,Max,31.5
+France,FRA,8,Min,19.8
+France,FRA,9,Avg,21.4
+France,FRA,9,Max,26.9
+France,FRA,9,Min,16.5
+France,FRA,10,Avg,17.2
+France,FRA,10,Max,22.3
+France,FRA,10,Min,12.8
+France,FRA,11,Avg,12.0
+France,FRA,11,Max,16.5
+France,FRA,11,Min,8.1
+France,FRA,12,Avg,8.8
+France,FRA,12,Max,13.5
+France,FRA,12,Min,4.8
+Equatorial Guinea,GNQ,1,Avg,27.7
+Equatorial Guinea,GNQ,1,Max,32.0
+Equatorial Guinea,GNQ,1,Min,24.0
+Equatorial Guinea,GNQ,2,Avg,28.3
+Equatorial Guinea,GNQ,2,Max,32.4
+Equatorial Guinea,GNQ,2,Min,24.7
+Equatorial Guinea,GNQ,3,Avg,27.9
+Equatorial Guinea,GNQ,3,Max,31.8
+Equatorial Guinea,GNQ,3,Min,24.5
+Equatorial Guinea,GNQ,4,Avg,27.8
+Equatorial Guinea,GNQ,4,Max,31.7
+Equatorial Guinea,GNQ,4,Min,24.5
+Equatorial Guinea,GNQ,5,Avg,27.3
+Equatorial Guinea,GNQ,5,Max,31.1
+Equatorial Guinea,GNQ,5,Min,24.3
+Equatorial Guinea,GNQ,6,Avg,26.3
+Equatorial Guinea,GNQ,6,Max,29.8
+Equatorial Guinea,GNQ,6,Min,23.6
+Equatorial Guinea,GNQ,7,Avg,25.8
+Equatorial Guinea,GNQ,7,Max,29.1
+Equatorial Guinea,GNQ,7,Min,23.6
+Equatorial Guinea,GNQ,8,Avg,25.6
+Equatorial Guinea,GNQ,8,Max,28.6
+Equatorial Guinea,GNQ,8,Min,23.4
+Equatorial Guinea,GNQ,9,Avg,25.8
+Equatorial Guinea,GNQ,9,Max,29.0
+Equatorial Guinea,GNQ,9,Min,23.6
+Equatorial Guinea,GNQ,10,Avg,26.1
+Equatorial Guinea,GNQ,10,Max,29.5
+Equatorial Guinea,GNQ,10,Min,23.6
+Equatorial Guinea,GNQ,11,Avg,26.8
+Equatorial Guinea,GNQ,11,Max,30.4
+Equatorial Guinea,GNQ,11,Min,23.9
+Equatorial Guinea,GNQ,12,Avg,27.5
+Equatorial Guinea,GNQ,12,Max,31.6
+Equatorial Guinea,GNQ,12,Min,23.9
+Eswatini,SWZ,1,Avg,23.9
+Eswatini,SWZ,1,Max,27.7
+Eswatini,SWZ,1,Min,18.3
+Eswatini,SWZ,2,Avg,23.6
+Eswatini,SWZ,2,Max,27.1
+Eswatini,SWZ,2,Min,18.6
+Eswatini,SWZ,3,Avg,23.0
+Eswatini,SWZ,3,Max,26.9
+Eswatini,SWZ,3,Min,17.4
+Eswatini,SWZ,4,Avg,21.1
+Eswatini,SWZ,4,Max,25.2
+Eswatini,SWZ,4,Min,14.8
+Eswatini,SWZ,5,Avg,19.7
+Eswatini,SWZ,5,Max,23.9
+Eswatini,SWZ,5,Min,12.1
+Eswatini,SWZ,6,Avg,17.1
+Eswatini,SWZ,6,Max,22.2
+Eswatini,SWZ,6,Min,9.1
+Eswatini,SWZ,7,Avg,17.6
+Eswatini,SWZ,7,Max,22.6
+Eswatini,SWZ,7,Min,9.4
+Eswatini,SWZ,8,Avg,19.7
+Eswatini,SWZ,8,Max,23.7
+Eswatini,SWZ,8,Min,9.9
+Eswatini,SWZ,9,Avg,21.6
+Eswatini,SWZ,9,Max,26.7
+Eswatini,SWZ,9,Min,12.7
+Eswatini,SWZ,10,Avg,20.9
+Eswatini,SWZ,10,Max,26.0
+Eswatini,SWZ,10,Min,14.6
+Eswatini,SWZ,11,Avg,22.5
+Eswatini,SWZ,11,Max,27.2
+Eswatini,SWZ,11,Min,16.5
+Eswatini,SWZ,12,Avg,22.3
+Eswatini,SWZ,12,Max,26.4
+Eswatini,SWZ,12,Min,17.5
+Bulgaria,BGR,1,Avg,-0.2
+Bulgaria,BGR,1,Max,4.6
+Bulgaria,BGR,1,Min,-4.2
+Bulgaria,BGR,2,Avg,3.3
+Bulgaria,BGR,2,Max,9.3
+Bulgaria,BGR,2,Min,-1.5
+Bulgaria,BGR,3,Avg,6.1
+Bulgaria,BGR,3,Max,11.6
+Bulgaria,BGR,3,Min,0.6
+Bulgaria,BGR,4,Avg,11.2
+Bulgaria,BGR,4,Max,18.0
+Bulgaria,BGR,4,Min,4.9
+Bulgaria,BGR,5,Avg,15.5
+Bulgaria,BGR,5,Max,21.0
+Bulgaria,BGR,5,Min,9.5
+Bulgaria,BGR,6,Avg,19.9
+Bulgaria,BGR,6,Max,26.3
+Bulgaria,BGR,6,Min,13.7
+Bulgaria,BGR,7,Avg,22.5
+Bulgaria,BGR,7,Max,29.7
+Bulgaria,BGR,7,Min,15.3
+Bulgaria,BGR,8,Avg,22.4
+Bulgaria,BGR,8,Max,29.6
+Bulgaria,BGR,8,Min,15.0
+Bulgaria,BGR,9,Avg,17.8
+Bulgaria,BGR,9,Max,24.8
+Bulgaria,BGR,9,Min,11.1
+Bulgaria,BGR,10,Avg,11.8
+Bulgaria,BGR,10,Max,18.8
+Bulgaria,BGR,10,Min,5.8
+Bulgaria,BGR,11,Avg,6.6
+Bulgaria,BGR,11,Max,12.0
+Bulgaria,BGR,11,Min,2.0
+Bulgaria,BGR,12,Avg,2.1
+Bulgaria,BGR,12,Max,6.5
+Bulgaria,BGR,12,Min,-1.6
+San Marino,SMR,1,Avg,5.5
+San Marino,SMR,1,Max,9.7
+San Marino,SMR,1,Min,1.1
+San Marino,SMR,2,Avg,7.3
+San Marino,SMR,2,Max,11.5
+San Marino,SMR,2,Min,2.7
+San Marino,SMR,3,Avg,9.6
+San Marino,SMR,3,Max,14.2
+San Marino,SMR,3,Min,3.4
+San Marino,SMR,4,Avg,13.2
+San Marino,SMR,4,Max,17.8
+San Marino,SMR,4,Min,7.5
+San Marino,SMR,5,Avg,17.8
+San Marino,SMR,5,Max,22.0
+San Marino,SMR,5,Min,12.6
+San Marino,SMR,6,Avg,23.0
+San Marino,SMR,6,Max,27.4
+San Marino,SMR,6,Min,17.2
+San Marino,SMR,7,Avg,25.6
+San Marino,SMR,7,Max,29.6
+San Marino,SMR,7,Min,19.6
+San Marino,SMR,8,Avg,25.0
+San Marino,SMR,8,Max,29.3
+San Marino,SMR,8,Min,19.4
+San Marino,SMR,9,Avg,20.7
+San Marino,SMR,9,Max,25.2
+San Marino,SMR,9,Min,15.8
+San Marino,SMR,10,Avg,16.2
+San Marino,SMR,10,Max,20.1
+San Marino,SMR,10,Min,11.6
+San Marino,SMR,11,Avg,10.8
+San Marino,SMR,11,Max,14.3
+San Marino,SMR,11,Min,6.6
+San Marino,SMR,12,Avg,6.4
+San Marino,SMR,12,Max,10.3
+San Marino,SMR,12,Min,2.3
+Finland,FIN,1,Avg,-2.4
+Finland,FIN,1,Max,-0.5
+Finland,FIN,1,Min,-5.3
+Finland,FIN,2,Avg,-1.7
+Finland,FIN,2,Max,0.2
+Finland,FIN,2,Min,-4.5
+Finland,FIN,3,Avg,0.5
+Finland,FIN,3,Max,3.7
+Finland,FIN,3,Min,-2.6
+Finland,FIN,4,Avg,4.9
+Finland,FIN,4,Max,8.8
+Finland,FIN,4,Min,1.4
+Finland,FIN,5,Avg,11.3
+Finland,FIN,5,Max,15.7
+Finland,FIN,5,Min,7.0
+Finland,FIN,6,Avg,16.4
+Finland,FIN,6,Max,20.0
+Finland,FIN,6,Min,12.5
+Finland,FIN,7,Avg,18.1
+Finland,FIN,7,Max,21.8
+Finland,FIN,7,Min,14.9
+Finland,FIN,8,Avg,17.5
+Finland,FIN,8,Max,21.0
+Finland,FIN,8,Min,14.4
+Finland,FIN,9,Avg,13.1
+Finland,FIN,9,Max,16.2
+Finland,FIN,9,Min,10.2
+Finland,FIN,10,Avg,7.4
+Finland,FIN,10,Max,10.0
+Finland,FIN,10,Min,5.2
+Finland,FIN,11,Avg,3.3
+Finland,FIN,11,Max,5.3
+Finland,FIN,11,Min,0.9
+Finland,FIN,12,Avg,0.1
+Finland,FIN,12,Max,1.7
+Finland,FIN,12,Min,-2.9
+Sri Lanka,LKA,1,Avg,27.2
+Sri Lanka,LKA,1,Max,31.3
+Sri Lanka,LKA,1,Min,24.0
+Sri Lanka,LKA,2,Avg,27.9
+Sri Lanka,LKA,2,Max,32.1
+Sri Lanka,LKA,2,Min,24.7
+Sri Lanka,LKA,3,Avg,28.5
+Sri Lanka,LKA,3,Max,32.1
+Sri Lanka,LKA,3,Min,25.4
+Sri Lanka,LKA,4,Avg,28.9
+Sri Lanka,LKA,4,Max,32.3
+Sri Lanka,LKA,4,Min,25.8
+Sri Lanka,LKA,5,Avg,28.9
+Sri Lanka,LKA,5,Max,31.6
+Sri Lanka,LKA,5,Min,26.6
+Sri Lanka,LKA,6,Avg,28.7
+Sri Lanka,LKA,6,Max,31.0
+Sri Lanka,LKA,6,Min,26.3
+Sri Lanka,LKA,7,Avg,28.4
+Sri Lanka,LKA,7,Max,30.7
+Sri Lanka,LKA,7,Min,26.3
+Sri Lanka,LKA,8,Avg,28.2
+Sri Lanka,LKA,8,Max,30.5
+Sri Lanka,LKA,8,Min,26.1
+Sri Lanka,LKA,9,Avg,27.8
+Sri Lanka,LKA,9,Max,30.3
+Sri Lanka,LKA,9,Min,25.6
+Sri Lanka,LKA,10,Avg,27.5
+Sri Lanka,LKA,10,Max,30.2
+Sri Lanka,LKA,10,Min,25.1
+Sri Lanka,LKA,11,Avg,27.3
+Sri Lanka,LKA,11,Max,30.7
+Sri Lanka,LKA,11,Min,24.5
+Sri Lanka,LKA,12,Avg,27.4
+Sri Lanka,LKA,12,Max,31.1
+Sri Lanka,LKA,12,Min,24.3
+Senegal,SEN,1,Avg,22.5
+Senegal,SEN,1,Max,27.2
+Senegal,SEN,1,Min,20.0
+Senegal,SEN,2,Avg,21.6
+Senegal,SEN,2,Max,26.3
+Senegal,SEN,2,Min,19.1
+Senegal,SEN,3,Avg,21.4
+Senegal,SEN,3,Max,25.3
+Senegal,SEN,3,Min,18.8
+Senegal,SEN,4,Avg,22.0
+Senegal,SEN,4,Max,25.9
+Senegal,SEN,4,Min,19.7
+Senegal,SEN,5,Avg,23.3
+Senegal,SEN,5,Max,27.1
+Senegal,SEN,5,Min,21.5
+Senegal,SEN,6,Avg,26.1
+Senegal,SEN,6,Max,29.2
+Senegal,SEN,6,Min,24.0
+Senegal,SEN,7,Avg,27.6
+Senegal,SEN,7,Max,30.5
+Senegal,SEN,7,Min,25.6
+Senegal,SEN,8,Avg,28.1
+Senegal,SEN,8,Max,30.8
+Senegal,SEN,8,Min,25.9
+Senegal,SEN,9,Avg,28.1
+Senegal,SEN,9,Max,30.9
+Senegal,SEN,9,Min,25.4
+Senegal,SEN,10,Avg,28.5
+Senegal,SEN,10,Max,31.6
+Senegal,SEN,10,Min,25.7
+Senegal,SEN,11,Avg,26.8
+Senegal,SEN,11,Max,30.5
+Senegal,SEN,11,Min,23.9
+Senegal,SEN,12,Avg,24.5
+Senegal,SEN,12,Max,29.0
+Senegal,SEN,12,Min,21.8
+Singapore,SGP,1,Avg,27.4
+Singapore,SGP,1,Max,31.0
+Singapore,SGP,1,Min,25.1
+Singapore,SGP,2,Avg,27.8
+Singapore,SGP,2,Max,31.8
+Singapore,SGP,2,Min,25.1
+Singapore,SGP,3,Avg,28.5
+Singapore,SGP,3,Max,32.7
+Singapore,SGP,3,Min,25.6
+Singapore,SGP,4,Avg,28.9
+Singapore,SGP,4,Max,32.9
+Singapore,SGP,4,Min,25.9
+Singapore,SGP,5,Avg,29.2
+Singapore,SGP,5,Max,32.6
+Singapore,SGP,5,Min,26.5
+Singapore,SGP,6,Avg,28.7
+Singapore,SGP,6,Max,31.6
+Singapore,SGP,6,Min,26.0
+Singapore,SGP,7,Avg,28.8
+Singapore,SGP,7,Max,31.6
+Singapore,SGP,7,Min,26.4
+Singapore,SGP,8,Avg,28.6
+Singapore,SGP,8,Max,31.5
+Singapore,SGP,8,Min,26.2
+Singapore,SGP,9,Avg,28.6
+Singapore,SGP,9,Max,31.7
+Singapore,SGP,9,Min,26.2
+Singapore,SGP,10,Avg,28.7
+Singapore,SGP,10,Max,32.3
+Singapore,SGP,10,Min,25.9
+Singapore,SGP,11,Avg,28.0
+Singapore,SGP,11,Max,31.9
+Singapore,SGP,11,Min,25.4
+Singapore,SGP,12,Avg,27.8
+Singapore,SGP,12,Max,31.6
+Singapore,SGP,12,Min,25.4
+Slovenia,SVN,1,Avg,5.7
+Slovenia,SVN,1,Max,9.6
+Slovenia,SVN,1,Min,2.4
+Slovenia,SVN,2,Avg,7.3
+Slovenia,SVN,2,Max,11.4
+Slovenia,SVN,2,Min,3.6
+Slovenia,SVN,3,Avg,10.6
+Slovenia,SVN,3,Max,14.8
+Slovenia,SVN,3,Min,6.9
+Slovenia,SVN,4,Avg,13.4
+Slovenia,SVN,4,Max,18.0
+Slovenia,SVN,4,Min,8.2
+Slovenia,SVN,5,Avg,17.8
+Slovenia,SVN,5,Max,22.5
+Slovenia,SVN,5,Min,12.7
+Slovenia,SVN,6,Avg,22.8
+Slovenia,SVN,6,Max,27.9
+Slovenia,SVN,6,Min,17.2
+Slovenia,SVN,7,Avg,24.9
+Slovenia,SVN,7,Max,30.4
+Slovenia,SVN,7,Min,18.9
+Slovenia,SVN,8,Avg,24.6
+Slovenia,SVN,8,Max,30.2
+Slovenia,SVN,8,Min,18.8
+Slovenia,SVN,9,Avg,20.5
+Slovenia,SVN,9,Max,25.8
+Slovenia,SVN,9,Min,16.4
+Slovenia,SVN,10,Avg,15.6
+Slovenia,SVN,10,Max,20.2
+Slovenia,SVN,10,Min,11.8
+Slovenia,SVN,11,Avg,10.8
+Slovenia,SVN,11,Max,14.9
+Slovenia,SVN,11,Min,7.2
+Slovenia,SVN,12,Avg,6.9
+Slovenia,SVN,12,Max,11.1
+Slovenia,SVN,12,Min,3.6
+Malta,MLT,1,Avg,13.0
+Malta,MLT,1,Max,16.3
+Malta,MLT,1,Min,10.2
+Malta,MLT,2,Avg,13.1
+Malta,MLT,2,Max,16.6
+Malta,MLT,2,Min,10.0
+Malta,MLT,3,Avg,14.3
+Malta,MLT,3,Max,17.7
+Malta,MLT,3,Min,11.2
+Malta,MLT,4,Avg,16.4
+Malta,MLT,4,Max,19.9
+Malta,MLT,4,Min,13.0
+Malta,MLT,5,Avg,20.0
+Malta,MLT,5,Max,24.3
+Malta,MLT,5,Min,16.2
+Malta,MLT,6,Avg,24.7
+Malta,MLT,6,Max,29.8
+Malta,MLT,6,Min,20.7
+Malta,MLT,7,Avg,27.7
+Malta,MLT,7,Max,32.9
+Malta,MLT,7,Min,23.4
+Malta,MLT,8,Avg,27.8
+Malta,MLT,8,Max,32.4
+Malta,MLT,8,Min,24.0
+Malta,MLT,9,Avg,25.3
+Malta,MLT,9,Max,29.1
+Malta,MLT,9,Min,22.3
+Malta,MLT,10,Avg,21.8
+Malta,MLT,10,Max,25.4
+Malta,MLT,10,Min,18.6
+Malta,MLT,11,Avg,18.1
+Malta,MLT,11,Max,21.4
+Malta,MLT,11,Min,15.2
+Malta,MLT,12,Avg,14.7
+Malta,MLT,12,Max,17.7
+Malta,MLT,12,Min,12.2
+Guyana,GUY,1,Avg,27.1
+Guyana,GUY,1,Max,29.6
+Guyana,GUY,1,Min,24.0
+Guyana,GUY,2,Avg,27.2
+Guyana,GUY,2,Max,29.4
+Guyana,GUY,2,Min,24.4
+Guyana,GUY,3,Avg,27.6
+Guyana,GUY,3,Max,30.2
+Guyana,GUY,3,Min,24.6
+Guyana,GUY,4,Avg,28.0
+Guyana,GUY,4,Max,30.6
+Guyana,GUY,4,Min,24.9
+Guyana,GUY,5,Avg,27.6
+Guyana,GUY,5,Max,30.0
+Guyana,GUY,5,Min,24.9
+Guyana,GUY,6,Avg,27.4
+Guyana,GUY,6,Max,30.0
+Guyana,GUY,6,Min,24.6
+Guyana,GUY,7,Avg,27.7
+Guyana,GUY,7,Max,30.7
+Guyana,GUY,7,Min,24.5
+Guyana,GUY,8,Avg,28.4
+Guyana,GUY,8,Max,31.3
+Guyana,GUY,8,Min,24.8
+Guyana,GUY,9,Avg,29.2
+Guyana,GUY,9,Max,31.9
+Guyana,GUY,9,Min,25.3
+Guyana,GUY,10,Avg,29.1
+Guyana,GUY,10,Max,32.0
+Guyana,GUY,10,Min,25.3
+Guyana,GUY,11,Avg,28.2
+Guyana,GUY,11,Max,31.1
+Guyana,GUY,11,Min,24.7
+Guyana,GUY,12,Avg,27.4
+Guyana,GUY,12,Max,29.8
+Guyana,GUY,12,Min,24.1
+Vietnam,,1,Avg,22.2
+Vietnam,,1,Max,25.2
+Vietnam,,1,Min,19.9
+Vietnam,,2,Avg,23.1
+Vietnam,,2,Max,26.5
+Vietnam,,2,Min,20.9
+Vietnam,,3,Avg,25.5
+Vietnam,,3,Max,29.3
+Vietnam,,3,Min,23.1
+Vietnam,,4,Avg,27.3
+Vietnam,,4,Max,31.4
+Vietnam,,4,Min,24.7
+Vietnam,,5,Avg,29.3
+Vietnam,,5,Max,33.9
+Vietnam,,5,Min,26.1
+Vietnam,,6,Avg,30.6
+Vietnam,,6,Max,35.9
+Vietnam,,6,Min,26.8
+Vietnam,,7,Avg,29.9
+Vietnam,,7,Max,34.9
+Vietnam,,7,Min,26.6
+Vietnam,,8,Avg,30.0
+Vietnam,,8,Max,35.2
+Vietnam,,8,Min,26.6
+Vietnam,,9,Avg,28.8
+Vietnam,,9,Max,32.9
+Vietnam,,9,Min,25.5
+Vietnam,,10,Avg,26.8
+Vietnam,,10,Max,29.8
+Vietnam,,10,Min,24.2
+Vietnam,,11,Avg,25.6
+Vietnam,,11,Max,28.5
+Vietnam,,11,Min,23.3
+Vietnam,,12,Avg,22.9
+Vietnam,,12,Max,25.6
+Vietnam,,12,Min,21.1
+India,IND,1,Avg,19.4
+India,IND,1,Max,25.3
+India,IND,1,Min,14.3
+India,IND,2,Avg,23.3
+India,IND,2,Max,29.2
+India,IND,2,Min,17.8
+India,IND,3,Avg,27.6
+India,IND,3,Max,33.1
+India,IND,3,Min,22.4
+India,IND,4,Avg,30.5
+India,IND,4,Max,36.0
+India,IND,4,Min,25.7
+India,IND,5,Avg,30.8
+India,IND,5,Max,35.1
+India,IND,5,Min,26.4
+India,IND,6,Avg,30.6
+India,IND,6,Max,34.5
+India,IND,6,Min,27.3
+India,IND,7,Avg,29.6
+India,IND,7,Max,32.8
+India,IND,7,Min,27.1
+India,IND,8,Avg,29.4
+India,IND,8,Max,32.7
+India,IND,8,Min,26.8
+India,IND,9,Avg,29.4
+India,IND,9,Max,33.1
+India,IND,9,Min,26.6
+India,IND,10,Avg,28.2
+India,IND,10,Max,32.2
+India,IND,10,Min,24.6
+India,IND,11,Avg,24.6
+India,IND,11,Max,29.9
+India,IND,11,Min,19.8
+India,IND,12,Avg,20.6
+India,IND,12,Max,25.9
+India,IND,12,Min,15.4
+Hungary,HUN,1,Avg,1.0
+Hungary,HUN,1,Max,4.1
+Hungary,HUN,1,Min,-2.1
+Hungary,HUN,2,Avg,4.0
+Hungary,HUN,2,Max,8.0
+Hungary,HUN,2,Min,0.3
+Hungary,HUN,3,Avg,7.3
+Hungary,HUN,3,Max,13.1
+Hungary,HUN,3,Min,2.8
+Hungary,HUN,4,Avg,12.2
+Hungary,HUN,4,Max,17.8
+Hungary,HUN,4,Min,6.4
+Hungary,HUN,5,Avg,16.7
+Hungary,HUN,5,Max,22.1
+Hungary,HUN,5,Min,11.5
+Hungary,HUN,6,Avg,21.9
+Hungary,HUN,6,Max,27.4
+Hungary,HUN,6,Min,16.0
+Hungary,HUN,7,Avg,23.6
+Hungary,HUN,7,Max,29.4
+Hungary,HUN,7,Min,17.5
+Hungary,HUN,8,Avg,23.3
+Hungary,HUN,8,Max,29.3
+Hungary,HUN,8,Min,17.6
+Hungary,HUN,9,Avg,18.0
+Hungary,HUN,9,Max,23.6
+Hungary,HUN,9,Min,12.7
+Hungary,HUN,10,Avg,12.0
+Hungary,HUN,10,Max,17.1
+Hungary,HUN,10,Min,7.4
+Hungary,HUN,11,Avg,6.3
+Hungary,HUN,11,Max,9.9
+Hungary,HUN,11,Min,3.1
+Hungary,HUN,12,Avg,2.3
+Hungary,HUN,12,Max,5.0
+Hungary,HUN,12,Min,-0.3
+Monaco,MCO,1,Avg,8.2
+Monaco,MCO,1,Max,12.3
+Monaco,MCO,1,Min,5.1
+Monaco,MCO,2,Avg,9.2
+Monaco,MCO,2,Max,13.4
+Monaco,MCO,2,Min,5.5
+Monaco,MCO,3,Avg,12.2
+Monaco,MCO,3,Max,15.9
+Monaco,MCO,3,Min,8.7
+Monaco,MCO,4,Avg,13.4
+Monaco,MCO,4,Max,17.5
+Monaco,MCO,4,Min,9.2
+Monaco,MCO,5,Avg,16.9
+Monaco,MCO,5,Max,20.9
+Monaco,MCO,5,Min,12.7
+Monaco,MCO,6,Avg,21.9
+Monaco,MCO,6,Max,25.7
+Monaco,MCO,6,Min,17.8
+Monaco,MCO,7,Avg,25.0
+Monaco,MCO,7,Max,29.1
+Monaco,MCO,7,Min,20.6
+Monaco,MCO,8,Avg,24.7
+Monaco,MCO,8,Max,29.2
+Monaco,MCO,8,Min,20.4
+Monaco,MCO,9,Avg,20.9
+Monaco,MCO,9,Max,25.2
+Monaco,MCO,9,Min,17.0
+Monaco,MCO,10,Avg,16.8
+Monaco,MCO,10,Max,20.7
+Monaco,MCO,10,Min,13.6
+Monaco,MCO,11,Avg,12.1
+Monaco,MCO,11,Max,15.7
+Monaco,MCO,11,Min,9.2
+Monaco,MCO,12,Avg,9.0
+Monaco,MCO,12,Max,12.9
+Monaco,MCO,12,Min,6.0
+Taiwan,,1,Avg,16.9
+Taiwan,,1,Max,20.2
+Taiwan,,1,Min,14.4
+Taiwan,,2,Avg,17.5
+Taiwan,,2,Max,21.3
+Taiwan,,2,Min,14.7
+Taiwan,,3,Avg,19.8
+Taiwan,,3,Max,23.9
+Taiwan,,3,Min,16.5
+Taiwan,,4,Avg,23.0
+Taiwan,,4,Max,27.2
+Taiwan,,4,Min,19.6
+Taiwan,,5,Avg,26.2
+Taiwan,,5,Max,30.3
+Taiwan,,5,Min,23.0
+Taiwan,,6,Avg,29.3
+Taiwan,,6,Max,33.6
+Taiwan,,6,Min,26.0
+Taiwan,,7,Avg,30.8
+Taiwan,,7,Max,35.5
+Taiwan,,7,Min,27.4
+Taiwan,,8,Avg,30.2
+Taiwan,,8,Max,34.8
+Taiwan,,8,Min,26.9
+Taiwan,,9,Avg,28.5
+Taiwan,,9,Max,32.5
+Taiwan,,9,Min,25.5
+Taiwan,,10,Avg,25.1
+Taiwan,,10,Max,28.2
+Taiwan,,10,Min,22.8
+Taiwan,,11,Avg,22.6
+Taiwan,,11,Max,25.6
+Taiwan,,11,Min,20.2
+Taiwan,,12,Avg,18.5
+Taiwan,,12,Max,21.4
+Taiwan,,12,Min,16.1
+New Caledonia,NCL,1,Avg,26.1
+New Caledonia,NCL,1,Max,29.4
+New Caledonia,NCL,1,Min,23.5
+New Caledonia,NCL,2,Avg,26.8
+New Caledonia,NCL,2,Max,30.1
+New Caledonia,NCL,2,Min,24.3
+New Caledonia,NCL,3,Avg,26.2
+New Caledonia,NCL,3,Max,29.4
+New Caledonia,NCL,3,Min,23.8
+New Caledonia,NCL,4,Avg,24.7
+New Caledonia,NCL,4,Max,27.6
+New Caledonia,NCL,4,Min,22.3
+New Caledonia,NCL,5,Avg,22.7
+New Caledonia,NCL,5,Max,25.8
+New Caledonia,NCL,5,Min,20.3
+New Caledonia,NCL,6,Avg,21.4
+New Caledonia,NCL,6,Max,24.5
+New Caledonia,NCL,6,Min,19.0
+New Caledonia,NCL,7,Avg,20.8
+New Caledonia,NCL,7,Max,24.1
+New Caledonia,NCL,7,Min,18.1
+New Caledonia,NCL,8,Avg,20.5
+New Caledonia,NCL,8,Max,23.9
+New Caledonia,NCL,8,Min,17.6
+New Caledonia,NCL,9,Avg,21.5
+New Caledonia,NCL,9,Max,24.9
+New Caledonia,NCL,9,Min,18.5
+New Caledonia,NCL,10,Avg,23.0
+New Caledonia,NCL,10,Max,26.6
+New Caledonia,NCL,10,Min,20.0
+New Caledonia,NCL,11,Avg,24.1
+New Caledonia,NCL,11,Max,27.7
+New Caledonia,NCL,11,Min,21.2
+New Caledonia,NCL,12,Avg,25.9
+New Caledonia,NCL,12,Max,29.2
+New Caledonia,NCL,12,Min,23.1
+Kenya,KEN,1,Avg,20.8
+Kenya,KEN,1,Max,26.3
+Kenya,KEN,1,Min,15.6
+Kenya,KEN,2,Avg,21.6
+Kenya,KEN,2,Max,27.5
+Kenya,KEN,2,Min,16.1
+Kenya,KEN,3,Avg,21.8
+Kenya,KEN,3,Max,28.0
+Kenya,KEN,3,Min,16.8
+Kenya,KEN,4,Avg,20.6
+Kenya,KEN,4,Max,25.8
+Kenya,KEN,4,Min,16.5
+Kenya,KEN,5,Avg,19.6
+Kenya,KEN,5,Max,24.8
+Kenya,KEN,5,Min,15.8
+Kenya,KEN,6,Avg,18.6
+Kenya,KEN,6,Max,23.5
+Kenya,KEN,6,Min,14.0
+Kenya,KEN,7,Avg,18.0
+Kenya,KEN,7,Max,23.0
+Kenya,KEN,7,Min,13.3
+Kenya,KEN,8,Avg,18.3
+Kenya,KEN,8,Max,23.9
+Kenya,KEN,8,Min,13.4
+Kenya,KEN,9,Avg,19.4
+Kenya,KEN,9,Max,25.6
+Kenya,KEN,9,Min,14.2
+Kenya,KEN,10,Avg,20.6
+Kenya,KEN,10,Max,26.5
+Kenya,KEN,10,Min,15.5
+Kenya,KEN,11,Avg,19.9
+Kenya,KEN,11,Max,25.3
+Kenya,KEN,11,Min,16.2
+Kenya,KEN,12,Avg,20.0
+Kenya,KEN,12,Max,25.2
+Kenya,KEN,12,Min,16.0
+Lesotho,LSO,1,Avg,18.9
+Lesotho,LSO,1,Max,25.3
+Lesotho,LSO,1,Min,13.4
+Lesotho,LSO,2,Avg,18.7
+Lesotho,LSO,2,Max,24.9
+Lesotho,LSO,2,Min,13.3
+Lesotho,LSO,3,Avg,17.2
+Lesotho,LSO,3,Max,23.8
+Lesotho,LSO,3,Min,11.5
+Lesotho,LSO,4,Avg,13.5
+Lesotho,LSO,4,Max,20.4
+Lesotho,LSO,4,Min,8.0
+Lesotho,LSO,5,Avg,11.1
+Lesotho,LSO,5,Max,19.1
+Lesotho,LSO,5,Min,5.2
+Lesotho,LSO,6,Avg,7.1
+Lesotho,LSO,6,Max,14.7
+Lesotho,LSO,6,Min,1.5
+Lesotho,LSO,7,Avg,6.6
+Lesotho,LSO,7,Max,14.6
+Lesotho,LSO,7,Min,0.4
+Lesotho,LSO,8,Avg,9.4
+Lesotho,LSO,8,Max,17.6
+Lesotho,LSO,8,Min,2.7
+Lesotho,LSO,9,Avg,14.2
+Lesotho,LSO,9,Max,22.2
+Lesotho,LSO,9,Min,7.3
+Lesotho,LSO,10,Avg,16.2
+Lesotho,LSO,10,Max,23.6
+Lesotho,LSO,10,Min,9.5
+Lesotho,LSO,11,Avg,17.3
+Lesotho,LSO,11,Max,24.4
+Lesotho,LSO,11,Min,11.2
+Lesotho,LSO,12,Avg,17.7
+Lesotho,LSO,12,Max,23.8
+Lesotho,LSO,12,Min,12.7
+Qatar,QAT,1,Avg,19.1
+Qatar,QAT,1,Max,23.2
+Qatar,QAT,1,Min,15.7
+Qatar,QAT,2,Avg,19.8
+Qatar,QAT,2,Max,24.0
+Qatar,QAT,2,Min,16.0
+Qatar,QAT,3,Avg,23.3
+Qatar,QAT,3,Max,27.7
+Qatar,QAT,3,Min,19.3
+Qatar,QAT,4,Avg,27.9
+Qatar,QAT,4,Max,33.2
+Qatar,QAT,4,Min,23.4
+Qatar,QAT,5,Avg,33.3
+Qatar,QAT,5,Max,38.9
+Qatar,QAT,5,Min,28.2
+Qatar,QAT,6,Avg,36.6
+Qatar,QAT,6,Max,42.3
+Qatar,QAT,6,Min,31.4
+Qatar,QAT,7,Avg,37.2
+Qatar,QAT,7,Max,42.2
+Qatar,QAT,7,Min,32.9
+Qatar,QAT,8,Avg,36.7
+Qatar,QAT,8,Max,41.8
+Qatar,QAT,8,Min,32.8
+Qatar,QAT,9,Avg,34.7
+Qatar,QAT,9,Max,39.7
+Qatar,QAT,9,Min,30.7
+Qatar,QAT,10,Avg,31.3
+Qatar,QAT,10,Max,35.8
+Qatar,QAT,10,Min,27.5
+Qatar,QAT,11,Avg,26.3
+Qatar,QAT,11,Max,30.2
+Qatar,QAT,11,Min,23.0
+Qatar,QAT,12,Avg,21.4
+Qatar,QAT,12,Max,25.3
+Qatar,QAT,12,Min,18.2
+Kazakhstan,KAZ,1,Avg,-13.8
+Kazakhstan,KAZ,1,Max,-9.5
+Kazakhstan,KAZ,1,Min,-17.7
+Kazakhstan,KAZ,2,Avg,-12.0
+Kazakhstan,KAZ,2,Max,-7.2
+Kazakhstan,KAZ,2,Min,-15.4
+Kazakhstan,KAZ,3,Avg,-5.0
+Kazakhstan,KAZ,3,Max,-0.9
+Kazakhstan,KAZ,3,Min,-9.0
+Kazakhstan,KAZ,4,Avg,7.5
+Kazakhstan,KAZ,4,Max,13.3
+Kazakhstan,KAZ,4,Min,2.1
+Kazakhstan,KAZ,5,Avg,15.0
+Kazakhstan,KAZ,5,Max,21.9
+Kazakhstan,KAZ,5,Min,9.2
+Kazakhstan,KAZ,6,Avg,19.6
+Kazakhstan,KAZ,6,Max,25.3
+Kazakhstan,KAZ,6,Min,13.4
+Kazakhstan,KAZ,7,Avg,21.6
+Kazakhstan,KAZ,7,Max,27.7
+Kazakhstan,KAZ,7,Min,16.2
+Kazakhstan,KAZ,8,Avg,19.3
+Kazakhstan,KAZ,8,Max,25.3
+Kazakhstan,KAZ,8,Min,13.6
+Kazakhstan,KAZ,9,Avg,12.4
+Kazakhstan,KAZ,9,Max,17.7
+Kazakhstan,KAZ,9,Min,7.4
+Kazakhstan,KAZ,10,Avg,4.6
+Kazakhstan,KAZ,10,Max,9.7
+Kazakhstan,KAZ,10,Min,1.1
+Kazakhstan,KAZ,11,Avg,-5.4
+Kazakhstan,KAZ,11,Max,-1.6
+Kazakhstan,KAZ,11,Min,-7.8
+Kazakhstan,KAZ,12,Avg,-11.2
+Kazakhstan,KAZ,12,Max,-8.1
+Kazakhstan,KAZ,12,Min,-14.7
+Laos,,1,Avg,21.9
+Laos,,1,Max,29.1
+Laos,,1,Min,14.7
+Laos,,2,Avg,24.2
+Laos,,2,Max,32.7
+Laos,,2,Min,16.2
+Laos,,3,Avg,27.0
+Laos,,3,Max,35.3
+Laos,,3,Min,19.9
+Laos,,4,Avg,29.2
+Laos,,4,Max,36.4
+Laos,,4,Min,22.2
+Laos,,5,Avg,29.9
+Laos,,5,Max,36.2
+Laos,,5,Min,24.2
+Laos,,6,Avg,29.5
+Laos,,6,Max,34.6
+Laos,,6,Min,24.8
+Laos,,7,Avg,28.8
+Laos,,7,Max,33.9
+Laos,,7,Min,24.7
+Laos,,8,Avg,28.1
+Laos,,8,Max,32.2
+Laos,,8,Min,24.3
+Laos,,9,Avg,28.3
+Laos,,9,Max,33.0
+Laos,,9,Min,23.6
+Laos,,10,Avg,27.3
+Laos,,10,Max,32.4
+Laos,,10,Min,21.8
+Laos,,11,Avg,25.3
+Laos,,11,Max,31.2
+Laos,,11,Min,18.8
+Laos,,12,Avg,22.1
+Laos,,12,Max,28.8
+Laos,,12,Min,15.5
+Lithuania,LTU,1,Avg,-1.7
+Lithuania,LTU,1,Max,1.0
+Lithuania,LTU,1,Min,-3.2
+Lithuania,LTU,2,Avg,-0.5
+Lithuania,LTU,2,Max,2.6
+Lithuania,LTU,2,Min,-2.7
+Lithuania,LTU,3,Avg,2.5
+Lithuania,LTU,3,Max,7.1
+Lithuania,LTU,3,Min,-0.5
+Lithuania,LTU,4,Avg,7.6
+Lithuania,LTU,4,Max,12.7
+Lithuania,LTU,4,Min,2.6
+Lithuania,LTU,5,Avg,13.2
+Lithuania,LTU,5,Max,17.8
+Lithuania,LTU,5,Min,6.6
+Lithuania,LTU,6,Avg,17.8
+Lithuania,LTU,6,Max,24.2
+Lithuania,LTU,6,Min,12.7
+Lithuania,LTU,7,Avg,18.5
+Lithuania,LTU,7,Max,23.9
+Lithuania,LTU,7,Min,13.6
+Lithuania,LTU,8,Avg,18.7
+Lithuania,LTU,8,Max,24.4
+Lithuania,LTU,8,Min,13.6
+Lithuania,LTU,9,Avg,14.0
+Lithuania,LTU,9,Max,19.5
+Lithuania,LTU,9,Min,9.4
+Lithuania,LTU,10,Avg,8.2
+Lithuania,LTU,10,Max,12.7
+Lithuania,LTU,10,Min,5.6
+Lithuania,LTU,11,Avg,3.6
+Lithuania,LTU,11,Max,5.5
+Lithuania,LTU,11,Min,1.6
+Lithuania,LTU,12,Avg,0.4
+Lithuania,LTU,12,Max,1.5
+Lithuania,LTU,12,Min,-2.0
+Montenegro,MNE,1,Avg,6.5
+Montenegro,MNE,1,Max,10.9
+Montenegro,MNE,1,Min,3.1
+Montenegro,MNE,2,Avg,9.0
+Montenegro,MNE,2,Max,13.8
+Montenegro,MNE,2,Min,4.4
+Montenegro,MNE,3,Avg,12.1
+Montenegro,MNE,3,Max,17.5
+Montenegro,MNE,3,Min,6.8
+Montenegro,MNE,4,Avg,15.8
+Montenegro,MNE,4,Max,20.1
+Montenegro,MNE,4,Min,9.4
+Montenegro,MNE,5,Avg,20.3
+Montenegro,MNE,5,Max,24.9
+Montenegro,MNE,5,Min,14.2
+Montenegro,MNE,6,Avg,25.8
+Montenegro,MNE,6,Max,31.2
+Montenegro,MNE,6,Min,19.4
+Montenegro,MNE,7,Avg,29.4
+Montenegro,MNE,7,Max,35.2
+Montenegro,MNE,7,Min,22.6
+Montenegro,MNE,8,Avg,28.8
+Montenegro,MNE,8,Max,34.5
+Montenegro,MNE,8,Min,22.0
+Montenegro,MNE,9,Avg,23.2
+Montenegro,MNE,9,Max,29.3
+Montenegro,MNE,9,Min,17.8
+Montenegro,MNE,10,Avg,17.3
+Montenegro,MNE,10,Max,22.8
+Montenegro,MNE,10,Min,12.6
+Montenegro,MNE,11,Avg,12.3
+Montenegro,MNE,11,Max,16.9
+Montenegro,MNE,11,Min,8.5
+Montenegro,MNE,12,Avg,8.2
+Montenegro,MNE,12,Max,12.1
+Montenegro,MNE,12,Min,5.0
+Malaysia,MYS,1,Avg,26.4
+Malaysia,MYS,1,Max,30.6
+Malaysia,MYS,1,Min,23.8
+Malaysia,MYS,2,Avg,26.4
+Malaysia,MYS,2,Max,30.5
+Malaysia,MYS,2,Min,23.8
+Malaysia,MYS,3,Avg,26.9
+Malaysia,MYS,3,Max,31.5
+Malaysia,MYS,3,Min,23.8
+Malaysia,MYS,4,Avg,27.3
+Malaysia,MYS,4,Max,32.7
+Malaysia,MYS,4,Min,24.1
+Malaysia,MYS,5,Avg,27.6
+Malaysia,MYS,5,Max,32.9
+Malaysia,MYS,5,Min,24.4
+Malaysia,MYS,6,Avg,27.3
+Malaysia,MYS,6,Max,32.6
+Malaysia,MYS,6,Min,23.9
+Malaysia,MYS,7,Avg,27.6
+Malaysia,MYS,7,Max,32.8
+Malaysia,MYS,7,Min,23.9
+Malaysia,MYS,8,Avg,27.3
+Malaysia,MYS,8,Max,32.7
+Malaysia,MYS,8,Min,23.8
+Malaysia,MYS,9,Avg,27.2
+Malaysia,MYS,9,Max,32.5
+Malaysia,MYS,9,Min,23.9
+Malaysia,MYS,10,Avg,26.9
+Malaysia,MYS,10,Max,32.4
+Malaysia,MYS,10,Min,23.8
+Malaysia,MYS,11,Avg,26.7
+Malaysia,MYS,11,Max,32.1
+Malaysia,MYS,11,Min,23.8
+Malaysia,MYS,12,Avg,26.6
+Malaysia,MYS,12,Max,31.4
+Malaysia,MYS,12,Min,23.8
+Mauritius,MUS,1,Avg,24.2
+Mauritius,MUS,1,Max,28.5
+Mauritius,MUS,1,Min,22.4
+Mauritius,MUS,2,Avg,24.2
+Mauritius,MUS,2,Max,27.6
+Mauritius,MUS,2,Min,21.9
+Mauritius,MUS,3,Avg,24.2
+Mauritius,MUS,3,Max,28.1
+Mauritius,MUS,3,Min,22.3
+Mauritius,MUS,4,Avg,23.4
+Mauritius,MUS,4,Max,27.5
+Mauritius,MUS,4,Min,21.7
+Mauritius,MUS,5,Avg,21.5
+Mauritius,MUS,5,Max,25.4
+Mauritius,MUS,5,Min,20.1
+Mauritius,MUS,6,Avg,19.7
+Mauritius,MUS,6,Max,23.7
+Mauritius,MUS,6,Min,18.1
+Mauritius,MUS,7,Avg,18.9
+Mauritius,MUS,7,Max,22.8
+Mauritius,MUS,7,Min,17.2
+Mauritius,MUS,8,Avg,19.0
+Mauritius,MUS,8,Max,23.6
+Mauritius,MUS,8,Min,17.3
+Mauritius,MUS,9,Avg,19.8
+Mauritius,MUS,9,Max,24.3
+Mauritius,MUS,9,Min,17.9
+Mauritius,MUS,10,Avg,20.9
+Mauritius,MUS,10,Max,25.9
+Mauritius,MUS,10,Min,18.8
+Mauritius,MUS,11,Avg,22.3
+Mauritius,MUS,11,Max,26.9
+Mauritius,MUS,11,Min,20.1
+Mauritius,MUS,12,Avg,23.6
+Mauritius,MUS,12,Max,27.4
+Mauritius,MUS,12,Min,21.5
+Oman,OMN,1,Avg,23.9
+Oman,OMN,1,Max,27.9
+Oman,OMN,1,Min,20.2
+Oman,OMN,2,Avg,24.4
+Oman,OMN,2,Max,28.3
+Oman,OMN,2,Min,20.9
+Oman,OMN,3,Avg,26.7
+Oman,OMN,3,Max,30.5
+Oman,OMN,3,Min,23.0
+Oman,OMN,4,Avg,28.8
+Oman,OMN,4,Max,32.0
+Oman,OMN,4,Min,25.8
+Oman,OMN,5,Avg,30.2
+Oman,OMN,5,Max,33.2
+Oman,OMN,5,Min,28.0
+Oman,OMN,6,Avg,29.8
+Oman,OMN,6,Max,32.2
+Oman,OMN,6,Min,28.1
+Oman,OMN,7,Avg,26.6
+Oman,OMN,7,Max,28.4
+Oman,OMN,7,Min,25.4
+Oman,OMN,8,Avg,25.7
+Oman,OMN,8,Max,27.5
+Oman,OMN,8,Min,24.5
+Oman,OMN,9,Avg,27.3
+Oman,OMN,9,Max,30.0
+Oman,OMN,9,Min,25.4
+Oman,OMN,10,Avg,27.5
+Oman,OMN,10,Max,30.9
+Oman,OMN,10,Min,24.2
+Oman,OMN,11,Avg,27.1
+Oman,OMN,11,Max,31.1
+Oman,OMN,11,Min,23.5
+Oman,OMN,12,Avg,25.3
+Oman,OMN,12,Max,29.4
+Oman,OMN,12,Min,21.6
+South Africa,ZAF,1,Avg,22.8
+South Africa,ZAF,1,Max,27.5
+South Africa,ZAF,1,Min,18.5
+South Africa,ZAF,2,Avg,22.7
+South Africa,ZAF,2,Max,27.6
+South Africa,ZAF,2,Min,18.4
+South Africa,ZAF,3,Avg,21.9
+South Africa,ZAF,3,Max,27.5
+South Africa,ZAF,3,Min,16.7
+South Africa,ZAF,4,Avg,18.6
+South Africa,ZAF,4,Max,24.6
+South Africa,ZAF,4,Min,13.2
+South Africa,ZAF,5,Avg,15.9
+South Africa,ZAF,5,Max,23.3
+South Africa,ZAF,5,Min,9.3
+South Africa,ZAF,6,Avg,12.4
+South Africa,ZAF,6,Max,20.3
+South Africa,ZAF,6,Min,5.0
+South Africa,ZAF,7,Avg,12.7
+South Africa,ZAF,7,Max,21.1
+South Africa,ZAF,7,Min,4.9
+South Africa,ZAF,8,Avg,16.1
+South Africa,ZAF,8,Max,24.2
+South Africa,ZAF,8,Min,8.3
+South Africa,ZAF,9,Avg,19.9
+South Africa,ZAF,9,Max,27.2
+South Africa,ZAF,9,Min,12.4
+South Africa,ZAF,10,Avg,22.0
+South Africa,ZAF,10,Max,28.1
+South Africa,ZAF,10,Min,15.4
+South Africa,ZAF,11,Avg,22.6
+South Africa,ZAF,11,Max,28.0
+South Africa,ZAF,11,Min,17.1
+South Africa,ZAF,12,Avg,22.7
+South Africa,ZAF,12,Max,27.5
+South Africa,ZAF,12,Min,18.2
+Moldova,MDA,1,Avg,-0.3
+Moldova,MDA,1,Max,3.6
+Moldova,MDA,1,Min,-3.2
+Moldova,MDA,2,Avg,1.8
+Moldova,MDA,2,Max,6.9
+Moldova,MDA,2,Min,-1.9
+Moldova,MDA,3,Avg,5.9
+Moldova,MDA,3,Max,11.6
+Moldova,MDA,3,Min,2.8
+Moldova,MDA,4,Avg,11.4
+Moldova,MDA,4,Max,17.0
+Moldova,MDA,4,Min,5.1
+Moldova,MDA,5,Avg,16.6
+Moldova,MDA,5,Max,22.2
+Moldova,MDA,5,Min,10.0
+Moldova,MDA,6,Avg,22.0
+Moldova,MDA,6,Max,27.6
+Moldova,MDA,6,Min,16.2
+Moldova,MDA,7,Avg,23.7
+Moldova,MDA,7,Max,29.6
+Moldova,MDA,7,Min,17.1
+Moldova,MDA,8,Avg,23.8
+Moldova,MDA,8,Max,30.0
+Moldova,MDA,8,Min,16.9
+Moldova,MDA,9,Avg,18.5
+Moldova,MDA,9,Max,24.5
+Moldova,MDA,9,Min,12.6
+Moldova,MDA,10,Avg,11.6
+Moldova,MDA,10,Max,17.3
+Moldova,MDA,10,Min,6.9
+Moldova,MDA,11,Avg,5.5
+Moldova,MDA,11,Max,9.3
+Moldova,MDA,11,Min,2.0
+Moldova,MDA,12,Avg,1.9
+Moldova,MDA,12,Max,4.5
+Moldova,MDA,12,Min,-1.0
+Suriname,SUR,1,Avg,26.1
+Suriname,SUR,1,Max,30.2
+Suriname,SUR,1,Min,23.1
+Suriname,SUR,2,Avg,26.4
+Suriname,SUR,2,Max,30.4
+Suriname,SUR,2,Min,23.3
+Suriname,SUR,3,Avg,26.8
+Suriname,SUR,3,Max,31.0
+Suriname,SUR,3,Min,23.6
+Suriname,SUR,4,Avg,26.7
+Suriname,SUR,4,Max,30.8
+Suriname,SUR,4,Min,23.7
+Suriname,SUR,5,Avg,26.5
+Suriname,SUR,5,Max,30.7
+Suriname,SUR,5,Min,23.7
+Suriname,SUR,6,Avg,26.5
+Suriname,SUR,6,Max,31.6
+Suriname,SUR,6,Min,23.2
+Suriname,SUR,7,Avg,26.8
+Suriname,SUR,7,Max,32.3
+Suriname,SUR,7,Min,23.2
+Suriname,SUR,8,Avg,27.1
+Suriname,SUR,8,Max,32.7
+Suriname,SUR,8,Min,23.5
+Suriname,SUR,9,Avg,28.1
+Suriname,SUR,9,Max,33.8
+Suriname,SUR,9,Min,24.1
+Suriname,SUR,10,Avg,28.1
+Suriname,SUR,10,Max,33.7
+Suriname,SUR,10,Min,24.4
+Suriname,SUR,11,Avg,27.3
+Suriname,SUR,11,Max,32.5
+Suriname,SUR,11,Min,23.8
+Suriname,SUR,12,Avg,26.5
+Suriname,SUR,12,Max,30.7
+Suriname,SUR,12,Min,23.3
+Thailand,THA,1,Avg,20.5
+Thailand,THA,1,Max,28.3
+Thailand,THA,1,Min,14.5
+Thailand,THA,2,Avg,22.3
+Thailand,THA,2,Max,31.3
+Thailand,THA,2,Min,15.0
+Thailand,THA,3,Avg,25.5
+Thailand,THA,3,Max,34.5
+Thailand,THA,3,Min,18.1
+Thailand,THA,4,Avg,27.4
+Thailand,THA,4,Max,35.6
+Thailand,THA,4,Min,21.0
+Thailand,THA,5,Avg,28.4
+Thailand,THA,5,Max,35.1
+Thailand,THA,5,Min,23.5
+Thailand,THA,6,Avg,27.8
+Thailand,THA,6,Max,33.1
+Thailand,THA,6,Min,24.0
+Thailand,THA,7,Avg,27.3
+Thailand,THA,7,Max,32.2
+Thailand,THA,7,Min,23.8
+Thailand,THA,8,Avg,26.7
+Thailand,THA,8,Max,31.3
+Thailand,THA,8,Min,23.4
+Thailand,THA,9,Avg,26.7
+Thailand,THA,9,Max,31.8
+Thailand,THA,9,Min,23.0
+Thailand,THA,10,Avg,25.6
+Thailand,THA,10,Max,31.0
+Thailand,THA,10,Min,21.5
+Thailand,THA,11,Avg,23.8
+Thailand,THA,11,Max,30.3
+Thailand,THA,11,Min,18.7
+Thailand,THA,12,Avg,21.2
+Thailand,THA,12,Max,28.3
+Thailand,THA,12,Min,15.3
+United Kingdom,GBR,1,Avg,7.4
+United Kingdom,GBR,1,Max,9.4
+United Kingdom,GBR,1,Min,5.2
+United Kingdom,GBR,2,Avg,7.6
+United Kingdom,GBR,2,Max,9.6
+United Kingdom,GBR,2,Min,5.4
+United Kingdom,GBR,3,Avg,8.0
+United Kingdom,GBR,3,Max,10.5
+United Kingdom,GBR,3,Min,5.7
+United Kingdom,GBR,4,Avg,9.6
+United Kingdom,GBR,4,Max,12.7
+United Kingdom,GBR,4,Min,6.8
+United Kingdom,GBR,5,Avg,11.9
+United Kingdom,GBR,5,Max,15.2
+United Kingdom,GBR,5,Min,9.2
+United Kingdom,GBR,6,Avg,14.6
+United Kingdom,GBR,6,Max,17.7
+United Kingdom,GBR,6,Min,11.9
+United Kingdom,GBR,7,Avg,16.2
+United Kingdom,GBR,7,Max,19.3
+United Kingdom,GBR,7,Min,13.6
+United Kingdom,GBR,8,Avg,16.3
+United Kingdom,GBR,8,Max,19.2
+United Kingdom,GBR,8,Min,13.8
+United Kingdom,GBR,9,Avg,14.9
+United Kingdom,GBR,9,Max,17.6
+United Kingdom,GBR,9,Min,12.5
+United Kingdom,GBR,10,Avg,12.6
+United Kingdom,GBR,10,Max,14.9
+United Kingdom,GBR,10,Min,10.4
+United Kingdom,GBR,11,Avg,10.1
+United Kingdom,GBR,11,Max,11.9
+United Kingdom,GBR,11,Min,8.0
+United Kingdom,GBR,12,Avg,9.0
+United Kingdom,GBR,12,Max,10.8
+United Kingdom,GBR,12,Min,7.0
+Nicaragua,NIC,1,Avg,27.0
+Nicaragua,NIC,1,Max,32.7
+Nicaragua,NIC,1,Min,22.0
+Nicaragua,NIC,2,Avg,27.5
+Nicaragua,NIC,2,Max,33.4
+Nicaragua,NIC,2,Min,22.1
+Nicaragua,NIC,3,Avg,28.6
+Nicaragua,NIC,3,Max,34.5
+Nicaragua,NIC,3,Min,23.0
+Nicaragua,NIC,4,Avg,29.8
+Nicaragua,NIC,4,Max,35.4
+Nicaragua,NIC,4,Min,24.3
+Nicaragua,NIC,5,Avg,29.1
+Nicaragua,NIC,5,Max,34.4
+Nicaragua,NIC,5,Min,25.0
+Nicaragua,NIC,6,Avg,27.6
+Nicaragua,NIC,6,Max,32.2
+Nicaragua,NIC,6,Min,24.2
+Nicaragua,NIC,7,Avg,27.6
+Nicaragua,NIC,7,Max,32.7
+Nicaragua,NIC,7,Min,24.1
+Nicaragua,NIC,8,Avg,27.8
+Nicaragua,NIC,8,Max,32.8
+Nicaragua,NIC,8,Min,24.0
+Nicaragua,NIC,9,Avg,27.6
+Nicaragua,NIC,9,Max,32.8
+Nicaragua,NIC,9,Min,23.8
+Nicaragua,NIC,10,Avg,27.2
+Nicaragua,NIC,10,Max,31.8
+Nicaragua,NIC,10,Min,23.4
+Nicaragua,NIC,11,Avg,26.9
+Nicaragua,NIC,11,Max,31.7
+Nicaragua,NIC,11,Min,23.2
+Nicaragua,NIC,12,Avg,26.8
+Nicaragua,NIC,12,Max,32.0
+Nicaragua,NIC,12,Min,22.2
+Puerto Rico,PRI,1,Avg,25.7
+Puerto Rico,PRI,1,Max,28.9
+Puerto Rico,PRI,1,Min,22.9
+Puerto Rico,PRI,2,Avg,25.6
+Puerto Rico,PRI,2,Max,28.8
+Puerto Rico,PRI,2,Min,22.7
+Puerto Rico,PRI,3,Avg,25.8
+Puerto Rico,PRI,3,Max,29.1
+Puerto Rico,PRI,3,Min,22.8
+Puerto Rico,PRI,4,Avg,26.6
+Puerto Rico,PRI,4,Max,30.0
+Puerto Rico,PRI,4,Min,23.7
+Puerto Rico,PRI,5,Avg,27.8
+Puerto Rico,PRI,5,Max,31.3
+Puerto Rico,PRI,5,Min,24.7
+Puerto Rico,PRI,6,Avg,28.5
+Puerto Rico,PRI,6,Max,32.0
+Puerto Rico,PRI,6,Min,25.7
+Puerto Rico,PRI,7,Avg,28.6
+Puerto Rico,PRI,7,Max,31.7
+Puerto Rico,PRI,7,Min,25.9
+Puerto Rico,PRI,8,Avg,28.9
+Puerto Rico,PRI,8,Max,31.9
+Puerto Rico,PRI,8,Min,26.1
+Puerto Rico,PRI,9,Avg,28.9
+Puerto Rico,PRI,9,Max,32.2
+Puerto Rico,PRI,9,Min,26.1
+Puerto Rico,PRI,10,Avg,28.5
+Puerto Rico,PRI,10,Max,31.9
+Puerto Rico,PRI,10,Min,25.7
+Puerto Rico,PRI,11,Avg,27.4
+Puerto Rico,PRI,11,Max,30.5
+Puerto Rico,PRI,11,Min,24.6
+Puerto Rico,PRI,12,Avg,26.5
+Puerto Rico,PRI,12,Max,29.5
+Puerto Rico,PRI,12,Min,23.8
+Paraguay,PRY,1,Avg,28.5
+Paraguay,PRY,1,Max,35.4
+Paraguay,PRY,1,Min,23.5
+Paraguay,PRY,2,Avg,27.5
+Paraguay,PRY,2,Max,34.4
+Paraguay,PRY,2,Min,22.4
+Paraguay,PRY,3,Avg,26.3
+Paraguay,PRY,3,Max,33.3
+Paraguay,PRY,3,Min,21.9
+Paraguay,PRY,4,Avg,23.9
+Paraguay,PRY,4,Max,29.9
+Paraguay,PRY,4,Min,19.2
+Paraguay,PRY,5,Avg,19.5
+Paraguay,PRY,5,Max,25.5
+Paraguay,PRY,5,Min,15.1
+Paraguay,PRY,6,Avg,18.5
+Paraguay,PRY,6,Max,25.4
+Paraguay,PRY,6,Min,14.1
+Paraguay,PRY,7,Avg,18.4
+Paraguay,PRY,7,Max,25.5
+Paraguay,PRY,7,Min,13.2
+Paraguay,PRY,8,Avg,20.5
+Paraguay,PRY,8,Max,27.9
+Paraguay,PRY,8,Min,14.3
+Paraguay,PRY,9,Avg,22.6
+Paraguay,PRY,9,Max,30.4
+Paraguay,PRY,9,Min,17.3
+Paraguay,PRY,10,Avg,24.5
+Paraguay,PRY,10,Max,32.0
+Paraguay,PRY,10,Min,20.0
+Paraguay,PRY,11,Avg,25.8
+Paraguay,PRY,11,Max,33.0
+Paraguay,PRY,11,Min,21.0
+Paraguay,PRY,12,Avg,27.4
+Paraguay,PRY,12,Max,34.4
+Paraguay,PRY,12,Min,22.0
+Philippines,PHL,1,Avg,26.9
+Philippines,PHL,1,Max,29.9
+Philippines,PHL,1,Min,24.2
+Philippines,PHL,2,Avg,27.3
+Philippines,PHL,2,Max,30.6
+Philippines,PHL,2,Min,24.2
+Philippines,PHL,3,Avg,28.6
+Philippines,PHL,3,Max,32.4
+Philippines,PHL,3,Min,25.2
+Philippines,PHL,4,Avg,30.0
+Philippines,PHL,4,Max,34.0
+Philippines,PHL,4,Min,26.4
+Philippines,PHL,5,Avg,30.6
+Philippines,PHL,5,Max,34.4
+Philippines,PHL,5,Min,27.2
+Philippines,PHL,6,Avg,29.7
+Philippines,PHL,6,Max,33.2
+Philippines,PHL,6,Min,26.4
+Philippines,PHL,7,Avg,28.7
+Philippines,PHL,7,Max,32.0
+Philippines,PHL,7,Min,25.8
+Philippines,PHL,8,Avg,28.8
+Philippines,PHL,8,Max,31.6
+Philippines,PHL,8,Min,26.0
+Philippines,PHL,9,Avg,28.7
+Philippines,PHL,9,Max,31.8
+Philippines,PHL,9,Min,25.8
+Philippines,PHL,10,Avg,28.7
+Philippines,PHL,10,Max,31.7
+Philippines,PHL,10,Min,25.8
+Philippines,PHL,11,Avg,28.6
+Philippines,PHL,11,Max,31.8
+Philippines,PHL,11,Min,25.5
+Philippines,PHL,12,Avg,27.6
+Philippines,PHL,12,Max,30.7
+Philippines,PHL,12,Min,24.9
+Switzerland,CHE,1,Avg,1.5
+Switzerland,CHE,1,Max,4.4
+Switzerland,CHE,1,Min,-1.3
+Switzerland,CHE,2,Avg,3.2
+Switzerland,CHE,2,Max,7.6
+Switzerland,CHE,2,Min,-0.6
+Switzerland,CHE,3,Avg,5.6
+Switzerland,CHE,3,Max,11.1
+Switzerland,CHE,3,Min,0.4
+Switzerland,CHE,4,Avg,9.3
+Switzerland,CHE,4,Max,15.2
+Switzerland,CHE,4,Min,3.6
+Switzerland,CHE,5,Avg,13.1
+Switzerland,CHE,5,Max,18.1
+Switzerland,CHE,5,Min,8.5
+Switzerland,CHE,6,Avg,18.3
+Switzerland,CHE,6,Max,24.0
+Switzerland,CHE,6,Min,13.0
+Switzerland,CHE,7,Avg,19.9
+Switzerland,CHE,7,Max,25.7
+Switzerland,CHE,7,Min,14.5
+Switzerland,CHE,8,Avg,19.4
+Switzerland,CHE,8,Max,25.2
+Switzerland,CHE,8,Min,14.4
+Switzerland,CHE,9,Avg,15.1
+Switzerland,CHE,9,Max,20.6
+Switzerland,CHE,9,Min,10.4
+Switzerland,CHE,10,Avg,10.3
+Switzerland,CHE,10,Max,14.9
+Switzerland,CHE,10,Min,6.3
+Switzerland,CHE,11,Avg,5.0
+Switzerland,CHE,11,Max,7.9
+Switzerland,CHE,11,Min,2.3
+Switzerland,CHE,12,Avg,2.1
+Switzerland,CHE,12,Max,4.6
+Switzerland,CHE,12,Min,-0.4
+Portugal,PRT,1,Avg,10.2
+Portugal,PRT,1,Max,14.6
+Portugal,PRT,1,Min,6.7
+Portugal,PRT,2,Avg,11.4
+Portugal,PRT,2,Max,15.5
+Portugal,PRT,2,Min,8.1
+Portugal,PRT,3,Avg,12.7
+Portugal,PRT,3,Max,17.9
+Portugal,PRT,3,Min,8.8
+Portugal,PRT,4,Avg,14.1
+Portugal,PRT,4,Max,18.1
+Portugal,PRT,4,Min,10.6
+Portugal,PRT,5,Avg,16.4
+Portugal,PRT,5,Max,20.5
+Portugal,PRT,5,Min,12.8
+Portugal,PRT,6,Avg,17.9
+Portugal,PRT,6,Max,21.8
+Portugal,PRT,6,Min,14.5
+Portugal,PRT,7,Avg,20.1
+Portugal,PRT,7,Max,24.7
+Portugal,PRT,7,Min,16.1
+Portugal,PRT,8,Avg,20.0
+Portugal,PRT,8,Max,24.7
+Portugal,PRT,8,Min,15.9
+Portugal,PRT,9,Avg,18.7
+Portugal,PRT,9,Max,23.5
+Portugal,PRT,9,Min,15.0
+Portugal,PRT,10,Avg,16.8
+Portugal,PRT,10,Max,21.0
+Portugal,PRT,10,Min,13.6
+Portugal,PRT,11,Avg,13.2
+Portugal,PRT,11,Max,16.6
+Portugal,PRT,11,Min,10.5
+Portugal,PRT,12,Avg,11.4
+Portugal,PRT,12,Max,15.4
+Portugal,PRT,12,Min,8.6
+Sierra Leone,SLE,1,Avg,27.6
+Sierra Leone,SLE,1,Max,31.2
+Sierra Leone,SLE,1,Min,24.1
+Sierra Leone,SLE,2,Avg,27.9
+Sierra Leone,SLE,2,Max,31.5
+Sierra Leone,SLE,2,Min,24.8
+Sierra Leone,SLE,3,Avg,28.1
+Sierra Leone,SLE,3,Max,31.5
+Sierra Leone,SLE,3,Min,25.4
+Sierra Leone,SLE,4,Avg,28.5
+Sierra Leone,SLE,4,Max,31.5
+Sierra Leone,SLE,4,Min,25.9
+Sierra Leone,SLE,5,Avg,28.3
+Sierra Leone,SLE,5,Max,31.5
+Sierra Leone,SLE,5,Min,25.6
+Sierra Leone,SLE,6,Avg,27.3
+Sierra Leone,SLE,6,Max,29.9
+Sierra Leone,SLE,6,Min,24.9
+Sierra Leone,SLE,7,Avg,26.4
+Sierra Leone,SLE,7,Max,28.5
+Sierra Leone,SLE,7,Min,24.2
+Sierra Leone,SLE,8,Avg,26.2
+Sierra Leone,SLE,8,Max,28.1
+Sierra Leone,SLE,8,Min,24.2
+Sierra Leone,SLE,9,Avg,26.7
+Sierra Leone,SLE,9,Max,29.1
+Sierra Leone,SLE,9,Min,24.3
+Sierra Leone,SLE,10,Avg,27.1
+Sierra Leone,SLE,10,Max,29.9
+Sierra Leone,SLE,10,Min,24.3
+Sierra Leone,SLE,11,Avg,27.7
+Sierra Leone,SLE,11,Max,30.9
+Sierra Leone,SLE,11,Min,24.9
+Sierra Leone,SLE,12,Avg,27.6
+Sierra Leone,SLE,12,Max,31.1
+Sierra Leone,SLE,12,Min,24.4
+Quebec,,1,Avg,-7.9
+Quebec,,1,Max,-4.0
+Quebec,,1,Min,-11.8
+Quebec,,2,Avg,-7.2
+Quebec,,2,Max,-2.8
+Quebec,,2,Min,-11.8
+Quebec,,3,Avg,-1.8
+Quebec,,3,Max,2.4
+Quebec,,3,Min,-6.0
+Quebec,,4,Avg,6.3
+Quebec,,4,Max,11.0
+Quebec,,4,Min,1.5
+Quebec,,5,Avg,14.7
+Quebec,,5,Max,20.2
+Quebec,,5,Min,9.0
+Quebec,,6,Avg,19.4
+Quebec,,6,Max,24.4
+Quebec,,6,Min,14.2
+Quebec,,7,Avg,22.6
+Quebec,,7,Max,27.4
+Quebec,,7,Min,17.7
+Quebec,,8,Avg,21.5
+Quebec,,8,Max,26.1
+Quebec,,8,Min,16.8
+Quebec,,9,Avg,17.4
+Quebec,,9,Max,22.2
+Quebec,,9,Min,12.4
+Quebec,,10,Avg,10.2
+Quebec,,10,Max,14.6
+Quebec,,10,Min,5.8
+Quebec,,11,Avg,2.7
+Quebec,,11,Max,6.3
+Quebec,,11,Min,-1.3
+Quebec,,12,Avg,-3.3
+Quebec,,12,Max,0.0
+Quebec,,12,Min,-6.7
+Réunion,,1,Avg,26.6
+Réunion,,1,Max,30.7
+Réunion,,1,Min,20.5
+Réunion,,2,Avg,26.8
+Réunion,,2,Max,30.7
+Réunion,,2,Min,23.8
+Réunion,,3,Avg,26.4
+Réunion,,3,Max,30.6
+Réunion,,3,Min,23.7
+Réunion,,4,Avg,25.6
+Réunion,,4,Max,29.6
+Réunion,,4,Min,22.6
+Réunion,,5,Avg,24.0
+Réunion,,5,Max,28.0
+Réunion,,5,Min,20.9
+Réunion,,6,Avg,22.4
+Réunion,,6,Max,26.2
+Réunion,,6,Min,19.2
+Réunion,,7,Avg,21.8
+Réunion,,7,Max,25.6
+Réunion,,7,Min,17.9
+Réunion,,8,Avg,21.8
+Réunion,,8,Max,26.0
+Réunion,,8,Min,18.6
+Réunion,,9,Avg,22.5
+Réunion,,9,Max,26.6
+Réunion,,9,Min,19.1
+Réunion,,10,Avg,23.8
+Réunion,,10,Max,27.7
+Réunion,,10,Min,20.3
+Réunion,,11,Avg,25.0
+Réunion,,11,Max,28.8
+Réunion,,11,Min,21.6
+Réunion,,12,Avg,26.4
+Réunion,,12,Max,30.4
+Réunion,,12,Min,23.1
+Romania,ROU,1,Avg,2.9
+Romania,ROU,1,Max,6.3
+Romania,ROU,1,Min,0.0
+Romania,ROU,2,Avg,4.7
+Romania,ROU,2,Max,8.2
+Romania,ROU,2,Min,1.7
+Romania,ROU,3,Avg,7.0
+Romania,ROU,3,Max,10.8
+Romania,ROU,3,Min,3.9
+Romania,ROU,4,Avg,11.6
+Romania,ROU,4,Max,15.8
+Romania,ROU,4,Min,8.0
+Romania,ROU,5,Avg,16.8
+Romania,ROU,5,Max,20.8
+Romania,ROU,5,Min,13.2
+Romania,ROU,6,Avg,22.2
+Romania,ROU,6,Max,26.4
+Romania,ROU,6,Min,18.3
+Romania,ROU,7,Avg,24.5
+Romania,ROU,7,Max,28.7
+Romania,ROU,7,Min,20.2
+Romania,ROU,8,Avg,24.8
+Romania,ROU,8,Max,28.8
+Romania,ROU,8,Min,20.8
+Romania,ROU,9,Avg,20.6
+Romania,ROU,9,Max,24.7
+Romania,ROU,9,Min,16.7
+Romania,ROU,10,Avg,14.8
+Romania,ROU,10,Max,18.6
+Romania,ROU,10,Min,11.4
+Romania,ROU,11,Avg,9.5
+Romania,ROU,11,Max,13.0
+Romania,ROU,11,Min,6.6
+Romania,ROU,12,Avg,5.2
+Romania,ROU,12,Max,8.7
+Romania,ROU,12,Min,2.4
+Saint Lucia,,1,Avg,25.5
+Saint Lucia,,1,Max,28.5
+Saint Lucia,,1,Min,23.1
+Saint Lucia,,2,Avg,25.6
+Saint Lucia,,2,Max,28.6
+Saint Lucia,,2,Min,23.2
+Saint Lucia,,3,Avg,25.9
+Saint Lucia,,3,Max,29.0
+Saint Lucia,,3,Min,23.4
+Saint Lucia,,4,Avg,26.7
+Saint Lucia,,4,Max,29.8
+Saint Lucia,,4,Min,24.2
+Saint Lucia,,5,Avg,27.5
+Saint Lucia,,5,Max,30.5
+Saint Lucia,,5,Min,25.0
+Saint Lucia,,6,Avg,27.7
+Saint Lucia,,6,Max,30.6
+Saint Lucia,,6,Min,25.3
+Saint Lucia,,7,Avg,27.6
+Saint Lucia,,7,Max,30.4
+Saint Lucia,,7,Min,25.1
+Saint Lucia,,8,Avg,27.8
+Saint Lucia,,8,Max,30.5
+Saint Lucia,,8,Min,25.4
+Saint Lucia,,9,Avg,28.0
+Saint Lucia,,9,Max,31.1
+Saint Lucia,,9,Min,25.3
+Saint Lucia,,10,Avg,27.7
+Saint Lucia,,10,Max,30.7
+Saint Lucia,,10,Min,25.1
+Saint Lucia,,11,Avg,27.0
+Saint Lucia,,11,Max,29.9
+Saint Lucia,,11,Min,24.6
+Saint Lucia,,12,Avg,26.2
+Saint Lucia,,12,Max,29.1
+Saint Lucia,,12,Min,23.8
+São Tomé and Príncipe,,1,Avg,26.6
+São Tomé and Príncipe,,1,Max,29.8
+São Tomé and Príncipe,,1,Min,24.4
+São Tomé and Príncipe,,2,Avg,27.1
+São Tomé and Príncipe,,2,Max,30.6
+São Tomé and Príncipe,,2,Min,24.5
+São Tomé and Príncipe,,3,Avg,27.1
+São Tomé and Príncipe,,3,Max,29.8
+São Tomé and Príncipe,,3,Min,25.2
+São Tomé and Príncipe,,4,Avg,27.1
+São Tomé and Príncipe,,4,Max,29.8
+São Tomé and Príncipe,,4,Min,25.0
+São Tomé and Príncipe,,5,Avg,27.2
+São Tomé and Príncipe,,5,Max,30.6
+São Tomé and Príncipe,,5,Min,24.8
+São Tomé and Príncipe,,6,Avg,25.9
+São Tomé and Príncipe,,6,Max,29.0
+São Tomé and Príncipe,,6,Min,23.9
+São Tomé and Príncipe,,7,Avg,25.0
+São Tomé and Príncipe,,7,Max,28.2
+São Tomé and Príncipe,,7,Min,23.0
+São Tomé and Príncipe,,8,Avg,24.9
+São Tomé and Príncipe,,8,Max,28.2
+São Tomé and Príncipe,,8,Min,23.0
+São Tomé and Príncipe,,9,Avg,25.7
+São Tomé and Príncipe,,9,Max,29.4
+São Tomé and Príncipe,,9,Min,23.6
+São Tomé and Príncipe,,10,Avg,25.8
+São Tomé and Príncipe,,10,Max,28.7
+São Tomé and Príncipe,,10,Min,24.1
+São Tomé and Príncipe,,11,Avg,25.8
+São Tomé and Príncipe,,11,Max,28.4
+São Tomé and Príncipe,,11,Min,24.1
+São Tomé and Príncipe,,12,Avg,26.2
+São Tomé and Príncipe,,12,Max,29.4
+São Tomé and Príncipe,,12,Min,24.1
+Seychelles,SYC,1,Avg,27.5
+Seychelles,SYC,1,Max,30.2
+Seychelles,SYC,1,Min,25.2
+Seychelles,SYC,2,Avg,28.1
+Seychelles,SYC,2,Max,30.9
+Seychelles,SYC,2,Min,25.8
+Seychelles,SYC,3,Avg,28.7
+Seychelles,SYC,3,Max,31.8
+Seychelles,SYC,3,Min,26.2
+Seychelles,SYC,4,Avg,28.7
+Seychelles,SYC,4,Max,31.8
+Seychelles,SYC,4,Min,26.1
+Seychelles,SYC,5,Avg,28.5
+Seychelles,SYC,5,Max,31.2
+Seychelles,SYC,5,Min,26.2
+Seychelles,SYC,6,Avg,27.5
+Seychelles,SYC,6,Max,29.8
+Seychelles,SYC,6,Min,25.6
+Seychelles,SYC,7,Avg,26.4
+Seychelles,SYC,7,Max,28.6
+Seychelles,SYC,7,Min,24.7
+Seychelles,SYC,8,Avg,26.4
+Seychelles,SYC,8,Max,28.7
+Seychelles,SYC,8,Min,24.7
+Seychelles,SYC,9,Avg,27.0
+Seychelles,SYC,9,Max,29.6
+Seychelles,SYC,9,Min,25.1
+Seychelles,SYC,10,Avg,27.7
+Seychelles,SYC,10,Max,30.4
+Seychelles,SYC,10,Min,25.5
+Seychelles,SYC,11,Avg,27.7
+Seychelles,SYC,11,Max,30.9
+Seychelles,SYC,11,Min,25.2
+Seychelles,SYC,12,Avg,27.6
+Seychelles,SYC,12,Max,30.6
+Seychelles,SYC,12,Min,25.3
+Ukraine,UKR,1,Avg,0.6
+Ukraine,UKR,1,Max,3.8
+Ukraine,UKR,1,Min,-2.2
+Ukraine,UKR,2,Avg,2.3
+Ukraine,UKR,2,Max,5.5
+Ukraine,UKR,2,Min,-0.8
+Ukraine,UKR,3,Avg,5.6
+Ukraine,UKR,3,Max,9.3
+Ukraine,UKR,3,Min,2.3
+Ukraine,UKR,4,Avg,10.6
+Ukraine,UKR,4,Max,14.2
+Ukraine,UKR,4,Min,6.8
+Ukraine,UKR,5,Avg,16.1
+Ukraine,UKR,5,Max,20.0
+Ukraine,UKR,5,Min,11.9
+Ukraine,UKR,6,Avg,22.0
+Ukraine,UKR,6,Max,26.7
+Ukraine,UKR,6,Min,17.6
+Ukraine,UKR,7,Avg,24.2
+Ukraine,UKR,7,Max,29.4
+Ukraine,UKR,7,Min,19.5
+Ukraine,UKR,8,Avg,24.5
+Ukraine,UKR,8,Max,29.5
+Ukraine,UKR,8,Min,19.6
+Ukraine,UKR,9,Avg,19.3
+Ukraine,UKR,9,Max,23.9
+Ukraine,UKR,9,Min,14.9
+Ukraine,UKR,10,Avg,12.9
+Ukraine,UKR,10,Max,16.7
+Ukraine,UKR,10,Min,9.2
+Ukraine,UKR,11,Avg,7.0
+Ukraine,UKR,11,Max,10.0
+Ukraine,UKR,11,Min,4.2
+Ukraine,UKR,12,Avg,3.1
+Ukraine,UKR,12,Max,5.7
+Ukraine,UKR,12,Min,0.6
+Madagascar,MDG,1,Avg,21.1
+Madagascar,MDG,1,Max,26.9
+Madagascar,MDG,1,Min,17.3
+Madagascar,MDG,2,Avg,21.1
+Madagascar,MDG,2,Max,27.0
+Madagascar,MDG,2,Min,17.2
+Madagascar,MDG,3,Avg,21.0
+Madagascar,MDG,3,Max,26.9
+Madagascar,MDG,3,Min,17.1
+Madagascar,MDG,4,Avg,19.9
+Madagascar,MDG,4,Max,26.2
+Madagascar,MDG,4,Min,15.8
+Madagascar,MDG,5,Avg,17.6
+Madagascar,MDG,5,Max,23.9
+Madagascar,MDG,5,Min,13.2
+Madagascar,MDG,6,Avg,15.4
+Madagascar,MDG,6,Max,21.4
+Madagascar,MDG,6,Min,11.2
+Madagascar,MDG,7,Avg,14.7
+Madagascar,MDG,7,Max,21.2
+Madagascar,MDG,7,Min,10.0
+Madagascar,MDG,8,Avg,15.6
+Madagascar,MDG,8,Max,22.6
+Madagascar,MDG,8,Min,10.5
+Madagascar,MDG,9,Avg,17.1
+Madagascar,MDG,9,Max,24.4
+Madagascar,MDG,9,Min,11.2
+Madagascar,MDG,10,Avg,19.7
+Madagascar,MDG,10,Max,27.4
+Madagascar,MDG,10,Min,14.0
+Madagascar,MDG,11,Avg,21.0
+Madagascar,MDG,11,Max,28.4
+Madagascar,MDG,11,Min,15.7
+Madagascar,MDG,12,Avg,21.3
+Madagascar,MDG,12,Max,27.9
+Madagascar,MDG,12,Min,16.8
+Togo,TGO,1,Avg,28.4
+Togo,TGO,1,Max,33.0
+Togo,TGO,1,Min,25.5
+Togo,TGO,2,Avg,29.3
+Togo,TGO,2,Max,33.1
+Togo,TGO,2,Min,26.6
+Togo,TGO,3,Avg,29.4
+Togo,TGO,3,Max,32.9
+Togo,TGO,3,Min,27.0
+Togo,TGO,4,Avg,29.1
+Togo,TGO,4,Max,32.5
+Togo,TGO,4,Min,26.3
+Togo,TGO,5,Avg,28.6
+Togo,TGO,5,Max,32.0
+Togo,TGO,5,Min,25.8
+Togo,TGO,6,Avg,27.1
+Togo,TGO,6,Max,30.2
+Togo,TGO,6,Min,24.6
+Togo,TGO,7,Avg,26.2
+Togo,TGO,7,Max,29.2
+Togo,TGO,7,Min,24.5
+Togo,TGO,8,Avg,25.8
+Togo,TGO,8,Max,28.8
+Togo,TGO,8,Min,23.9
+Togo,TGO,9,Avg,26.5
+Togo,TGO,9,Max,29.6
+Togo,TGO,9,Min,24.2
+Togo,TGO,10,Avg,27.4
+Togo,TGO,10,Max,30.6
+Togo,TGO,10,Min,24.7
+Togo,TGO,11,Avg,28.6
+Togo,TGO,11,Max,32.1
+Togo,TGO,11,Min,25.7
+Togo,TGO,12,Avg,28.6
+Togo,TGO,12,Max,33.2
+Togo,TGO,12,Min,25.2
+Trinidad and Tobago,TTO,1,Avg,25.9
+Trinidad and Tobago,TTO,1,Max,31.0
+Trinidad and Tobago,TTO,1,Min,21.9
+Trinidad and Tobago,TTO,2,Avg,26.0
+Trinidad and Tobago,TTO,2,Max,31.3
+Trinidad and Tobago,TTO,2,Min,22.0
+Trinidad and Tobago,TTO,3,Avg,26.6
+Trinidad and Tobago,TTO,3,Max,32.1
+Trinidad and Tobago,TTO,3,Min,22.4
+Trinidad and Tobago,TTO,4,Avg,27.4
+Trinidad and Tobago,TTO,4,Max,32.6
+Trinidad and Tobago,TTO,4,Min,23.6
+Trinidad and Tobago,TTO,5,Avg,27.7
+Trinidad and Tobago,TTO,5,Max,32.7
+Trinidad and Tobago,TTO,5,Min,24.4
+Trinidad and Tobago,TTO,6,Avg,27.3
+Trinidad and Tobago,TTO,6,Max,31.9
+Trinidad and Tobago,TTO,6,Min,24.1
+Trinidad and Tobago,TTO,7,Avg,27.4
+Trinidad and Tobago,TTO,7,Max,32.1
+Trinidad and Tobago,TTO,7,Min,24.1
+Trinidad and Tobago,TTO,8,Avg,27.6
+Trinidad and Tobago,TTO,8,Max,32.8
+Trinidad and Tobago,TTO,8,Min,23.9
+Trinidad and Tobago,TTO,9,Avg,27.8
+Trinidad and Tobago,TTO,9,Max,33.3
+Trinidad and Tobago,TTO,9,Min,24.1
+Trinidad and Tobago,TTO,10,Avg,27.5
+Trinidad and Tobago,TTO,10,Max,32.7
+Trinidad and Tobago,TTO,10,Min,23.9
+Trinidad and Tobago,TTO,11,Avg,26.9
+Trinidad and Tobago,TTO,11,Max,32.0
+Trinidad and Tobago,TTO,11,Min,23.6
+Trinidad and Tobago,TTO,12,Avg,26.3
+Trinidad and Tobago,TTO,12,Max,31.2
+Trinidad and Tobago,TTO,12,Min,22.6
+Tunisia,TUN,1,Avg,12.4
+Tunisia,TUN,1,Max,16.7
+Tunisia,TUN,1,Min,8.6
+Tunisia,TUN,2,Avg,13.0
+Tunisia,TUN,2,Max,18.4
+Tunisia,TUN,2,Min,8.8
+Tunisia,TUN,3,Avg,14.6
+Tunisia,TUN,3,Max,19.9
+Tunisia,TUN,3,Min,10.4
+Tunisia,TUN,4,Avg,17.4
+Tunisia,TUN,4,Max,22.3
+Tunisia,TUN,4,Min,12.7
+Tunisia,TUN,5,Avg,20.9
+Tunisia,TUN,5,Max,26.4
+Tunisia,TUN,5,Min,16.0
+Tunisia,TUN,6,Avg,25.7
+Tunisia,TUN,6,Max,31.6
+Tunisia,TUN,6,Min,20.6
+Tunisia,TUN,7,Avg,29.0
+Tunisia,TUN,7,Max,35.8
+Tunisia,TUN,7,Min,23.4
+Tunisia,TUN,8,Avg,28.7
+Tunisia,TUN,8,Max,34.6
+Tunisia,TUN,8,Min,23.7
+Tunisia,TUN,9,Avg,26.0
+Tunisia,TUN,9,Max,31.4
+Tunisia,TUN,9,Min,21.9
+Tunisia,TUN,10,Avg,22.0
+Tunisia,TUN,10,Max,27.1
+Tunisia,TUN,10,Min,17.6
+Tunisia,TUN,11,Avg,17.2
+Tunisia,TUN,11,Max,22.4
+Tunisia,TUN,11,Min,13.4
+Tunisia,TUN,12,Avg,13.7
+Tunisia,TUN,12,Max,18.6
+Tunisia,TUN,12,Min,10.4
+Argentina,ARG,1,Avg,4.9
+Argentina,ARG,1,Max,8.1
+Argentina,ARG,1,Min,1.7
+Argentina,ARG,2,Avg,6.0
+Argentina,ARG,2,Max,9.7
+Argentina,ARG,2,Min,2.6
+Argentina,ARG,3,Avg,4.1
+Argentina,ARG,3,Max,7.4
+Argentina,ARG,3,Min,1.2
+Argentina,ARG,4,Avg,1.5
+Argentina,ARG,4,Max,4.4
+Argentina,ARG,4,Min,-1.0
+Argentina,ARG,5,Avg,-0.8
+Argentina,ARG,5,Max,1.4
+Argentina,ARG,5,Min,-2.9
+Argentina,ARG,6,Avg,-3.0
+Argentina,ARG,6,Max,-1.0
+Argentina,ARG,6,Min,-5.0
+Argentina,ARG,7,Avg,-3.5
+Argentina,ARG,7,Max,-1.2
+Argentina,ARG,7,Min,-5.6
+Argentina,ARG,8,Avg,-2.9
+Argentina,ARG,8,Max,-0.1
+Argentina,ARG,8,Min,-5.2
+Argentina,ARG,9,Avg,-1.2
+Argentina,ARG,9,Max,1.8
+Argentina,ARG,9,Min,-3.8
+Argentina,ARG,10,Avg,0.5
+Argentina,ARG,10,Max,3.4
+Argentina,ARG,10,Min,-2.2
+Argentina,ARG,11,Avg,1.9
+Argentina,ARG,11,Max,4.7
+Argentina,ARG,11,Min,-0.9
+Argentina,ARG,12,Avg,3.4
+Argentina,ARG,12,Max,6.3
+Argentina,ARG,12,Min,0.5
+U.S. Virgin Islands,,1,Avg,25.7
+U.S. Virgin Islands,,1,Max,28.9
+U.S. Virgin Islands,,1,Min,23.1
+U.S. Virgin Islands,,2,Avg,25.5
+U.S. Virgin Islands,,2,Max,28.8
+U.S. Virgin Islands,,2,Min,23.0
+U.S. Virgin Islands,,3,Avg,25.7
+U.S. Virgin Islands,,3,Max,29.0
+U.S. Virgin Islands,,3,Min,23.0
+U.S. Virgin Islands,,4,Avg,26.5
+U.S. Virgin Islands,,4,Max,29.6
+U.S. Virgin Islands,,4,Min,23.8
+U.S. Virgin Islands,,5,Avg,27.8
+U.S. Virgin Islands,,5,Max,30.7
+U.S. Virgin Islands,,5,Min,25.2
+U.S. Virgin Islands,,6,Avg,28.7
+U.S. Virgin Islands,,6,Max,31.6
+U.S. Virgin Islands,,6,Min,26.3
+U.S. Virgin Islands,,7,Avg,28.8
+U.S. Virgin Islands,,7,Max,31.6
+U.S. Virgin Islands,,7,Min,26.6
+U.S. Virgin Islands,,8,Avg,28.9
+U.S. Virgin Islands,,8,Max,31.7
+U.S. Virgin Islands,,8,Min,26.6
+U.S. Virgin Islands,,9,Avg,28.8
+U.S. Virgin Islands,,9,Max,31.9
+U.S. Virgin Islands,,9,Min,26.2
+U.S. Virgin Islands,,10,Avg,28.3
+U.S. Virgin Islands,,10,Max,31.3
+U.S. Virgin Islands,,10,Min,25.8
+U.S. Virgin Islands,,11,Avg,27.3
+U.S. Virgin Islands,,11,Max,30.4
+U.S. Virgin Islands,,11,Min,24.9
+U.S. Virgin Islands,,12,Avg,26.2
+U.S. Virgin Islands,,12,Max,29.3
+U.S. Virgin Islands,,12,Min,23.8
+Turkmenistan,TKM,1,Avg,4.4
+Turkmenistan,TKM,1,Max,9.6
+Turkmenistan,TKM,1,Min,-0.2
+Turkmenistan,TKM,2,Avg,6.7
+Turkmenistan,TKM,2,Max,12.0
+Turkmenistan,TKM,2,Min,2.6
+Turkmenistan,TKM,3,Avg,12.3
+Turkmenistan,TKM,3,Max,18.0
+Turkmenistan,TKM,3,Min,7.4
+Turkmenistan,TKM,4,Avg,18.6
+Turkmenistan,TKM,4,Max,24.4
+Turkmenistan,TKM,4,Min,13.2
+Turkmenistan,TKM,5,Avg,25.0
+Turkmenistan,TKM,5,Max,30.6
+Turkmenistan,TKM,5,Min,18.6
+Turkmenistan,TKM,6,Avg,31.2
+Turkmenistan,TKM,6,Max,37.0
+Turkmenistan,TKM,6,Min,24.4
+Turkmenistan,TKM,7,Avg,33.0
+Turkmenistan,TKM,7,Max,39.0
+Turkmenistan,TKM,7,Min,26.4
+Turkmenistan,TKM,8,Avg,30.6
+Turkmenistan,TKM,8,Max,36.7
+Turkmenistan,TKM,8,Min,23.5
+Turkmenistan,TKM,9,Avg,25.3
+Turkmenistan,TKM,9,Max,31.8
+Turkmenistan,TKM,9,Min,18.3
+Turkmenistan,TKM,10,Avg,17.1
+Turkmenistan,TKM,10,Max,23.4
+Turkmenistan,TKM,10,Min,11.6
+Turkmenistan,TKM,11,Avg,10.0
+Turkmenistan,TKM,11,Max,15.9
+Turkmenistan,TKM,11,Min,5.7
+Turkmenistan,TKM,12,Avg,5.1
+Turkmenistan,TKM,12,Max,9.7
+Turkmenistan,TKM,12,Min,1.2
+Uzbekistan,UZB,1,Avg,3.2
+Uzbekistan,UZB,1,Max,8.0
+Uzbekistan,UZB,1,Min,-0.1
+Uzbekistan,UZB,2,Avg,6.0
+Uzbekistan,UZB,2,Max,11.2
+Uzbekistan,UZB,2,Min,2.1
+Uzbekistan,UZB,3,Avg,11.3
+Uzbekistan,UZB,3,Max,16.7
+Uzbekistan,UZB,3,Min,6.7
+Uzbekistan,UZB,4,Avg,17.1
+Uzbekistan,UZB,4,Max,22.9
+Uzbekistan,UZB,4,Min,11.5
+Uzbekistan,UZB,5,Avg,22.9
+Uzbekistan,UZB,5,Max,29.0
+Uzbekistan,UZB,5,Min,16.3
+Uzbekistan,UZB,6,Avg,28.2
+Uzbekistan,UZB,6,Max,34.8
+Uzbekistan,UZB,6,Min,20.2
+Uzbekistan,UZB,7,Avg,30.4
+Uzbekistan,UZB,7,Max,37.4
+Uzbekistan,UZB,7,Min,22.5
+Uzbekistan,UZB,8,Avg,27.6
+Uzbekistan,UZB,8,Max,34.7
+Uzbekistan,UZB,8,Min,19.7
+Uzbekistan,UZB,9,Avg,22.3
+Uzbekistan,UZB,9,Max,29.6
+Uzbekistan,UZB,9,Min,14.9
+Uzbekistan,UZB,10,Avg,14.7
+Uzbekistan,UZB,10,Max,21.2
+Uzbekistan,UZB,10,Min,9.0
+Uzbekistan,UZB,11,Avg,7.9
+Uzbekistan,UZB,11,Max,13.7
+Uzbekistan,UZB,11,Min,3.5
+Uzbekistan,UZB,12,Avg,3.7
+Uzbekistan,UZB,12,Max,8.7
+Uzbekistan,UZB,12,Min,0.4
+Bangladesh,BGD,1,Avg,18.7
+Bangladesh,BGD,1,Max,24.7
+Bangladesh,BGD,1,Min,14.7
+Bangladesh,BGD,2,Avg,21.8
+Bangladesh,BGD,2,Max,28.2
+Bangladesh,BGD,2,Min,17.3
+Bangladesh,BGD,3,Avg,26.8
+Bangladesh,BGD,3,Max,32.8
+Bangladesh,BGD,3,Min,21.9
+Bangladesh,BGD,4,Avg,28.8
+Bangladesh,BGD,4,Max,34.7
+Bangladesh,BGD,4,Min,24.9
+Bangladesh,BGD,5,Avg,29.5
+Bangladesh,BGD,5,Max,34.3
+Bangladesh,BGD,5,Min,25.7
+Bangladesh,BGD,6,Avg,29.4
+Bangladesh,BGD,6,Max,33.2
+Bangladesh,BGD,6,Min,26.7
+Bangladesh,BGD,7,Avg,29.4
+Bangladesh,BGD,7,Max,33.1
+Bangladesh,BGD,7,Min,27.2
+Bangladesh,BGD,8,Avg,29.4
+Bangladesh,BGD,8,Max,33.1
+Bangladesh,BGD,8,Min,27.1
+Bangladesh,BGD,9,Avg,29.5
+Bangladesh,BGD,9,Max,33.5
+Bangladesh,BGD,9,Min,26.8
+Bangladesh,BGD,10,Avg,28.0
+Bangladesh,BGD,10,Max,32.4
+Bangladesh,BGD,10,Min,25.0
+Bangladesh,BGD,11,Avg,24.6
+Bangladesh,BGD,11,Max,30.4
+Bangladesh,BGD,11,Min,20.5
+Bangladesh,BGD,12,Avg,20.5
+Bangladesh,BGD,12,Max,26.1
+Bangladesh,BGD,12,Min,16.6
+Kyrgyzstan,,1,Avg,-1.5
+Kyrgyzstan,,1,Max,4.5
+Kyrgyzstan,,1,Min,-6.0
+Kyrgyzstan,,2,Avg,1.5
+Kyrgyzstan,,2,Max,8.0
+Kyrgyzstan,,2,Min,-2.9
+Kyrgyzstan,,3,Avg,7.8
+Kyrgyzstan,,3,Max,13.5
+Kyrgyzstan,,3,Min,2.6
+Kyrgyzstan,,4,Avg,13.8
+Kyrgyzstan,,4,Max,20.1
+Kyrgyzstan,,4,Min,8.1
+Kyrgyzstan,,5,Avg,18.8
+Kyrgyzstan,,5,Max,25.1
+Kyrgyzstan,,5,Min,12.3
+Kyrgyzstan,,6,Avg,24.2
+Kyrgyzstan,,6,Max,31.2
+Kyrgyzstan,,6,Min,17.2
+Kyrgyzstan,,7,Avg,27.0
+Kyrgyzstan,,7,Max,34.3
+Kyrgyzstan,,7,Min,20.1
+Kyrgyzstan,,8,Avg,24.5
+Kyrgyzstan,,8,Max,31.5
+Kyrgyzstan,,8,Min,17.7
+Kyrgyzstan,,9,Avg,19.0
+Kyrgyzstan,,9,Max,26.2
+Kyrgyzstan,,9,Min,11.8
+Kyrgyzstan,,10,Avg,11.2
+Kyrgyzstan,,10,Max,17.4
+Kyrgyzstan,,10,Min,5.2
+Kyrgyzstan,,11,Avg,3.8
+Kyrgyzstan,,11,Max,9.8
+Kyrgyzstan,,11,Min,-0.6
+Kyrgyzstan,,12,Avg,-0.5
+Kyrgyzstan,,12,Max,4.6
+Kyrgyzstan,,12,Min,-5.3
+Palau,PLW,1,Avg,26.8
+Palau,PLW,1,Max,27.8
+Palau,PLW,1,Min,25.8
+Palau,PLW,2,Avg,26.7
+Palau,PLW,2,Max,27.6
+Palau,PLW,2,Min,25.7
+Palau,PLW,3,Avg,26.9
+Palau,PLW,3,Max,27.8
+Palau,PLW,3,Min,25.9
+Palau,PLW,4,Avg,27.1
+Palau,PLW,4,Max,28.2
+Palau,PLW,4,Min,26.1
+Palau,PLW,5,Avg,27.1
+Palau,PLW,5,Max,28.2
+Palau,PLW,5,Min,26.0
+Palau,PLW,6,Avg,26.9
+Palau,PLW,6,Max,28.0
+Palau,PLW,6,Min,25.7
+Palau,PLW,7,Avg,26.8
+Palau,PLW,7,Max,27.9
+Palau,PLW,7,Min,25.6
+Palau,PLW,8,Avg,26.8
+Palau,PLW,8,Max,27.9
+Palau,PLW,8,Min,25.6
+Palau,PLW,9,Avg,26.9
+Palau,PLW,9,Max,28.0
+Palau,PLW,9,Min,25.7
+Palau,PLW,10,Avg,27.0
+Palau,PLW,10,Max,28.1
+Palau,PLW,10,Min,25.9
+Palau,PLW,11,Avg,27.1
+Palau,PLW,11,Max,28.2
+Palau,PLW,11,Min,26.0
+Palau,PLW,12,Avg,27.0
+Palau,PLW,12,Max,28.0
+Palau,PLW,12,Min,26.0
+Grenada,GRD,1,Avg,26.7
+Grenada,GRD,1,Max,29.6
+Grenada,GRD,1,Min,24.2
+Grenada,GRD,2,Avg,26.7
+Grenada,GRD,2,Max,29.6
+Grenada,GRD,2,Min,24.4
+Grenada,GRD,3,Avg,27.0
+Grenada,GRD,3,Max,29.8
+Grenada,GRD,3,Min,24.8
+Grenada,GRD,4,Avg,27.6
+Grenada,GRD,4,Max,30.0
+Grenada,GRD,4,Min,25.5
+Grenada,GRD,5,Avg,28.3
+Grenada,GRD,5,Max,30.5
+Grenada,GRD,5,Min,26.5
+Grenada,GRD,6,Avg,28.2
+Grenada,GRD,6,Max,30.4
+Grenada,GRD,6,Min,26.2
+Grenada,GRD,7,Avg,28.2
+Grenada,GRD,7,Max,30.6
+Grenada,GRD,7,Min,26.0
+Grenada,GRD,8,Avg,28.4
+Grenada,GRD,8,Max,30.9
+Grenada,GRD,8,Min,26.0
+Grenada,GRD,9,Avg,28.9
+Grenada,GRD,9,Max,31.4
+Grenada,GRD,9,Min,26.5
+Grenada,GRD,10,Avg,28.5
+Grenada,GRD,10,Max,31.1
+Grenada,GRD,10,Min,26.0
+Grenada,GRD,11,Avg,27.9
+Grenada,GRD,11,Max,30.6
+Grenada,GRD,11,Min,25.6
+Grenada,GRD,12,Avg,27.1
+Grenada,GRD,12,Max,30.0
+Grenada,GRD,12,Min,24.7
+Papua New Guinea,PNG,1,Avg,26.2
+Papua New Guinea,PNG,1,Max,30.7
+Papua New Guinea,PNG,1,Min,23.4
+Papua New Guinea,PNG,2,Avg,25.9
+Papua New Guinea,PNG,2,Max,30.3
+Papua New Guinea,PNG,2,Min,23.5
+Papua New Guinea,PNG,3,Avg,26.1
+Papua New Guinea,PNG,3,Max,30.4
+Papua New Guinea,PNG,3,Min,23.4
+Papua New Guinea,PNG,4,Avg,26.0
+Papua New Guinea,PNG,4,Max,30.1
+Papua New Guinea,PNG,4,Min,23.5
+Papua New Guinea,PNG,5,Avg,26.2
+Papua New Guinea,PNG,5,Max,29.9
+Papua New Guinea,PNG,5,Min,23.9
+Papua New Guinea,PNG,6,Avg,25.9
+Papua New Guinea,PNG,6,Max,29.6
+Papua New Guinea,PNG,6,Min,23.4
+Papua New Guinea,PNG,7,Avg,26.0
+Papua New Guinea,PNG,7,Max,30.0
+Papua New Guinea,PNG,7,Min,23.4
+Papua New Guinea,PNG,8,Avg,26.0
+Papua New Guinea,PNG,8,Max,30.1
+Papua New Guinea,PNG,8,Min,23.3
+Papua New Guinea,PNG,9,Avg,26.4
+Papua New Guinea,PNG,9,Max,30.5
+Papua New Guinea,PNG,9,Min,23.6
+Papua New Guinea,PNG,10,Avg,26.3
+Papua New Guinea,PNG,10,Max,30.4
+Papua New Guinea,PNG,10,Min,23.5
+Papua New Guinea,PNG,11,Avg,26.2
+Papua New Guinea,PNG,11,Max,30.4
+Papua New Guinea,PNG,11,Min,23.3
+Papua New Guinea,PNG,12,Avg,26.0
+Papua New Guinea,PNG,12,Max,30.3
+Papua New Guinea,PNG,12,Min,23.5
+Malawi,MWI,1,Avg,23.9
+Malawi,MWI,1,Max,27.1
+Malawi,MWI,1,Min,20.2
+Malawi,MWI,2,Avg,24.7
+Malawi,MWI,2,Max,27.5
+Malawi,MWI,2,Min,20.0
+Malawi,MWI,3,Avg,24.2
+Malawi,MWI,3,Max,26.7
+Malawi,MWI,3,Min,19.2
+Malawi,MWI,4,Avg,22.7
+Malawi,MWI,4,Max,26.2
+Malawi,MWI,4,Min,18.0
+Malawi,MWI,5,Avg,21.7
+Malawi,MWI,5,Max,24.9
+Malawi,MWI,5,Min,15.6
+Malawi,MWI,6,Avg,19.4
+Malawi,MWI,6,Max,23.3
+Malawi,MWI,6,Min,14.2
+Malawi,MWI,7,Avg,19.3
+Malawi,MWI,7,Max,23.7
+Malawi,MWI,7,Min,13.5
+Malawi,MWI,8,Avg,23.1
+Malawi,MWI,8,Max,28.0
+Malawi,MWI,8,Min,15.9
+Malawi,MWI,9,Avg,25.8
+Malawi,MWI,9,Max,30.3
+Malawi,MWI,9,Min,18.2
+Malawi,MWI,10,Avg,26.5
+Malawi,MWI,10,Max,31.2
+Malawi,MWI,10,Min,19.5
+Malawi,MWI,11,Avg,26.9
+Malawi,MWI,11,Max,31.0
+Malawi,MWI,11,Min,20.5
+Malawi,MWI,12,Avg,26.4
+Malawi,MWI,12,Max,30.2
+Malawi,MWI,12,Min,21.3
+Venezuela,,1,Avg,22.2
+Venezuela,,1,Max,27.8
+Venezuela,,1,Min,18.2
+Venezuela,,2,Avg,22.7
+Venezuela,,2,Max,28.3
+Venezuela,,2,Min,18.7
+Venezuela,,3,Avg,23.3
+Venezuela,,3,Max,29.4
+Venezuela,,3,Min,18.8
+Venezuela,,4,Avg,23.9
+Venezuela,,4,Max,29.2
+Venezuela,,4,Min,19.7
+Venezuela,,5,Avg,24.1
+Venezuela,,5,Max,28.7
+Venezuela,,5,Min,20.7
+Venezuela,,6,Avg,23.2
+Venezuela,,6,Max,27.4
+Venezuela,,6,Min,20.1
+Venezuela,,7,Avg,23.2
+Venezuela,,7,Max,27.4
+Venezuela,,7,Min,19.8
+Venezuela,,8,Avg,23.6
+Venezuela,,8,Max,28.1
+Venezuela,,8,Min,20.3
+Venezuela,,9,Avg,23.9
+Venezuela,,9,Max,28.9
+Venezuela,,9,Min,20.3
+Venezuela,,10,Avg,23.8
+Venezuela,,10,Max,28.7
+Venezuela,,10,Min,20.3
+Venezuela,,11,Avg,23.2
+Venezuela,,11,Max,28.1
+Venezuela,,11,Min,19.8
+Venezuela,,12,Avg,22.5
+Venezuela,,12,Max,27.4
+Venezuela,,12,Min,18.7
+Bhutan,BTN,1,Avg,2.1
+Bhutan,BTN,1,Max,5.5
+Bhutan,BTN,1,Min,-2.7
+Bhutan,BTN,2,Avg,4.1
+Bhutan,BTN,2,Max,7.5
+Bhutan,BTN,2,Min,-1.1
+Bhutan,BTN,3,Avg,6.5
+Bhutan,BTN,3,Max,9.7
+Bhutan,BTN,3,Min,1.3
+Bhutan,BTN,4,Avg,9.5
+Bhutan,BTN,4,Max,12.3
+Bhutan,BTN,4,Min,4.9
+Bhutan,BTN,5,Avg,12.1
+Bhutan,BTN,5,Max,14.6
+Bhutan,BTN,5,Min,8.0
+Bhutan,BTN,6,Avg,14.6
+Bhutan,BTN,6,Max,17.0
+Bhutan,BTN,6,Min,11.0
+Bhutan,BTN,7,Avg,15.0
+Bhutan,BTN,7,Max,17.1
+Bhutan,BTN,7,Min,11.9
+Bhutan,BTN,8,Avg,15.5
+Bhutan,BTN,8,Max,18.1
+Bhutan,BTN,8,Min,11.9
+Bhutan,BTN,9,Avg,13.8
+Bhutan,BTN,9,Max,16.3
+Bhutan,BTN,9,Min,10.3
+Bhutan,BTN,10,Avg,10.5
+Bhutan,BTN,10,Max,13.6
+Bhutan,BTN,10,Min,5.7
+Bhutan,BTN,11,Avg,7.3
+Bhutan,BTN,11,Max,10.6
+Bhutan,BTN,11,Min,2.2
+Bhutan,BTN,12,Avg,4.3
+Bhutan,BTN,12,Max,7.9
+Bhutan,BTN,12,Min,-0.6
+Pakistan,PAK,1,Avg,12.6
+Pakistan,PAK,1,Max,17.1
+Pakistan,PAK,1,Min,7.5
+Pakistan,PAK,2,Avg,17.3
+Pakistan,PAK,2,Max,23.0
+Pakistan,PAK,2,Min,10.9
+Pakistan,PAK,3,Avg,22.2
+Pakistan,PAK,3,Max,28.0
+Pakistan,PAK,3,Min,16.3
+Pakistan,PAK,4,Avg,27.8
+Pakistan,PAK,4,Max,34.5
+Pakistan,PAK,4,Min,21.2
+Pakistan,PAK,5,Avg,32.3
+Pakistan,PAK,5,Max,38.3
+Pakistan,PAK,5,Min,25.1
+Pakistan,PAK,6,Avg,33.5
+Pakistan,PAK,6,Max,39.3
+Pakistan,PAK,6,Min,27.4
+Pakistan,PAK,7,Avg,31.3
+Pakistan,PAK,7,Max,35.4
+Pakistan,PAK,7,Min,27.0
+Pakistan,PAK,8,Avg,31.1
+Pakistan,PAK,8,Max,35.2
+Pakistan,PAK,8,Min,27.5
+Pakistan,PAK,9,Avg,30.2
+Pakistan,PAK,9,Max,34.5
+Pakistan,PAK,9,Min,26.2
+Pakistan,PAK,10,Avg,26.3
+Pakistan,PAK,10,Max,32.2
+Pakistan,PAK,10,Min,20.7
+Pakistan,PAK,11,Avg,19.7
+Pakistan,PAK,11,Max,26.2
+Pakistan,PAK,11,Min,14.3
+Pakistan,PAK,12,Avg,14.2
+Pakistan,PAK,12,Max,19.9
+Pakistan,PAK,12,Min,8.8
+Czech Republic,,1,Avg,-2.2
+Czech Republic,,1,Max,0.8
+Czech Republic,,1,Min,-5.3
+Czech Republic,,2,Avg,-1.3
+Czech Republic,,2,Max,2.5
+Czech Republic,,2,Min,-5.0
+Czech Republic,,3,Avg,2.7
+Czech Republic,,3,Max,7.1
+Czech Republic,,3,Min,-1.5
+Czech Republic,,4,Avg,8.1
+Czech Republic,,4,Max,12.9
+Czech Republic,,4,Min,3.0
+Czech Republic,,5,Avg,12.4
+Czech Republic,,5,Max,16.7
+Czech Republic,,5,Min,7.4
+Czech Republic,,6,Avg,16.0
+Czech Republic,,6,Max,20.2
+Czech Republic,,6,Min,11.2
+Czech Republic,,7,Avg,17.6
+Czech Republic,,7,Max,21.8
+Czech Republic,,7,Min,13.0
+Czech Republic,,8,Avg,17.4
+Czech Republic,,8,Max,21.7
+Czech Republic,,8,Min,13.0
+Czech Republic,,9,Avg,13.1
+Czech Republic,,9,Max,17.1
+Czech Republic,,9,Min,9.1
+Czech Republic,,10,Avg,8.4
+Czech Republic,,10,Max,12.4
+Czech Republic,,10,Min,4.8
+Czech Republic,,11,Avg,3.4
+Czech Republic,,11,Max,6.7
+Czech Republic,,11,Min,0.5
+Czech Republic,,12,Avg,-0.6
+Czech Republic,,12,Max,2.3
+Czech Republic,,12,Min,-3.3
+Saint Kitts and Nevis,,1,Avg,25.7
+Saint Kitts and Nevis,,1,Max,28.3
+Saint Kitts and Nevis,,1,Min,23.6
+Saint Kitts and Nevis,,2,Avg,25.6
+Saint Kitts and Nevis,,2,Max,28.4
+Saint Kitts and Nevis,,2,Min,23.3
+Saint Kitts and Nevis,,3,Avg,25.8
+Saint Kitts and Nevis,,3,Max,28.8
+Saint Kitts and Nevis,,3,Min,23.4
+Saint Kitts and Nevis,,4,Avg,26.4
+Saint Kitts and Nevis,,4,Max,29.3
+Saint Kitts and Nevis,,4,Min,24.2
+Saint Kitts and Nevis,,5,Avg,27.7
+Saint Kitts and Nevis,,5,Max,30.6
+Saint Kitts and Nevis,,5,Min,25.6
+Saint Kitts and Nevis,,6,Avg,28.4
+Saint Kitts and Nevis,,6,Max,31.2
+Saint Kitts and Nevis,,6,Min,26.3
+Saint Kitts and Nevis,,7,Avg,28.3
+Saint Kitts and Nevis,,7,Max,31.1
+Saint Kitts and Nevis,,7,Min,26.2
+Saint Kitts and Nevis,,8,Avg,28.6
+Saint Kitts and Nevis,,8,Max,31.3
+Saint Kitts and Nevis,,8,Min,26.4
+Saint Kitts and Nevis,,9,Avg,28.8
+Saint Kitts and Nevis,,9,Max,31.3
+Saint Kitts and Nevis,,9,Min,26.4
+Saint Kitts and Nevis,,10,Avg,28.1
+Saint Kitts and Nevis,,10,Max,30.8
+Saint Kitts and Nevis,,10,Min,25.7
+Saint Kitts and Nevis,,11,Avg,27.4
+Saint Kitts and Nevis,,11,Max,30.0
+Saint Kitts and Nevis,,11,Min,25.1
+Saint Kitts and Nevis,,12,Avg,26.4
+Saint Kitts and Nevis,,12,Max,29.0
+Saint Kitts and Nevis,,12,Min,24.0
+Solomon Islands,SLB,1,Avg,27.7
+Solomon Islands,SLB,1,Max,32.4
+Solomon Islands,SLB,1,Min,24.5
+Solomon Islands,SLB,2,Avg,27.4
+Solomon Islands,SLB,2,Max,31.8
+Solomon Islands,SLB,2,Min,24.5
+Solomon Islands,SLB,3,Avg,27.4
+Solomon Islands,SLB,3,Max,32.2
+Solomon Islands,SLB,3,Min,24.3
+Solomon Islands,SLB,4,Avg,27.3
+Solomon Islands,SLB,4,Max,32.1
+Solomon Islands,SLB,4,Min,24.3
+Solomon Islands,SLB,5,Avg,27.4
+Solomon Islands,SLB,5,Max,32.4
+Solomon Islands,SLB,5,Min,24.4
+Solomon Islands,SLB,6,Avg,27.0
+Solomon Islands,SLB,6,Max,32.2
+Solomon Islands,SLB,6,Min,24.2
+Solomon Islands,SLB,7,Avg,26.8
+Solomon Islands,SLB,7,Max,31.8
+Solomon Islands,SLB,7,Min,24.0
+Solomon Islands,SLB,8,Avg,26.8
+Solomon Islands,SLB,8,Max,31.7
+Solomon Islands,SLB,8,Min,23.7
+Solomon Islands,SLB,9,Avg,27.1
+Solomon Islands,SLB,9,Max,31.8
+Solomon Islands,SLB,9,Min,23.6
+Solomon Islands,SLB,10,Avg,27.4
+Solomon Islands,SLB,10,Max,32.3
+Solomon Islands,SLB,10,Min,23.9
+Solomon Islands,SLB,11,Avg,27.4
+Solomon Islands,SLB,11,Max,32.2
+Solomon Islands,SLB,11,Min,24.2
+Solomon Islands,SLB,12,Avg,27.5
+Solomon Islands,SLB,12,Max,32.3
+Solomon Islands,SLB,12,Min,24.5
+Costa Rica,CRI,1,Avg,20.1
+Costa Rica,CRI,1,Max,24.6
+Costa Rica,CRI,1,Min,17.1
+Costa Rica,CRI,2,Avg,20.6
+Costa Rica,CRI,2,Max,25.9
+Costa Rica,CRI,2,Min,16.9
+Costa Rica,CRI,3,Avg,21.3
+Costa Rica,CRI,3,Max,27.0
+Costa Rica,CRI,3,Min,17.2
+Costa Rica,CRI,4,Avg,21.8
+Costa Rica,CRI,4,Max,27.2
+Costa Rica,CRI,4,Min,18.0
+Costa Rica,CRI,5,Avg,21.2
+Costa Rica,CRI,5,Max,25.3
+Costa Rica,CRI,5,Min,18.7
+Costa Rica,CRI,6,Avg,20.7
+Costa Rica,CRI,6,Max,24.2
+Costa Rica,CRI,6,Min,18.8
+Costa Rica,CRI,7,Avg,20.6
+Costa Rica,CRI,7,Max,24.1
+Costa Rica,CRI,7,Min,18.5
+Costa Rica,CRI,8,Avg,20.6
+Costa Rica,CRI,8,Max,24.3
+Costa Rica,CRI,8,Min,18.5
+Costa Rica,CRI,9,Avg,20.2
+Costa Rica,CRI,9,Max,23.8
+Costa Rica,CRI,9,Min,18.3
+Costa Rica,CRI,10,Avg,19.9
+Costa Rica,CRI,10,Max,23.2
+Costa Rica,CRI,10,Min,18.2
+Costa Rica,CRI,11,Avg,19.9
+Costa Rica,CRI,11,Max,23.2
+Costa Rica,CRI,11,Min,17.9
+Costa Rica,CRI,12,Avg,20.0
+Costa Rica,CRI,12,Max,23.8
+Costa Rica,CRI,12,Min,17.5
+Tonga,TON,1,Avg,26.5
+Tonga,TON,1,Max,29.5
+Tonga,TON,1,Min,23.9
+Tonga,TON,2,Avg,26.6
+Tonga,TON,2,Max,29.6
+Tonga,TON,2,Min,24.2
+Tonga,TON,3,Avg,26.0
+Tonga,TON,3,Max,29.0
+Tonga,TON,3,Min,23.6
+Tonga,TON,4,Avg,25.5
+Tonga,TON,4,Max,28.6
+Tonga,TON,4,Min,22.7
+Tonga,TON,5,Avg,24.3
+Tonga,TON,5,Max,26.9
+Tonga,TON,5,Min,22.2
+Tonga,TON,6,Avg,22.9
+Tonga,TON,6,Max,25.8
+Tonga,TON,6,Min,20.4
+Tonga,TON,7,Avg,22.2
+Tonga,TON,7,Max,25.1
+Tonga,TON,7,Min,19.6
+Tonga,TON,8,Avg,21.8
+Tonga,TON,8,Max,24.7
+Tonga,TON,8,Min,19.5
+Tonga,TON,9,Avg,22.4
+Tonga,TON,9,Max,25.5
+Tonga,TON,9,Min,19.7
+Tonga,TON,10,Avg,23.2
+Tonga,TON,10,Max,26.2
+Tonga,TON,10,Min,20.8
+Tonga,TON,11,Avg,24.9
+Tonga,TON,11,Max,27.9
+Tonga,TON,11,Min,22.5
+Tonga,TON,12,Avg,26.1
+Tonga,TON,12,Max,29.2
+Tonga,TON,12,Min,23.3
+Vanuatu,VUT,1,Avg,26.6
+Vanuatu,VUT,1,Max,31.2
+Vanuatu,VUT,1,Min,22.6
+Vanuatu,VUT,2,Avg,27.2
+Vanuatu,VUT,2,Max,31.1
+Vanuatu,VUT,2,Min,23.5
+Vanuatu,VUT,3,Avg,26.6
+Vanuatu,VUT,3,Max,30.7
+Vanuatu,VUT,3,Min,22.7
+Vanuatu,VUT,4,Avg,25.9
+Vanuatu,VUT,4,Max,30.3
+Vanuatu,VUT,4,Min,22.1
+Vanuatu,VUT,5,Avg,24.1
+Vanuatu,VUT,5,Max,28.6
+Vanuatu,VUT,5,Min,20.0
+Vanuatu,VUT,6,Avg,23.1
+Vanuatu,VUT,6,Max,27.7
+Vanuatu,VUT,6,Min,19.6
+Vanuatu,VUT,7,Avg,22.8
+Vanuatu,VUT,7,Max,27.1
+Vanuatu,VUT,7,Min,19.1
+Vanuatu,VUT,8,Avg,22.6
+Vanuatu,VUT,8,Max,27.1
+Vanuatu,VUT,8,Min,19.1
+Vanuatu,VUT,9,Avg,23.2
+Vanuatu,VUT,9,Max,27.9
+Vanuatu,VUT,9,Min,19.3
+Vanuatu,VUT,10,Avg,24.4
+Vanuatu,VUT,10,Max,29.1
+Vanuatu,VUT,10,Min,20.8
+Vanuatu,VUT,11,Avg,25.2
+Vanuatu,VUT,11,Max,29.8
+Vanuatu,VUT,11,Min,21.2
+Vanuatu,VUT,12,Avg,26.3
+Vanuatu,VUT,12,Max,31.2
+Vanuatu,VUT,12,Min,22.4
+Turks and Caicos,,1,Avg,23.6
+Turks and Caicos,,1,Max,27.0
+Turks and Caicos,,1,Min,20.0
+Turks and Caicos,,2,Avg,24.3
+Turks and Caicos,,2,Max,27.0
+Turks and Caicos,,2,Min,20.0
+Turks and Caicos,,3,Avg,25.2
+Turks and Caicos,,3,Max,28.0
+Turks and Caicos,,3,Min,21.0
+Turks and Caicos,,4,Avg,26.6
+Turks and Caicos,,4,Max,29.0
+Turks and Caicos,,4,Min,22.0
+Turks and Caicos,,5,Avg,27.0
+Turks and Caicos,,5,Max,30.0
+Turks and Caicos,,5,Min,23.0
+Turks and Caicos,,6,Avg,27.2
+Turks and Caicos,,6,Max,31.0
+Turks and Caicos,,6,Min,23.0
+Turks and Caicos,,7,Avg,27.0
+Turks and Caicos,,7,Max,32.0
+Turks and Caicos,,7,Min,24.0
+Turks and Caicos,,8,Avg,26.4
+Turks and Caicos,,8,Max,32.0
+Turks and Caicos,,8,Min,24.0
+Turks and Caicos,,9,Avg,25.4
+Turks and Caicos,,9,Max,32.0
+Turks and Caicos,,9,Min,24.0
+Turks and Caicos,,10,Avg,24.7
+Turks and Caicos,,10,Max,31.0
+Turks and Caicos,,10,Min,23.0
+Turks and Caicos,,11,Avg,24.0
+Turks and Caicos,,11,Max,29.0
+Turks and Caicos,,11,Min,22.0
+Turks and Caicos,,12,Avg,23.0
+Turks and Caicos,,12,Max,27.0
+Turks and Caicos,,12,Min,21.0
+Tajikistan,TJK,1,Avg,4.2
+Tajikistan,TJK,1,Max,10.2
+Tajikistan,TJK,1,Min,-0.7
+Tajikistan,TJK,2,Avg,6.9
+Tajikistan,TJK,2,Max,13.2
+Tajikistan,TJK,2,Min,1.6
+Tajikistan,TJK,3,Avg,11.8
+Tajikistan,TJK,3,Max,18.4
+Tajikistan,TJK,3,Min,6.2
+Tajikistan,TJK,4,Avg,16.5
+Tajikistan,TJK,4,Max,23.9
+Tajikistan,TJK,4,Min,9.8
+Tajikistan,TJK,5,Avg,21.4
+Tajikistan,TJK,5,Max,29.1
+Tajikistan,TJK,5,Min,13.5
+Tajikistan,TJK,6,Avg,26.7
+Tajikistan,TJK,6,Max,35.2
+Tajikistan,TJK,6,Min,17.4
+Tajikistan,TJK,7,Avg,29.7
+Tajikistan,TJK,7,Max,38.2
+Tajikistan,TJK,7,Min,20.0
+Tajikistan,TJK,8,Avg,27.2
+Tajikistan,TJK,8,Max,36.0
+Tajikistan,TJK,8,Min,17.5
+Tajikistan,TJK,9,Avg,22.7
+Tajikistan,TJK,9,Max,32.1
+Tajikistan,TJK,9,Min,13.3
+Tajikistan,TJK,10,Avg,15.6
+Tajikistan,TJK,10,Max,24.2
+Tajikistan,TJK,10,Min,8.0
+Tajikistan,TJK,11,Avg,9.4
+Tajikistan,TJK,11,Max,16.5
+Tajikistan,TJK,11,Min,3.7
+Tajikistan,TJK,12,Avg,5.4
+Tajikistan,TJK,12,Max,11.8
+Tajikistan,TJK,12,Min,0.3
+Austria,AUT,1,Avg,2.5
+Austria,AUT,1,Max,4.7
+Austria,AUT,1,Min,0.5
+Austria,AUT,2,Avg,5.0
+Austria,AUT,2,Max,7.9
+Austria,AUT,2,Min,2.5
+Austria,AUT,3,Avg,7.0
+Austria,AUT,3,Max,12.3
+Austria,AUT,3,Min,3.6
+Austria,AUT,4,Avg,12.0
+Austria,AUT,4,Max,16.7
+Austria,AUT,4,Min,7.8
+Austria,AUT,5,Avg,16.2
+Austria,AUT,5,Max,20.6
+Austria,AUT,5,Min,12.2
+Austria,AUT,6,Avg,21.6
+Austria,AUT,6,Max,26.6
+Austria,AUT,6,Min,16.9
+Austria,AUT,7,Avg,23.3
+Austria,AUT,7,Max,28.2
+Austria,AUT,7,Min,18.7
+Austria,AUT,8,Avg,23.0
+Austria,AUT,8,Max,27.8
+Austria,AUT,8,Min,18.7
+Austria,AUT,9,Avg,18.0
+Austria,AUT,9,Max,22.3
+Austria,AUT,9,Min,14.3
+Austria,AUT,10,Avg,12.7
+Austria,AUT,10,Max,16.1
+Austria,AUT,10,Min,10.0
+Austria,AUT,11,Avg,7.3
+Austria,AUT,11,Max,9.7
+Austria,AUT,11,Min,5.2
+Austria,AUT,12,Avg,3.9
+Austria,AUT,12,Max,6.0
+Austria,AUT,12,Min,2.0
+Azerbaijan,AZE,1,Avg,6.1
+Azerbaijan,AZE,1,Max,8.9
+Azerbaijan,AZE,1,Min,3.2
+Azerbaijan,AZE,2,Avg,6.0
+Azerbaijan,AZE,2,Max,9.0
+Azerbaijan,AZE,2,Min,3.2
+Azerbaijan,AZE,3,Avg,8.3
+Azerbaijan,AZE,3,Max,12.0
+Azerbaijan,AZE,3,Min,5.1
+Azerbaijan,AZE,4,Avg,13.2
+Azerbaijan,AZE,4,Max,17.7
+Azerbaijan,AZE,4,Min,9.1
+Azerbaijan,AZE,5,Avg,18.5
+Azerbaijan,AZE,5,Max,23.2
+Azerbaijan,AZE,5,Min,14.3
+Azerbaijan,AZE,6,Avg,25.2
+Azerbaijan,AZE,6,Max,30.3
+Azerbaijan,AZE,6,Min,20.1
+Azerbaijan,AZE,7,Avg,27.4
+Azerbaijan,AZE,7,Max,31.9
+Azerbaijan,AZE,7,Min,22.9
+Azerbaijan,AZE,8,Avg,27.1
+Azerbaijan,AZE,8,Max,32.0
+Azerbaijan,AZE,8,Min,22.0
+Azerbaijan,AZE,9,Avg,23.0
+Azerbaijan,AZE,9,Max,27.3
+Azerbaijan,AZE,9,Min,18.5
+Azerbaijan,AZE,10,Avg,17.0
+Azerbaijan,AZE,10,Max,20.4
+Azerbaijan,AZE,10,Min,13.5
+Azerbaijan,AZE,11,Avg,11.9
+Azerbaijan,AZE,11,Max,14.6
+Azerbaijan,AZE,11,Min,8.9
+Azerbaijan,AZE,12,Avg,8.2
+Azerbaijan,AZE,12,Max,10.5
+Azerbaijan,AZE,12,Min,5.8
+Belarus,BLR,1,Avg,-3.0
+Belarus,BLR,1,Max,-1.4
+Belarus,BLR,1,Min,-5.8
+Belarus,BLR,2,Avg,-1.8
+Belarus,BLR,2,Max,0.6
+Belarus,BLR,2,Min,-4.7
+Belarus,BLR,3,Avg,2.3
+Belarus,BLR,3,Max,6.5
+Belarus,BLR,3,Min,-1.9
+Belarus,BLR,4,Avg,7.7
+Belarus,BLR,4,Max,12.8
+Belarus,BLR,4,Min,2.3
+Belarus,BLR,5,Avg,13.4
+Belarus,BLR,5,Max,18.9
+Belarus,BLR,5,Min,7.0
+Belarus,BLR,6,Avg,18.7
+Belarus,BLR,6,Max,24.0
+Belarus,BLR,6,Min,12.3
+Belarus,BLR,7,Avg,19.0
+Belarus,BLR,7,Max,24.1
+Belarus,BLR,7,Min,13.6
+Belarus,BLR,8,Avg,19.3
+Belarus,BLR,8,Max,24.8
+Belarus,BLR,8,Min,13.4
+Belarus,BLR,9,Avg,13.7
+Belarus,BLR,9,Max,18.8
+Belarus,BLR,9,Min,8.7
+Belarus,BLR,10,Avg,7.5
+Belarus,BLR,10,Max,11.1
+Belarus,BLR,10,Min,4.0
+Belarus,BLR,11,Avg,2.3
+Belarus,BLR,11,Max,4.1
+Belarus,BLR,11,Min,0.2
+Belarus,BLR,12,Avg,-0.9
+Belarus,BLR,12,Max,0.6
+Belarus,BLR,12,Min,-3.0
+Bolivia,BOL,1,Avg,28.7
+Bolivia,BOL,1,Max,34.3
+Bolivia,BOL,1,Min,22.8
+Bolivia,BOL,2,Avg,28.1
+Bolivia,BOL,2,Max,33.5
+Bolivia,BOL,2,Min,22.2
+Bolivia,BOL,3,Avg,28.0
+Bolivia,BOL,3,Max,33.6
+Bolivia,BOL,3,Min,21.7
+Bolivia,BOL,4,Avg,27.0
+Bolivia,BOL,4,Max,32.9
+Bolivia,BOL,4,Min,20.6
+Bolivia,BOL,5,Avg,24.3
+Bolivia,BOL,5,Max,29.8
+Bolivia,BOL,5,Min,17.0
+Bolivia,BOL,6,Avg,23.3
+Bolivia,BOL,6,Max,30.6
+Bolivia,BOL,6,Min,15.7
+Bolivia,BOL,7,Avg,24.4
+Bolivia,BOL,7,Max,31.0
+Bolivia,BOL,7,Min,15.8
+Bolivia,BOL,8,Avg,26.6
+Bolivia,BOL,8,Max,33.4
+Bolivia,BOL,8,Min,17.8
+Bolivia,BOL,9,Avg,28.6
+Bolivia,BOL,9,Max,35.7
+Bolivia,BOL,9,Min,20.6
+Bolivia,BOL,10,Avg,29.9
+Bolivia,BOL,10,Max,36.6
+Bolivia,BOL,10,Min,23.1
+Bolivia,BOL,11,Avg,29.7
+Bolivia,BOL,11,Max,35.5
+Bolivia,BOL,11,Min,23.3
+Bolivia,BOL,12,Avg,29.3
+Bolivia,BOL,12,Max,34.6
+Bolivia,BOL,12,Min,23.3
+Burundi,BDI,1,Avg,24.0
+Burundi,BDI,1,Max,28.9
+Burundi,BDI,1,Min,20.3
+Burundi,BDI,2,Avg,24.3
+Burundi,BDI,2,Max,29.4
+Burundi,BDI,2,Min,20.5
+Burundi,BDI,3,Avg,24.3
+Burundi,BDI,3,Max,29.6
+Burundi,BDI,3,Min,20.3
+Burundi,BDI,4,Avg,24.2
+Burundi,BDI,4,Max,29.1
+Burundi,BDI,4,Min,20.4
+Burundi,BDI,5,Avg,25.0
+Burundi,BDI,5,Max,30.0
+Burundi,BDI,5,Min,20.4
+Burundi,BDI,6,Avg,24.7
+Burundi,BDI,6,Max,29.8
+Burundi,BDI,6,Min,19.8
+Burundi,BDI,7,Avg,24.3
+Burundi,BDI,7,Max,29.5
+Burundi,BDI,7,Min,18.9
+Burundi,BDI,8,Avg,24.7
+Burundi,BDI,8,Max,30.2
+Burundi,BDI,8,Min,19.3
+Burundi,BDI,9,Avg,25.1
+Burundi,BDI,9,Max,30.9
+Burundi,BDI,9,Min,19.9
+Burundi,BDI,10,Avg,24.7
+Burundi,BDI,10,Max,30.1
+Burundi,BDI,10,Min,20.1
+Burundi,BDI,11,Avg,23.9
+Burundi,BDI,11,Max,28.8
+Burundi,BDI,11,Min,20.0
+Burundi,BDI,12,Avg,23.9
+Burundi,BDI,12,Max,28.6
+Burundi,BDI,12,Min,20.0
+Cameroon,CMR,1,Avg,25.0
+Cameroon,CMR,1,Max,31.6
+Cameroon,CMR,1,Min,20.1
+Cameroon,CMR,2,Avg,25.6
+Cameroon,CMR,2,Max,32.1
+Cameroon,CMR,2,Min,21.1
+Cameroon,CMR,3,Avg,25.3
+Cameroon,CMR,3,Max,31.3
+Cameroon,CMR,3,Min,21.2
+Cameroon,CMR,4,Avg,24.8
+Cameroon,CMR,4,Max,30.4
+Cameroon,CMR,4,Min,21.0
+Cameroon,CMR,5,Avg,24.7
+Cameroon,CMR,5,Max,29.8
+Cameroon,CMR,5,Min,21.1
+Cameroon,CMR,6,Avg,23.9
+Cameroon,CMR,6,Max,28.7
+Cameroon,CMR,6,Min,20.8
+Cameroon,CMR,7,Avg,23.6
+Cameroon,CMR,7,Max,28.0
+Cameroon,CMR,7,Min,20.8
+Cameroon,CMR,8,Avg,23.6
+Cameroon,CMR,8,Max,28.3
+Cameroon,CMR,8,Min,20.6
+Cameroon,CMR,9,Avg,23.6
+Cameroon,CMR,9,Max,28.7
+Cameroon,CMR,9,Min,20.5
+Cameroon,CMR,10,Avg,23.8
+Cameroon,CMR,10,Max,29.2
+Cameroon,CMR,10,Min,20.4
+Cameroon,CMR,11,Avg,24.6
+Cameroon,CMR,11,Max,30.2
+Cameroon,CMR,11,Min,20.8
+Cameroon,CMR,12,Avg,24.8
+Cameroon,CMR,12,Max,31.1
+Cameroon,CMR,12,Min,20.2
+Cape Verde,,1,Avg,22.1
+Cape Verde,,1,Max,25.3
+Cape Verde,,1,Min,18.9
+Cape Verde,,2,Avg,21.5
+Cape Verde,,2,Max,25.3
+Cape Verde,,2,Min,18.5
+Cape Verde,,3,Avg,21.6
+Cape Verde,,3,Max,25.6
+Cape Verde,,3,Min,18.4
+Cape Verde,,4,Avg,22.4
+Cape Verde,,4,Max,26.4
+Cape Verde,,4,Min,19.2
+Cape Verde,,5,Avg,23.2
+Cape Verde,,5,Max,26.8
+Cape Verde,,5,Min,19.8
+Cape Verde,,6,Avg,24.4
+Cape Verde,,6,Max,27.6
+Cape Verde,,6,Min,21.4
+Cape Verde,,7,Avg,25.6
+Cape Verde,,7,Max,28.8
+Cape Verde,,7,Min,22.5
+Cape Verde,,8,Avg,26.8
+Cape Verde,,8,Max,30.2
+Cape Verde,,8,Min,23.6
+Cape Verde,,9,Avg,27.5
+Cape Verde,,9,Max,30.8
+Cape Verde,,9,Min,24.5
+Cape Verde,,10,Avg,26.8
+Cape Verde,,10,Max,30.4
+Cape Verde,,10,Min,23.9
+Cape Verde,,11,Avg,25.2
+Cape Verde,,11,Max,28.5
+Cape Verde,,11,Min,22.1
+Cape Verde,,12,Avg,23.3
+Cape Verde,,12,Max,26.5
+Cape Verde,,12,Min,20.3
+Kosovo,XKX,1,Avg,1.4
+Kosovo,XKX,1,Max,5.2
+Kosovo,XKX,1,Min,-1.6
+Kosovo,XKX,2,Avg,4.3
+Kosovo,XKX,2,Max,9.4
+Kosovo,XKX,2,Min,0.2
+Kosovo,XKX,3,Avg,7.7
+Kosovo,XKX,3,Max,13.2
+Kosovo,XKX,3,Min,2.9
+Kosovo,XKX,4,Avg,11.1
+Kosovo,XKX,4,Max,16.9
+Kosovo,XKX,4,Min,5.6
+Kosovo,XKX,5,Avg,15.8
+Kosovo,XKX,5,Max,21.5
+Kosovo,XKX,5,Min,10.3
+Kosovo,XKX,6,Avg,20.8
+Kosovo,XKX,6,Max,26.9
+Kosovo,XKX,6,Min,14.9
+Kosovo,XKX,7,Avg,23.4
+Kosovo,XKX,7,Max,30.2
+Kosovo,XKX,7,Min,16.7
+Kosovo,XKX,8,Avg,22.9
+Kosovo,XKX,8,Max,30.0
+Kosovo,XKX,8,Min,16.4
+Kosovo,XKX,9,Avg,18.1
+Kosovo,XKX,9,Max,25.0
+Kosovo,XKX,9,Min,12.2
+Kosovo,XKX,10,Avg,13.0
+Kosovo,XKX,10,Max,19.8
+Kosovo,XKX,10,Min,7.8
+Kosovo,XKX,11,Avg,7.8
+Kosovo,XKX,11,Max,12.7
+Kosovo,XKX,11,Min,4.1
+Kosovo,XKX,12,Avg,3.5
+Kosovo,XKX,12,Max,6.9
+Kosovo,XKX,12,Min,0.7
+Serbia,SRB,1,Avg,2.9
+Serbia,SRB,1,Max,6.1
+Serbia,SRB,1,Min,-0.1
+Serbia,SRB,2,Avg,6.0
+Serbia,SRB,2,Max,10.4
+Serbia,SRB,2,Min,2.5
+Serbia,SRB,3,Avg,8.8
+Serbia,SRB,3,Max,13.7
+Serbia,SRB,3,Min,4.7
+Serbia,SRB,4,Avg,13.7
+Serbia,SRB,4,Max,19.4
+Serbia,SRB,4,Min,8.6
+Serbia,SRB,5,Avg,18.1
+Serbia,SRB,5,Max,23.5
+Serbia,SRB,5,Min,13.4
+Serbia,SRB,6,Avg,22.9
+Serbia,SRB,6,Max,28.2
+Serbia,SRB,6,Min,18.0
+Serbia,SRB,7,Avg,25.2
+Serbia,SRB,7,Max,30.8
+Serbia,SRB,7,Min,19.8
+Serbia,SRB,8,Avg,25.1
+Serbia,SRB,8,Max,31.2
+Serbia,SRB,8,Min,19.7
+Serbia,SRB,9,Avg,20.0
+Serbia,SRB,9,Max,25.9
+Serbia,SRB,9,Min,15.3
+Serbia,SRB,10,Avg,14.3
+Serbia,SRB,10,Max,19.9
+Serbia,SRB,10,Min,10.4
+Serbia,SRB,11,Avg,8.8
+Serbia,SRB,11,Max,12.9
+Serbia,SRB,11,Min,5.7
+Serbia,SRB,12,Avg,4.6
+Serbia,SRB,12,Max,8.0
+Serbia,SRB,12,Min,2.0
+Cyprus,CYP,1,Avg,11.0
+Cyprus,CYP,1,Max,16.8
+Cyprus,CYP,1,Min,6.8
+Cyprus,CYP,2,Avg,11.1
+Cyprus,CYP,2,Max,17.4
+Cyprus,CYP,2,Min,6.4
+Cyprus,CYP,3,Avg,14.8
+Cyprus,CYP,3,Max,21.0
+Cyprus,CYP,3,Min,9.0
+Cyprus,CYP,4,Avg,18.6
+Cyprus,CYP,4,Max,26.4
+Cyprus,CYP,4,Min,12.5
+Cyprus,CYP,5,Avg,22.6
+Cyprus,CYP,5,Max,30.2
+Cyprus,CYP,5,Min,16.2
+Cyprus,CYP,6,Avg,27.2
+Cyprus,CYP,6,Max,34.6
+Cyprus,CYP,6,Min,20.6
+Cyprus,CYP,7,Avg,30.8
+Cyprus,CYP,7,Max,38.4
+Cyprus,CYP,7,Min,24.0
+Cyprus,CYP,8,Avg,29.5
+Cyprus,CYP,8,Max,37.6
+Cyprus,CYP,8,Min,22.8
+Cyprus,CYP,9,Avg,26.3
+Cyprus,CYP,9,Max,34.1
+Cyprus,CYP,9,Min,20.3
+Cyprus,CYP,10,Avg,21.6
+Cyprus,CYP,10,Max,28.9
+Cyprus,CYP,10,Min,16.4
+Cyprus,CYP,11,Avg,17.0
+Cyprus,CYP,11,Max,23.4
+Cyprus,CYP,11,Min,12.4
+Cyprus,CYP,12,Avg,13.3
+Cyprus,CYP,12,Max,19.4
+Cyprus,CYP,12,Min,9.2
+Cuba,CUB,1,Avg,22.4
+Cuba,CUB,1,Max,25.7
+Cuba,CUB,1,Min,19.7
+Cuba,CUB,2,Avg,23.5
+Cuba,CUB,2,Max,27.7
+Cuba,CUB,2,Min,20.2
+Cuba,CUB,3,Avg,24.0
+Cuba,CUB,3,Max,28.7
+Cuba,CUB,3,Min,20.4
+Cuba,CUB,4,Avg,25.9
+Cuba,CUB,4,Max,29.8
+Cuba,CUB,4,Min,22.6
+Cuba,CUB,5,Avg,26.9
+Cuba,CUB,5,Max,30.7
+Cuba,CUB,5,Min,23.8
+Cuba,CUB,6,Avg,27.2
+Cuba,CUB,6,Max,31.2
+Cuba,CUB,6,Min,24.3
+Cuba,CUB,7,Avg,28.1
+Cuba,CUB,7,Max,31.8
+Cuba,CUB,7,Min,25.3
+Cuba,CUB,8,Avg,28.1
+Cuba,CUB,8,Max,31.4
+Cuba,CUB,8,Min,25.5
+Cuba,CUB,9,Avg,27.9
+Cuba,CUB,9,Max,31.0
+Cuba,CUB,9,Min,25.5
+Cuba,CUB,10,Avg,26.5
+Cuba,CUB,10,Max,30.0
+Cuba,CUB,10,Min,23.8
+Cuba,CUB,11,Avg,24.6
+Cuba,CUB,11,Max,28.3
+Cuba,CUB,11,Min,21.4
+Cuba,CUB,12,Avg,23.3
+Cuba,CUB,12,Max,26.3
+Cuba,CUB,12,Min,20.8
+Dominica,DMA,1,Avg,25.0
+Dominica,DMA,1,Max,28.2
+Dominica,DMA,1,Min,22.4
+Dominica,DMA,2,Avg,24.8
+Dominica,DMA,2,Max,28.2
+Dominica,DMA,2,Min,22.2
+Dominica,DMA,3,Avg,25.2
+Dominica,DMA,3,Max,28.6
+Dominica,DMA,3,Min,22.2
+Dominica,DMA,4,Avg,25.9
+Dominica,DMA,4,Max,29.2
+Dominica,DMA,4,Min,23.0
+Dominica,DMA,5,Avg,27.1
+Dominica,DMA,5,Max,30.4
+Dominica,DMA,5,Min,24.2
+Dominica,DMA,6,Avg,27.4
+Dominica,DMA,6,Max,30.6
+Dominica,DMA,6,Min,24.7
+Dominica,DMA,7,Avg,27.4
+Dominica,DMA,7,Max,30.3
+Dominica,DMA,7,Min,24.8
+Dominica,DMA,8,Avg,27.6
+Dominica,DMA,8,Max,30.8
+Dominica,DMA,8,Min,24.7
+Dominica,DMA,9,Avg,27.5
+Dominica,DMA,9,Max,31.2
+Dominica,DMA,9,Min,24.2
+Dominica,DMA,10,Avg,27.3
+Dominica,DMA,10,Max,30.6
+Dominica,DMA,10,Min,24.3
+Dominica,DMA,11,Avg,26.5
+Dominica,DMA,11,Max,29.8
+Dominica,DMA,11,Min,23.6
+Dominica,DMA,12,Avg,25.5
+Dominica,DMA,12,Max,28.6
+Dominica,DMA,12,Min,22.5
+Estonia,EST,1,Avg,-2.2
+Estonia,EST,1,Max,0.2
+Estonia,EST,1,Min,-3.9
+Estonia,EST,2,Avg,-1.5
+Estonia,EST,2,Max,0.5
+Estonia,EST,2,Min,-3.9
+Estonia,EST,3,Avg,0.5
+Estonia,EST,3,Max,4.9
+Estonia,EST,3,Min,-2.2
+Estonia,EST,4,Avg,4.9
+Estonia,EST,4,Max,8.9
+Estonia,EST,4,Min,1.0
+Estonia,EST,5,Avg,11.0
+Estonia,EST,5,Max,15.1
+Estonia,EST,5,Min,5.4
+Estonia,EST,6,Avg,16.0
+Estonia,EST,6,Max,20.4
+Estonia,EST,6,Min,10.9
+Estonia,EST,7,Avg,17.6
+Estonia,EST,7,Max,21.7
+Estonia,EST,7,Min,13.5
+Estonia,EST,8,Avg,17.2
+Estonia,EST,8,Max,21.5
+Estonia,EST,8,Min,13.0
+Estonia,EST,9,Avg,12.9
+Estonia,EST,9,Max,16.9
+Estonia,EST,9,Min,9.4
+Estonia,EST,10,Avg,7.2
+Estonia,EST,10,Max,10.0
+Estonia,EST,10,Min,4.8
+Estonia,EST,11,Avg,3.0
+Estonia,EST,11,Max,5.2
+Estonia,EST,11,Min,1.3
+Estonia,EST,12,Avg,-0.2
+Estonia,EST,12,Max,0.7
+Estonia,EST,12,Min,-3.0
+Gabon,GAB,1,Avg,28.1
+Gabon,GAB,1,Max,30.7
+Gabon,GAB,1,Min,25.0
+Gabon,GAB,2,Avg,28.3
+Gabon,GAB,2,Max,31.1
+Gabon,GAB,2,Min,25.2
+Gabon,GAB,3,Avg,28.0
+Gabon,GAB,3,Max,31.1
+Gabon,GAB,3,Min,24.7
+Gabon,GAB,4,Avg,27.7
+Gabon,GAB,4,Max,31.0
+Gabon,GAB,4,Min,24.6
+Gabon,GAB,5,Avg,27.6
+Gabon,GAB,5,Max,30.6
+Gabon,GAB,5,Min,25.0
+Gabon,GAB,6,Avg,26.4
+Gabon,GAB,6,Max,28.8
+Gabon,GAB,6,Min,24.5
+Gabon,GAB,7,Avg,25.5
+Gabon,GAB,7,Max,27.9
+Gabon,GAB,7,Min,23.6
+Gabon,GAB,8,Avg,25.5
+Gabon,GAB,8,Max,28.2
+Gabon,GAB,8,Min,23.6
+Gabon,GAB,9,Avg,26.4
+Gabon,GAB,9,Max,28.9
+Gabon,GAB,9,Min,24.1
+Gabon,GAB,10,Avg,26.5
+Gabon,GAB,10,Max,29.3
+Gabon,GAB,10,Min,24.1
+Gabon,GAB,11,Avg,26.9
+Gabon,GAB,11,Max,29.7
+Gabon,GAB,11,Min,24.1
+Gabon,GAB,12,Avg,27.6
+Gabon,GAB,12,Max,30.2
+Gabon,GAB,12,Min,24.6
+Ivory Coast,,1,Avg,26.7
+Ivory Coast,,1,Max,35.4
+Ivory Coast,,1,Min,19.5
+Ivory Coast,,2,Avg,28.8
+Ivory Coast,,2,Max,36.8
+Ivory Coast,,2,Min,22.5
+Ivory Coast,,3,Avg,28.4
+Ivory Coast,,3,Max,35.3
+Ivory Coast,,3,Min,22.9
+Ivory Coast,,4,Avg,28.2
+Ivory Coast,,4,Max,34.0
+Ivory Coast,,4,Min,23.2
+Ivory Coast,,5,Avg,27.6
+Ivory Coast,,5,Max,33.3
+Ivory Coast,,5,Min,23.1
+Ivory Coast,,6,Avg,26.2
+Ivory Coast,,6,Max,31.4
+Ivory Coast,,6,Min,22.7
+Ivory Coast,,7,Avg,25.6
+Ivory Coast,,7,Max,30.2
+Ivory Coast,,7,Min,22.3
+Ivory Coast,,8,Avg,25.2
+Ivory Coast,,8,Max,30.3
+Ivory Coast,,8,Min,21.9
+Ivory Coast,,9,Avg,25.6
+Ivory Coast,,9,Max,30.9
+Ivory Coast,,9,Min,22.3
+Ivory Coast,,10,Avg,26.2
+Ivory Coast,,10,Max,32.3
+Ivory Coast,,10,Min,22.3
+Ivory Coast,,11,Avg,26.4
+Ivory Coast,,11,Max,33.5
+Ivory Coast,,11,Min,21.6
+Ivory Coast,,12,Avg,25.8
+Ivory Coast,,12,Max,34.0
+Ivory Coast,,12,Min,19.7
+Luxembourg,LUX,1,Avg,1.9
+Luxembourg,LUX,1,Max,4.1
+Luxembourg,LUX,1,Min,-0.5
+Luxembourg,LUX,2,Avg,3.5
+Luxembourg,LUX,2,Max,6.6
+Luxembourg,LUX,2,Min,0.6
+Luxembourg,LUX,3,Avg,6.4
+Luxembourg,LUX,3,Max,10.4
+Luxembourg,LUX,3,Min,2.4
+Luxembourg,LUX,4,Avg,9.5
+Luxembourg,LUX,4,Max,14.4
+Luxembourg,LUX,4,Min,4.6
+Luxembourg,LUX,5,Avg,13.6
+Luxembourg,LUX,5,Max,18.6
+Luxembourg,LUX,5,Min,8.6
+Luxembourg,LUX,6,Avg,18.0
+Luxembourg,LUX,6,Max,23.2
+Luxembourg,LUX,6,Min,12.9
+Luxembourg,LUX,7,Avg,19.4
+Luxembourg,LUX,7,Max,24.7
+Luxembourg,LUX,7,Min,14.2
+Luxembourg,LUX,8,Avg,19.3
+Luxembourg,LUX,8,Max,24.5
+Luxembourg,LUX,8,Min,14.3
+Luxembourg,LUX,9,Avg,15.2
+Luxembourg,LUX,9,Max,20.1
+Luxembourg,LUX,9,Min,10.7
+Luxembourg,LUX,10,Avg,10.7
+Luxembourg,LUX,10,Max,14.4
+Luxembourg,LUX,10,Min,7.4
+Luxembourg,LUX,11,Avg,5.8
+Luxembourg,LUX,11,Max,8.3
+Luxembourg,LUX,11,Min,3.3
+Luxembourg,LUX,12,Avg,3.6
+Luxembourg,LUX,12,Max,5.7
+Luxembourg,LUX,12,Min,1.5
+Latvia,LVA,1,Avg,-0.6
+Latvia,LVA,1,Max,1.2
+Latvia,LVA,1,Min,-2.5
+Latvia,LVA,2,Avg,0.3
+Latvia,LVA,2,Max,2.4
+Latvia,LVA,2,Min,-1.8
+Latvia,LVA,3,Avg,3.8
+Latvia,LVA,3,Max,6.5
+Latvia,LVA,3,Min,1.2
+Latvia,LVA,4,Avg,7.6
+Latvia,LVA,4,Max,11.5
+Latvia,LVA,4,Min,3.9
+Latvia,LVA,5,Avg,12.6
+Latvia,LVA,5,Max,16.5
+Latvia,LVA,5,Min,8.4
+Latvia,LVA,6,Avg,19.2
+Latvia,LVA,6,Max,23.1
+Latvia,LVA,6,Min,15.0
+Latvia,LVA,7,Avg,19.2
+Latvia,LVA,7,Max,22.5
+Latvia,LVA,7,Min,15.6
+Latvia,LVA,8,Avg,19.1
+Latvia,LVA,8,Max,22.7
+Latvia,LVA,8,Min,15.5
+Latvia,LVA,9,Avg,14.7
+Latvia,LVA,9,Max,18.2
+Latvia,LVA,9,Min,11.5
+Latvia,LVA,10,Avg,9.4
+Latvia,LVA,10,Max,12.1
+Latvia,LVA,10,Min,6.9
+Latvia,LVA,11,Avg,4.3
+Latvia,LVA,11,Max,5.9
+Latvia,LVA,11,Min,2.5
+Latvia,LVA,12,Avg,-0.1
+Latvia,LVA,12,Max,1.5
+Latvia,LVA,12,Min,-1.8
+Mongolia,MNG,1,Avg,-22.1
+Mongolia,MNG,1,Max,-12.6
+Mongolia,MNG,1,Min,-23.4
+Mongolia,MNG,2,Avg,-16.6
+Mongolia,MNG,2,Max,-7.2
+Mongolia,MNG,2,Min,-19.7
+Mongolia,MNG,3,Avg,-4.8
+Mongolia,MNG,3,Max,3.0
+Mongolia,MNG,3,Min,-10.0
+Mongolia,MNG,4,Avg,3.9
+Mongolia,MNG,4,Max,11.6
+Mongolia,MNG,4,Min,-2.2
+Mongolia,MNG,5,Avg,9.9
+Mongolia,MNG,5,Max,16.6
+Mongolia,MNG,5,Min,2.7
+Mongolia,MNG,6,Avg,16.6
+Mongolia,MNG,6,Max,23.2
+Mongolia,MNG,6,Min,10.3
+Mongolia,MNG,7,Avg,19.2
+Mongolia,MNG,7,Max,25.2
+Mongolia,MNG,7,Min,13.7
+Mongolia,MNG,8,Avg,16.3
+Mongolia,MNG,8,Max,21.8
+Mongolia,MNG,8,Min,10.9
+Mongolia,MNG,9,Avg,10.5
+Mongolia,MNG,9,Max,19.0
+Mongolia,MNG,9,Min,5.9
+Mongolia,MNG,10,Avg,0.5
+Mongolia,MNG,10,Max,7.4
+Mongolia,MNG,10,Min,-4.6
+Mongolia,MNG,11,Avg,-12.0
+Mongolia,MNG,11,Max,-2.8
+Mongolia,MNG,11,Min,-13.1
+Mongolia,MNG,12,Avg,-20.9
+Mongolia,MNG,12,Max,-14.8
+Mongolia,MNG,12,Min,-23.7
+Republic of the Congo,,1,Avg,26.3
+Republic of the Congo,,1,Max,31.2
+Republic of the Congo,,1,Min,22.8
+Republic of the Congo,,2,Avg,26.7
+Republic of the Congo,,2,Max,31.8
+Republic of the Congo,,2,Min,22.8
+Republic of the Congo,,3,Avg,27.2
+Republic of the Congo,,3,Max,32.7
+Republic of the Congo,,3,Min,23.1
+Republic of the Congo,,4,Avg,27.0
+Republic of the Congo,,4,Max,32.8
+Republic of the Congo,,4,Min,23.0
+Republic of the Congo,,5,Avg,26.6
+Republic of the Congo,,5,Max,31.9
+Republic of the Congo,,5,Min,23.1
+Republic of the Congo,,6,Avg,24.5
+Republic of the Congo,,6,Max,29.4
+Republic of the Congo,,6,Min,20.7
+Republic of the Congo,,7,Avg,23.8
+Republic of the Congo,,7,Max,28.8
+Republic of the Congo,,7,Min,19.6
+Republic of the Congo,,8,Avg,24.7
+Republic of the Congo,,8,Max,30.1
+Republic of the Congo,,8,Min,20.5
+Republic of the Congo,,9,Avg,26.2
+Republic of the Congo,,9,Max,31.5
+Republic of the Congo,,9,Min,22.1
+Republic of the Congo,,10,Avg,26.4
+Republic of the Congo,,10,Max,31.7
+Republic of the Congo,,10,Min,22.5
+Republic of the Congo,,11,Avg,26.1
+Republic of the Congo,,11,Max,31.4
+Republic of the Congo,,11,Min,22.6
+Republic of the Congo,,12,Avg,26.1
+Republic of the Congo,,12,Max,31.1
+Republic of the Congo,,12,Min,22.5
+Rwanda,RWA,1,Avg,21.2
+Rwanda,RWA,1,Max,27.0
+Rwanda,RWA,1,Min,17.0
+Rwanda,RWA,2,Avg,21.3
+Rwanda,RWA,2,Max,27.0
+Rwanda,RWA,2,Min,17.1
+Rwanda,RWA,3,Avg,21.1
+Rwanda,RWA,3,Max,26.8
+Rwanda,RWA,3,Min,17.0
+Rwanda,RWA,4,Avg,20.7
+Rwanda,RWA,4,Max,25.9
+Rwanda,RWA,4,Min,17.3
+Rwanda,RWA,5,Avg,21.3
+Rwanda,RWA,5,Max,26.2
+Rwanda,RWA,5,Min,17.7
+Rwanda,RWA,6,Avg,21.7
+Rwanda,RWA,6,Max,26.4
+Rwanda,RWA,6,Min,17.1
+Rwanda,RWA,7,Avg,21.9
+Rwanda,RWA,7,Max,27.0
+Rwanda,RWA,7,Min,17.0
+Rwanda,RWA,8,Avg,22.6
+Rwanda,RWA,8,Max,27.8
+Rwanda,RWA,8,Min,17.5
+Rwanda,RWA,9,Avg,21.9
+Rwanda,RWA,9,Max,27.7
+Rwanda,RWA,9,Min,17.3
+Rwanda,RWA,10,Avg,21.3
+Rwanda,RWA,10,Max,27.0
+Rwanda,RWA,10,Min,17.1
+Rwanda,RWA,11,Avg,20.3
+Rwanda,RWA,11,Max,26.2
+Rwanda,RWA,11,Min,16.8
+Rwanda,RWA,12,Avg,20.7
+Rwanda,RWA,12,Max,26.7
+Rwanda,RWA,12,Min,16.8
+Samoa,WSM,1,Avg,27.2
+Samoa,WSM,1,Max,29.5
+Samoa,WSM,1,Min,25.2
+Samoa,WSM,2,Avg,27.0
+Samoa,WSM,2,Max,29.2
+Samoa,WSM,2,Min,25.3
+Samoa,WSM,3,Avg,27.5
+Samoa,WSM,3,Max,29.6
+Samoa,WSM,3,Min,25.6
+Samoa,WSM,4,Avg,27.6
+Samoa,WSM,4,Max,29.8
+Samoa,WSM,4,Min,25.8
+Samoa,WSM,5,Avg,27.3
+Samoa,WSM,5,Max,30.2
+Samoa,WSM,5,Min,25.2
+Samoa,WSM,6,Avg,27.0
+Samoa,WSM,6,Max,29.2
+Samoa,WSM,6,Min,25.0
+Samoa,WSM,7,Avg,26.6
+Samoa,WSM,7,Max,28.9
+Samoa,WSM,7,Min,24.6
+Samoa,WSM,8,Avg,26.6
+Samoa,WSM,8,Max,28.9
+Samoa,WSM,8,Min,24.8
+Samoa,WSM,9,Avg,26.7
+Samoa,WSM,9,Max,29.6
+Samoa,WSM,9,Min,24.1
+Samoa,WSM,10,Avg,26.9
+Samoa,WSM,10,Max,29.4
+Samoa,WSM,10,Min,24.8
+Samoa,WSM,11,Avg,27.0
+Samoa,WSM,11,Max,29.5
+Samoa,WSM,11,Min,24.9
+Samoa,WSM,12,Avg,27.2
+Samoa,WSM,12,Max,29.9
+Samoa,WSM,12,Min,24.9
+Uganda,UGA,1,Avg,22.6
+Uganda,UGA,1,Max,27.2
+Uganda,UGA,1,Min,18.6
+Uganda,UGA,2,Avg,23.0
+Uganda,UGA,2,Max,27.6
+Uganda,UGA,2,Min,19.2
+Uganda,UGA,3,Avg,22.8
+Uganda,UGA,3,Max,27.1
+Uganda,UGA,3,Min,19.2
+Uganda,UGA,4,Avg,22.2
+Uganda,UGA,4,Max,26.0
+Uganda,UGA,4,Min,19.2
+Uganda,UGA,5,Avg,22.2
+Uganda,UGA,5,Max,25.8
+Uganda,UGA,5,Min,19.1
+Uganda,UGA,6,Avg,21.4
+Uganda,UGA,6,Max,25.6
+Uganda,UGA,6,Min,18.2
+Uganda,UGA,7,Avg,21.5
+Uganda,UGA,7,Max,25.6
+Uganda,UGA,7,Min,18.0
+Uganda,UGA,8,Avg,21.7
+Uganda,UGA,8,Max,26.1
+Uganda,UGA,8,Min,18.2
+Uganda,UGA,9,Avg,21.9
+Uganda,UGA,9,Max,26.5
+Uganda,UGA,9,Min,18.5
+Uganda,UGA,10,Avg,21.9
+Uganda,UGA,10,Max,26.5
+Uganda,UGA,10,Min,18.4
+Uganda,UGA,11,Avg,21.8
+Uganda,UGA,11,Max,26.2
+Uganda,UGA,11,Min,18.5
+Uganda,UGA,12,Avg,22.1
+Uganda,UGA,12,Max,26.1
+Uganda,UGA,12,Min,18.7
+Bahrain,BHR,1,Avg,18.6
+Bahrain,BHR,1,Max,21.4
+Bahrain,BHR,1,Min,16.0
+Bahrain,BHR,2,Avg,19.1
+Bahrain,BHR,2,Max,22.2
+Bahrain,BHR,2,Min,16.5
+Bahrain,BHR,3,Avg,22.4
+Bahrain,BHR,3,Max,26.4
+Bahrain,BHR,3,Min,19.4
+Bahrain,BHR,4,Avg,26.9
+Bahrain,BHR,4,Max,31.4
+Bahrain,BHR,4,Min,23.4
+Bahrain,BHR,5,Avg,31.9
+Bahrain,BHR,5,Max,36.5
+Bahrain,BHR,5,Min,28.4
+Bahrain,BHR,6,Avg,35.0
+Bahrain,BHR,6,Max,39.6
+Bahrain,BHR,6,Min,31.6
+Bahrain,BHR,7,Avg,36.4
+Bahrain,BHR,7,Max,40.4
+Bahrain,BHR,7,Min,33.4
+Bahrain,BHR,8,Avg,36.3
+Bahrain,BHR,8,Max,40.6
+Bahrain,BHR,8,Min,33.3
+Bahrain,BHR,9,Avg,34.4
+Bahrain,BHR,9,Max,38.6
+Bahrain,BHR,9,Min,31.4
+Bahrain,BHR,10,Avg,30.9
+Bahrain,BHR,10,Max,34.5
+Bahrain,BHR,10,Min,28.0
+Bahrain,BHR,11,Avg,25.8
+Bahrain,BHR,11,Max,28.7
+Bahrain,BHR,11,Min,23.4
+Bahrain,BHR,12,Avg,20.8
+Bahrain,BHR,12,Max,23.5
+Bahrain,BHR,12,Min,18.5
+Uruguay,URY,1,Avg,23.2
+Uruguay,URY,1,Max,28.1
+Uruguay,URY,1,Min,18.7
+Uruguay,URY,2,Avg,22.9
+Uruguay,URY,2,Max,27.7
+Uruguay,URY,2,Min,18.5
+Uruguay,URY,3,Avg,21.0
+Uruguay,URY,3,Max,25.6
+Uruguay,URY,3,Min,17.2
+Uruguay,URY,4,Avg,18.3
+Uruguay,URY,4,Max,22.4
+Uruguay,URY,4,Min,14.3
+Uruguay,URY,5,Avg,14.3
+Uruguay,URY,5,Max,18.3
+Uruguay,URY,5,Min,10.5
+Uruguay,URY,6,Avg,11.7
+Uruguay,URY,6,Max,15.5
+Uruguay,URY,6,Min,8.3
+Uruguay,URY,7,Avg,10.9
+Uruguay,URY,7,Max,14.9
+Uruguay,URY,7,Min,6.6
+Uruguay,URY,8,Avg,12.2
+Uruguay,URY,8,Max,16.4
+Uruguay,URY,8,Min,7.8
+Uruguay,URY,9,Avg,13.7
+Uruguay,URY,9,Max,18.1
+Uruguay,URY,9,Min,9.6
+Uruguay,URY,10,Avg,16.0
+Uruguay,URY,10,Max,20.3
+Uruguay,URY,10,Min,11.9
+Uruguay,URY,11,Avg,19.2
+Uruguay,URY,11,Max,24.4
+Uruguay,URY,11,Min,14.4
+Uruguay,URY,12,Avg,21.4
+Uruguay,URY,12,Max,26.5
+Uruguay,URY,12,Min,16.4
+Comoros,COM,1,Avg,28.0
+Comoros,COM,1,Max,31.4
+Comoros,COM,1,Min,25.0
+Comoros,COM,2,Avg,27.8
+Comoros,COM,2,Max,31.2
+Comoros,COM,2,Min,24.5
+Comoros,COM,3,Avg,28.4
+Comoros,COM,3,Max,32.3
+Comoros,COM,3,Min,24.9
+Comoros,COM,4,Avg,28.2
+Comoros,COM,4,Max,32.1
+Comoros,COM,4,Min,25.1
+Comoros,COM,5,Avg,27.7
+Comoros,COM,5,Max,31.2
+Comoros,COM,5,Min,23.5
+Comoros,COM,6,Avg,26.1
+Comoros,COM,6,Max,30.3
+Comoros,COM,6,Min,22.3
+Comoros,COM,7,Avg,25.4
+Comoros,COM,7,Max,29.6
+Comoros,COM,7,Min,21.5
+Comoros,COM,8,Avg,25.1
+Comoros,COM,8,Max,29.4
+Comoros,COM,8,Min,21.2
+Comoros,COM,9,Avg,25.6
+Comoros,COM,9,Max,29.6
+Comoros,COM,9,Min,21.9
+Comoros,COM,10,Avg,26.9
+Comoros,COM,10,Max,31.1
+Comoros,COM,10,Min,23.3
+Comoros,COM,11,Avg,28.3
+Comoros,COM,11,Max,32.2
+Comoros,COM,11,Min,24.8
+Comoros,COM,12,Avg,28.4
+Comoros,COM,12,Max,32.2
+Comoros,COM,12,Min,24.9
+French Polynesia,PYF,1,Avg,26.8
+French Polynesia,PYF,1,Max,30.9
+French Polynesia,PYF,1,Min,24.4
+French Polynesia,PYF,2,Avg,27.7
+French Polynesia,PYF,2,Max,31.2
+French Polynesia,PYF,2,Min,24.6
+French Polynesia,PYF,3,Avg,28.0
+French Polynesia,PYF,3,Max,31.6
+French Polynesia,PYF,3,Min,24.7
+French Polynesia,PYF,4,Avg,27.7
+French Polynesia,PYF,4,Max,31.4
+French Polynesia,PYF,4,Min,24.6
+French Polynesia,PYF,5,Avg,26.9
+French Polynesia,PYF,5,Max,30.6
+French Polynesia,PYF,5,Min,23.9
+French Polynesia,PYF,6,Avg,26.0
+French Polynesia,PYF,6,Max,29.6
+French Polynesia,PYF,6,Min,22.8
+French Polynesia,PYF,7,Avg,25.5
+French Polynesia,PYF,7,Max,29.2
+French Polynesia,PYF,7,Min,22.0
+French Polynesia,PYF,8,Avg,25.3
+French Polynesia,PYF,8,Max,28.9
+French Polynesia,PYF,8,Min,22.0
+French Polynesia,PYF,9,Avg,25.7
+French Polynesia,PYF,9,Max,29.2
+French Polynesia,PYF,9,Min,22.2
+French Polynesia,PYF,10,Avg,26.1
+French Polynesia,PYF,10,Max,29.6
+French Polynesia,PYF,10,Min,22.9
+French Polynesia,PYF,11,Avg,27.0
+French Polynesia,PYF,11,Max,30.3
+French Polynesia,PYF,11,Min,23.8
+French Polynesia,PYF,12,Avg,27.3
+French Polynesia,PYF,12,Max,30.9
+French Polynesia,PYF,12,Min,24.0
+Gambia,,1,Avg,24.7
+Gambia,,1,Max,34.5
+Gambia,,1,Min,18.2
+Gambia,,2,Avg,25.3
+Gambia,,2,Max,35.3
+Gambia,,2,Min,18.8
+Gambia,,3,Avg,25.3
+Gambia,,3,Max,35.4
+Gambia,,3,Min,19.5
+Gambia,,4,Avg,25.5
+Gambia,,4,Max,34.6
+Gambia,,4,Min,20.1
+Gambia,,5,Avg,25.7
+Gambia,,5,Max,33.5
+Gambia,,5,Min,21.0
+Gambia,,6,Avg,27.6
+Gambia,,6,Max,33.8
+Gambia,,6,Min,23.5
+Gambia,,7,Avg,27.4
+Gambia,,7,Max,32.5
+Gambia,,7,Min,23.8
+Gambia,,8,Avg,26.9
+Gambia,,8,Max,31.6
+Gambia,,8,Min,23.6
+Gambia,,9,Avg,27.0
+Gambia,,9,Max,31.8
+Gambia,,9,Min,23.1
+Gambia,,10,Avg,27.9
+Gambia,,10,Max,33.4
+Gambia,,10,Min,23.3
+Gambia,,11,Avg,26.8
+Gambia,,11,Max,34.5
+Gambia,,11,Min,20.9
+Gambia,,12,Avg,25.1
+Gambia,,12,Max,33.9
+Gambia,,12,Min,18.7
+Guatemala,GTM,1,Avg,18.4
+Guatemala,GTM,1,Max,24.6
+Guatemala,GTM,1,Min,14.2
+Guatemala,GTM,2,Avg,18.8
+Guatemala,GTM,2,Max,25.3
+Guatemala,GTM,2,Min,14.3
+Guatemala,GTM,3,Avg,20.0
+Guatemala,GTM,3,Max,26.6
+Guatemala,GTM,3,Min,15.4
+Guatemala,GTM,4,Avg,21.1
+Guatemala,GTM,4,Max,27.4
+Guatemala,GTM,4,Min,16.7
+Guatemala,GTM,5,Avg,21.5
+Guatemala,GTM,5,Max,27.3
+Guatemala,GTM,5,Min,17.7
+Guatemala,GTM,6,Avg,20.4
+Guatemala,GTM,6,Max,25.4
+Guatemala,GTM,6,Min,17.3
+Guatemala,GTM,7,Avg,20.6
+Guatemala,GTM,7,Max,25.8
+Guatemala,GTM,7,Min,17.1
+Guatemala,GTM,8,Avg,20.5
+Guatemala,GTM,8,Max,25.8
+Guatemala,GTM,8,Min,17.1
+Guatemala,GTM,9,Avg,20.3
+Guatemala,GTM,9,Max,25.6
+Guatemala,GTM,9,Min,17.1
+Guatemala,GTM,10,Avg,19.8
+Guatemala,GTM,10,Max,24.8
+Guatemala,GTM,10,Min,16.8
+Guatemala,GTM,11,Avg,19.1
+Guatemala,GTM,11,Max,24.1
+Guatemala,GTM,11,Min,15.8
+Guatemala,GTM,12,Avg,18.4
+Guatemala,GTM,12,Max,24.1
+Guatemala,GTM,12,Min,14.6
+United Arab Emirates,ARE,1,Avg,20.7
+United Arab Emirates,ARE,1,Max,25.1
+United Arab Emirates,ARE,1,Min,16.5
+United Arab Emirates,ARE,2,Avg,21.8
+United Arab Emirates,ARE,2,Max,26.5
+United Arab Emirates,ARE,2,Min,17.3
+United Arab Emirates,ARE,3,Avg,24.7
+United Arab Emirates,ARE,3,Max,30.1
+United Arab Emirates,ARE,3,Min,20.2
+United Arab Emirates,ARE,4,Avg,28.6
+United Arab Emirates,ARE,4,Max,34.5
+United Arab Emirates,ARE,4,Min,23.2
+United Arab Emirates,ARE,5,Avg,32.6
+United Arab Emirates,ARE,5,Max,38.7
+United Arab Emirates,ARE,5,Min,27.5
+United Arab Emirates,ARE,6,Avg,35.3
+United Arab Emirates,ARE,6,Max,42.0
+United Arab Emirates,ARE,6,Min,30.1
+United Arab Emirates,ARE,7,Avg,36.9
+United Arab Emirates,ARE,7,Max,42.6
+United Arab Emirates,ARE,7,Min,32.6
+United Arab Emirates,ARE,8,Avg,36.8
+United Arab Emirates,ARE,8,Max,42.9
+United Arab Emirates,ARE,8,Min,31.9
+United Arab Emirates,ARE,9,Avg,34.5
+United Arab Emirates,ARE,9,Max,40.7
+United Arab Emirates,ARE,9,Min,29.7
+United Arab Emirates,ARE,10,Avg,31.2
+United Arab Emirates,ARE,10,Max,36.6
+United Arab Emirates,ARE,10,Min,26.7
+United Arab Emirates,ARE,11,Avg,26.9
+United Arab Emirates,ARE,11,Max,31.5
+United Arab Emirates,ARE,11,Min,22.6
+United Arab Emirates,ARE,12,Avg,22.8
+United Arab Emirates,ARE,12,Max,27.4
+United Arab Emirates,ARE,12,Min,18.6
+El Salvador,SLV,1,Avg,22.7
+El Salvador,SLV,1,Max,28.2
+El Salvador,SLV,1,Min,16.9
+El Salvador,SLV,2,Avg,23.4
+El Salvador,SLV,2,Max,29.2
+El Salvador,SLV,2,Min,16.8
+El Salvador,SLV,3,Avg,24.3
+El Salvador,SLV,3,Max,29.3
+El Salvador,SLV,3,Min,17.9
+El Salvador,SLV,4,Avg,24.6
+El Salvador,SLV,4,Max,29.3
+El Salvador,SLV,4,Min,19.0
+El Salvador,SLV,5,Avg,24.1
+El Salvador,SLV,5,Max,27.8
+El Salvador,SLV,5,Min,19.5
+El Salvador,SLV,6,Avg,23.9
+El Salvador,SLV,6,Max,27.1
+El Salvador,SLV,6,Min,19.5
+El Salvador,SLV,7,Avg,23.7
+El Salvador,SLV,7,Max,27.2
+El Salvador,SLV,7,Min,18.8
+El Salvador,SLV,8,Avg,23.6
+El Salvador,SLV,8,Max,27.1
+El Salvador,SLV,8,Min,19.0
+El Salvador,SLV,9,Avg,23.7
+El Salvador,SLV,9,Max,27.9
+El Salvador,SLV,9,Min,19.7
+El Salvador,SLV,10,Avg,23.6
+El Salvador,SLV,10,Max,27.8
+El Salvador,SLV,10,Min,19.6
+El Salvador,SLV,11,Avg,22.8
+El Salvador,SLV,11,Max,27.1
+El Salvador,SLV,11,Min,18.0
+El Salvador,SLV,12,Avg,22.6
+El Salvador,SLV,12,Max,27.6
+El Salvador,SLV,12,Min,17.0
+Ghana,GHA,1,Avg,28.7
+Ghana,GHA,1,Max,33.3
+Ghana,GHA,1,Min,25.8
+Ghana,GHA,2,Avg,29.1
+Ghana,GHA,2,Max,33.6
+Ghana,GHA,2,Min,26.3
+Ghana,GHA,3,Avg,29.2
+Ghana,GHA,3,Max,33.3
+Ghana,GHA,3,Min,26.2
+Ghana,GHA,4,Avg,29.1
+Ghana,GHA,4,Max,33.1
+Ghana,GHA,4,Min,25.9
+Ghana,GHA,5,Avg,28.5
+Ghana,GHA,5,Max,32.6
+Ghana,GHA,5,Min,25.3
+Ghana,GHA,6,Avg,27.0
+Ghana,GHA,6,Max,30.6
+Ghana,GHA,6,Min,24.4
+Ghana,GHA,7,Avg,26.1
+Ghana,GHA,7,Max,29.3
+Ghana,GHA,7,Min,24.2
+Ghana,GHA,8,Avg,25.8
+Ghana,GHA,8,Max,28.8
+Ghana,GHA,8,Min,23.6
+Ghana,GHA,9,Avg,26.2
+Ghana,GHA,9,Max,29.8
+Ghana,GHA,9,Min,24.0
+Ghana,GHA,10,Avg,27.3
+Ghana,GHA,10,Max,31.1
+Ghana,GHA,10,Min,24.4
+Ghana,GHA,11,Avg,28.4
+Ghana,GHA,11,Max,32.4
+Ghana,GHA,11,Min,25.2
+Ghana,GHA,12,Avg,28.8
+Ghana,GHA,12,Max,33.2
+Ghana,GHA,12,Min,25.7
+French Guiana,,1,Avg,25.2
+French Guiana,,1,Max,29.8
+French Guiana,,1,Min,21.0
+French Guiana,,2,Avg,24.7
+French Guiana,,2,Max,29.6
+French Guiana,,2,Min,20.1
+French Guiana,,3,Avg,25.6
+French Guiana,,3,Max,30.1
+French Guiana,,3,Min,20.5
+French Guiana,,4,Avg,25.3
+French Guiana,,4,Max,30.1
+French Guiana,,4,Min,19.2
+French Guiana,,5,Avg,24.3
+French Guiana,,5,Max,30.2
+French Guiana,,5,Min,17.8
+French Guiana,,6,Avg,25.1
+French Guiana,,6,Max,31.0
+French Guiana,,6,Min,19.8
+French Guiana,,7,Avg,25.4
+French Guiana,,7,Max,31.6
+French Guiana,,7,Min,17.6
+French Guiana,,8,Avg,26.4
+French Guiana,,8,Max,32.4
+French Guiana,,8,Min,20.4
+French Guiana,,9,Avg,27.3
+French Guiana,,9,Max,33.2
+French Guiana,,9,Min,21.6
+French Guiana,,10,Avg,27.2
+French Guiana,,10,Max,33.2
+French Guiana,,10,Min,21.5
+French Guiana,,11,Avg,26.4
+French Guiana,,11,Max,32.0
+French Guiana,,11,Min,20.6
+French Guiana,,12,Avg,24.6
+French Guiana,,12,Max,30.4
+French Guiana,,12,Min,18.9
+Slovakia,,1,Avg,1.3
+Slovakia,,1,Max,3.8
+Slovakia,,1,Min,-1.4
+Slovakia,,2,Avg,3.9
+Slovakia,,2,Max,7.5
+Slovakia,,2,Min,0.4
+Slovakia,,3,Avg,7.6
+Slovakia,,3,Max,12.0
+Slovakia,,3,Min,3.2
+Slovakia,,4,Avg,11.3
+Slovakia,,4,Max,16.4
+Slovakia,,4,Min,6.1
+Slovakia,,5,Avg,15.8
+Slovakia,,5,Max,20.6
+Slovakia,,5,Min,10.8
+Slovakia,,6,Avg,21.3
+Slovakia,,6,Max,26.4
+Slovakia,,6,Min,15.9
+Slovakia,,7,Avg,22.9
+Slovakia,,7,Max,28.3
+Slovakia,,7,Min,17.3
+Slovakia,,8,Avg,22.5
+Slovakia,,8,Max,28.0
+Slovakia,,8,Min,17.2
+Slovakia,,9,Avg,17.3
+Slovakia,,9,Max,22.4
+Slovakia,,9,Min,12.6
+Slovakia,,10,Avg,11.7
+Slovakia,,10,Max,16.1
+Slovakia,,10,Min,7.7
+Slovakia,,11,Avg,6.1
+Slovakia,,11,Max,9.3
+Slovakia,,11,Min,3.0
+Slovakia,,12,Avg,2.4
+Slovakia,,12,Max,4.7
+Slovakia,,12,Min,0.0
+Hong Kong,,1,Avg,17.4
+Hong Kong,,1,Max,20.2
+Hong Kong,,1,Min,15.1
+Hong Kong,,2,Avg,18.4
+Hong Kong,,2,Max,21.4
+Hong Kong,,2,Min,16.3
+Hong Kong,,3,Avg,21.2
+Hong Kong,,3,Max,24.0
+Hong Kong,,3,Min,19.1
+Hong Kong,,4,Avg,24.1
+Hong Kong,,4,Max,26.8
+Hong Kong,,4,Min,21.9
+Hong Kong,,5,Avg,26.7
+Hong Kong,,5,Max,29.3
+Hong Kong,,5,Min,24.8
+Hong Kong,,6,Avg,29.2
+Hong Kong,,6,Max,31.7
+Hong Kong,,6,Min,27.2
+Hong Kong,,7,Avg,30.0
+Hong Kong,,7,Max,32.7
+Hong Kong,,7,Min,27.9
+Hong Kong,,8,Avg,29.4
+Hong Kong,,8,Max,32.0
+Hong Kong,,8,Min,27.2
+Hong Kong,,9,Avg,29.1
+Hong Kong,,9,Max,31.9
+Hong Kong,,9,Min,27.0
+Hong Kong,,10,Avg,26.5
+Hong Kong,,10,Max,29.1
+Hong Kong,,10,Min,24.3
+Hong Kong,,11,Avg,23.3
+Hong Kong,,11,Max,26.0
+Hong Kong,,11,Min,21.2
+Hong Kong,,12,Avg,18.5
+Hong Kong,,12,Max,21.2
+Hong Kong,,12,Min,16.1
+Belize,BLZ,1,Avg,24.6
+Belize,BLZ,1,Max,28.5
+Belize,BLZ,1,Min,21.3
+Belize,BLZ,2,Avg,25.5
+Belize,BLZ,2,Max,29.2
+Belize,BLZ,2,Min,22.2
+Belize,BLZ,3,Avg,26.8
+Belize,BLZ,3,Max,30.3
+Belize,BLZ,3,Min,23.4
+Belize,BLZ,4,Avg,28.2
+Belize,BLZ,4,Max,31.6
+Belize,BLZ,4,Min,24.8
+Belize,BLZ,5,Avg,29.0
+Belize,BLZ,5,Max,32.3
+Belize,BLZ,5,Min,25.8
+Belize,BLZ,6,Avg,29.0
+Belize,BLZ,6,Max,32.3
+Belize,BLZ,6,Min,25.9
+Belize,BLZ,7,Avg,29.0
+Belize,BLZ,7,Max,31.9
+Belize,BLZ,7,Min,25.7
+Belize,BLZ,8,Avg,29.0
+Belize,BLZ,8,Max,32.2
+Belize,BLZ,8,Min,25.3
+Belize,BLZ,9,Avg,28.8
+Belize,BLZ,9,Max,32.2
+Belize,BLZ,9,Min,25.0
+Belize,BLZ,10,Avg,27.6
+Belize,BLZ,10,Max,31.4
+Belize,BLZ,10,Min,24.1
+Belize,BLZ,11,Avg,26.2
+Belize,BLZ,11,Max,29.8
+Belize,BLZ,11,Min,22.6
+Belize,BLZ,12,Avg,25.2
+Belize,BLZ,12,Max,28.6
+Belize,BLZ,12,Min,21.3
+Zimbabwe,ZWE,1,Avg,21.1
+Zimbabwe,ZWE,1,Max,25.3
+Zimbabwe,ZWE,1,Min,17.1
+Zimbabwe,ZWE,2,Avg,21.3
+Zimbabwe,ZWE,2,Max,26.2
+Zimbabwe,ZWE,2,Min,16.7
+Zimbabwe,ZWE,3,Avg,20.9
+Zimbabwe,ZWE,3,Max,26.4
+Zimbabwe,ZWE,3,Min,15.6
+Zimbabwe,ZWE,4,Avg,19.6
+Zimbabwe,ZWE,4,Max,25.5
+Zimbabwe,ZWE,4,Min,13.8
+Zimbabwe,ZWE,5,Avg,16.8
+Zimbabwe,ZWE,5,Max,23.7
+Zimbabwe,ZWE,5,Min,10.2
+Zimbabwe,ZWE,6,Avg,14.7
+Zimbabwe,ZWE,6,Max,21.1
+Zimbabwe,ZWE,6,Min,8.5
+Zimbabwe,ZWE,7,Avg,14.6
+Zimbabwe,ZWE,7,Max,21.8
+Zimbabwe,ZWE,7,Min,7.3
+Zimbabwe,ZWE,8,Avg,17.5
+Zimbabwe,ZWE,8,Max,25.2
+Zimbabwe,ZWE,8,Min,9.9
+Zimbabwe,ZWE,9,Avg,20.6
+Zimbabwe,ZWE,9,Max,27.9
+Zimbabwe,ZWE,9,Min,12.8
+Zimbabwe,ZWE,10,Avg,22.4
+Zimbabwe,ZWE,10,Max,29.0
+Zimbabwe,ZWE,10,Min,15.0
+Zimbabwe,ZWE,11,Avg,22.3
+Zimbabwe,ZWE,11,Max,28.3
+Zimbabwe,ZWE,11,Min,16.8
+Zimbabwe,ZWE,12,Avg,22.1
+Zimbabwe,ZWE,12,Max,27.5
+Zimbabwe,ZWE,12,Min,17.2
+Russia,,1,Avg,-11.5
+Russia,,1,Max,-7.3
+Russia,,1,Min,-14.8
+Russia,,2,Avg,-7.6
+Russia,,2,Max,-3.4
+Russia,,2,Min,-11.2
+Russia,,3,Avg,0.0
+Russia,,3,Max,4.2
+Russia,,3,Min,-3.3
+Russia,,4,Avg,6.2
+Russia,,4,Max,10.6
+Russia,,4,Min,2.9
+Russia,,5,Avg,11.2
+Russia,,5,Max,15.9
+Russia,,5,Min,7.9
+Russia,,6,Avg,14.5
+Russia,,6,Max,18.0
+Russia,,6,Min,12.1
+Russia,,7,Avg,19.5
+Russia,,7,Max,22.9
+Russia,,7,Min,17.4
+Russia,,8,Avg,20.7
+Russia,,8,Max,23.7
+Russia,,8,Min,18.6
+Russia,,9,Avg,16.8
+Russia,,9,Max,20.5
+Russia,,9,Min,13.7
+Russia,,10,Avg,9.4
+Russia,,10,Max,13.3
+Russia,,10,Min,6.0
+Russia,,11,Avg,-0.7
+Russia,,11,Max,2.8
+Russia,,11,Min,-3.8
+Russia,,12,Avg,-9.0
+Russia,,12,Max,-5.3
+Russia,,12,Min,-12.2
+Tuvalu,TUV,1,Avg,29.2
+Tuvalu,TUV,1,Max,31.8
+Tuvalu,TUV,1,Min,26.2
+Tuvalu,TUV,2,Avg,28.8
+Tuvalu,TUV,2,Max,31.3
+Tuvalu,TUV,2,Min,25.8
+Tuvalu,TUV,3,Avg,29.2
+Tuvalu,TUV,3,Max,32.2
+Tuvalu,TUV,3,Min,26.6
+Tuvalu,TUV,4,Avg,29.2
+Tuvalu,TUV,4,Max,32.4
+Tuvalu,TUV,4,Min,26.7
+Tuvalu,TUV,5,Avg,29.3
+Tuvalu,TUV,5,Max,32.6
+Tuvalu,TUV,5,Min,27.1
+Tuvalu,TUV,6,Avg,29.2
+Tuvalu,TUV,6,Max,32.0
+Tuvalu,TUV,6,Min,27.0
+Tuvalu,TUV,7,Avg,28.9
+Tuvalu,TUV,7,Max,31.6
+Tuvalu,TUV,7,Min,26.6
+Tuvalu,TUV,8,Avg,28.8
+Tuvalu,TUV,8,Max,31.6
+Tuvalu,TUV,8,Min,26.2
+Tuvalu,TUV,9,Avg,29.0
+Tuvalu,TUV,9,Max,31.7
+Tuvalu,TUV,9,Min,26.6
+Tuvalu,TUV,10,Avg,29.1
+Tuvalu,TUV,10,Max,32.0
+Tuvalu,TUV,10,Min,26.2
+Tuvalu,TUV,11,Avg,29.2
+Tuvalu,TUV,11,Max,32.2
+Tuvalu,TUV,11,Min,26.4
+Tuvalu,TUV,12,Avg,29.0
+Tuvalu,TUV,12,Max,31.8
+Tuvalu,TUV,12,Min,25.8
+Iran,,1,Avg,5.8
+Iran,,1,Max,10.1
+Iran,,1,Min,1.9
+Iran,,2,Avg,8.0
+Iran,,2,Max,12.1
+Iran,,2,Min,3.7
+Iran,,3,Avg,13.0
+Iran,,3,Max,17.6
+Iran,,3,Min,7.7
+Iran,,4,Avg,18.4
+Iran,,4,Max,23.6
+Iran,,4,Min,13.2
+Iran,,5,Avg,24.0
+Iran,,5,Max,29.7
+Iran,,5,Min,18.1
+Iran,,6,Avg,30.0
+Iran,,6,Max,35.6
+Iran,,6,Min,23.7
+Iran,,7,Avg,32.1
+Iran,,7,Max,37.5
+Iran,,7,Min,25.7
+Iran,,8,Avg,30.6
+Iran,,8,Max,35.7
+Iran,,8,Min,24.6
+Iran,,9,Avg,26.7
+Iran,,9,Max,32.1
+Iran,,9,Min,21.1
+Iran,,10,Avg,19.6
+Iran,,10,Max,24.7
+Iran,,10,Min,14.6
+Iran,,11,Avg,11.7
+Iran,,11,Max,16.1
+Iran,,11,Min,7.8
+Iran,,12,Avg,7.2
+Iran,,12,Max,11.1
+Iran,,12,Min,3.8
+Kuwait,KWT,1,Avg,14.1
+Kuwait,KWT,1,Max,19.9
+Kuwait,KWT,1,Min,8.9
+Kuwait,KWT,2,Avg,16.2
+Kuwait,KWT,2,Max,22.1
+Kuwait,KWT,2,Min,10.0
+Kuwait,KWT,3,Avg,20.9
+Kuwait,KWT,3,Max,26.6
+Kuwait,KWT,3,Min,14.7
+Kuwait,KWT,4,Avg,26.7
+Kuwait,KWT,4,Max,33.3
+Kuwait,KWT,4,Min,20.4
+Kuwait,KWT,5,Avg,33.3
+Kuwait,KWT,5,Max,40.1
+Kuwait,KWT,5,Min,25.9
+Kuwait,KWT,6,Avg,38.6
+Kuwait,KWT,6,Max,45.7
+Kuwait,KWT,6,Min,30.7
+Kuwait,KWT,7,Avg,40.2
+Kuwait,KWT,7,Max,47.0
+Kuwait,KWT,7,Min,32.7
+Kuwait,KWT,8,Avg,39.4
+Kuwait,KWT,8,Max,46.7
+Kuwait,KWT,8,Min,31.5
+Kuwait,KWT,9,Avg,36.0
+Kuwait,KWT,9,Max,43.8
+Kuwait,KWT,9,Min,27.8
+Kuwait,KWT,10,Avg,29.4
+Kuwait,KWT,10,Max,36.8
+Kuwait,KWT,10,Min,22.2
+Kuwait,KWT,11,Avg,21.4
+Kuwait,KWT,11,Max,27.0
+Kuwait,KWT,11,Min,16.4
+Kuwait,KWT,12,Avg,15.8
+Kuwait,KWT,12,Max,21.1
+Kuwait,KWT,12,Min,10.7
+Denmark,DNK,1,Avg,2.9
+Denmark,DNK,1,Max,4.8
+Denmark,DNK,1,Min,0.5
+Denmark,DNK,2,Avg,3.0
+Denmark,DNK,2,Max,5.3
+Denmark,DNK,2,Min,0.5
+Denmark,DNK,3,Avg,5.0
+Denmark,DNK,3,Max,8.0
+Denmark,DNK,3,Min,2.0
+Denmark,DNK,4,Avg,7.2
+Denmark,DNK,4,Max,11.5
+Denmark,DNK,4,Min,2.5
+Denmark,DNK,5,Avg,12.7
+Denmark,DNK,5,Max,17.1
+Denmark,DNK,5,Min,7.8
+Denmark,DNK,6,Avg,16.5
+Denmark,DNK,6,Max,20.9
+Denmark,DNK,6,Min,11.5
+Denmark,DNK,7,Avg,17.6
+Denmark,DNK,7,Max,21.8
+Denmark,DNK,7,Min,13.2
+Denmark,DNK,8,Avg,17.5
+Denmark,DNK,8,Max,21.7
+Denmark,DNK,8,Min,13.2
+Denmark,DNK,9,Avg,14.6
+Denmark,DNK,9,Max,18.4
+Denmark,DNK,9,Min,10.8
+Denmark,DNK,10,Avg,10.6
+Denmark,DNK,10,Max,13.2
+Denmark,DNK,10,Min,7.8
+Denmark,DNK,11,Avg,6.4
+Denmark,DNK,11,Max,8.5
+Denmark,DNK,11,Min,4.0
+Denmark,DNK,12,Avg,4.4
+Denmark,DNK,12,Max,6.1
+Denmark,DNK,12,Min,2.3
+Botswana,BWA,1,Avg,26.6
+Botswana,BWA,1,Max,32.0
+Botswana,BWA,1,Min,21.2
+Botswana,BWA,2,Avg,26.1
+Botswana,BWA,2,Max,31.5
+Botswana,BWA,2,Min,20.7
+Botswana,BWA,3,Avg,25.3
+Botswana,BWA,3,Max,30.5
+Botswana,BWA,3,Min,20.1
+Botswana,BWA,4,Avg,23.6
+Botswana,BWA,4,Max,28.8
+Botswana,BWA,4,Min,18.4
+Botswana,BWA,5,Avg,20.7
+Botswana,BWA,5,Max,25.9
+Botswana,BWA,5,Min,15.5
+Botswana,BWA,6,Avg,17.7
+Botswana,BWA,6,Max,23.0
+Botswana,BWA,6,Min,12.4
+Botswana,BWA,7,Avg,17.5
+Botswana,BWA,7,Max,22.8
+Botswana,BWA,7,Min,12.2
+Botswana,BWA,8,Avg,21.4
+Botswana,BWA,8,Max,26.7
+Botswana,BWA,8,Min,16.1
+Botswana,BWA,9,Avg,25.3
+Botswana,BWA,9,Max,30.5
+Botswana,BWA,9,Min,20.1
+Botswana,BWA,10,Avg,29.3
+Botswana,BWA,10,Max,34.8
+Botswana,BWA,10,Min,23.8
+Botswana,BWA,11,Avg,28.7
+Botswana,BWA,11,Max,34.2
+Botswana,BWA,11,Min,23.2
+Botswana,BWA,12,Avg,27.5
+Botswana,BWA,12,Max,33.0
+Botswana,BWA,12,Min,22.0

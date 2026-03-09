@@ -1,0 +1,1504 @@
+country,country_code,Category,Rating
+Italy,ITA,adventure,2
+Fiji,FJI,adventure,4
+Canada,CAN,adventure,5
+Mexico,MEX,adventure,3
+Indonesia,IDN,adventure,3
+Greenland,GRL,adventure,4
+Namibia,NAM,adventure,4
+Jamaica,JAM,adventure,3
+Greece,GRC,adventure,3
+Georgia,GEO,adventure,3
+Germany,DEU,adventure,2
+Australia,AUS,adventure,3
+Japan,JPN,adventure,2
+Netherlands,NLD,adventure,2
+Myanmar,MMR,adventure,3
+Sweden,SWE,adventure,3
+United States,USA,adventure,3
+Norway,NOR,adventure,3
+Belgium,BEL,adventure,2
+Iceland,ISL,adventure,4
+South Korea,,adventure,3
+Turkey,,adventure,2
+Ireland,IRL,adventure,2
+Zambia,ZMB,adventure,5
+Poland,POL,adventure,2
+Jordan,JOR,adventure,4
+Maldives,MDV,adventure,3
+American Samoa,ASM,adventure,4
+Angola,AGO,adventure,3
+Barbados,BRB,adventure,3
+Spain,ESP,adventure,3
+Benin,BEN,adventure,3
+Bosnia and Herzegovina,BIH,adventure,3
+Albania,ALB,adventure,3
+Brazil,BRA,adventure,4
+Cambodia,KHM,adventure,3
+Morocco,MAR,adventure,2
+Mozambique,MOZ,adventure,3
+Tanzania,TZA,adventure,3
+Bermuda,BMU,adventure,3
+Chile,CHL,adventure,4
+China,CHN,adventure,3
+Nepal,NPL,adventure,4
+New Zealand,NZL,adventure,4
+Colombia,COL,adventure,3
+Cook Islands,,adventure,3
+North Macedonia,MKD,adventure,3
+Croatia,HRV,adventure,3
+Panama,PAN,adventure,4
+Dominican Republic,DOM,adventure,3
+Ecuador,ECU,adventure,5
+Egypt,,adventure,3
+Peru,PER,adventure,5
+France,FRA,adventure,3
+Equatorial Guinea,GNQ,adventure,3
+Eswatini,SWZ,adventure,3
+Bulgaria,BGR,adventure,3
+San Marino,SMR,adventure,2
+Finland,FIN,adventure,3
+Sri Lanka,LKA,adventure,3
+Senegal,SEN,adventure,3
+Singapore,SGP,adventure,3
+Slovenia,SVN,adventure,3
+Malta,MLT,adventure,2
+Guyana,GUY,adventure,4
+Vietnam,,adventure,3
+India,IND,adventure,2
+Hungary,HUN,adventure,3
+Monaco,MCO,adventure,2
+Taiwan,,adventure,3
+New Caledonia,NCL,adventure,3
+Kenya,KEN,adventure,4
+Lesotho,LSO,adventure,4
+Qatar,QAT,adventure,3
+Kazakhstan,KAZ,adventure,2
+Laos,,adventure,3
+Lithuania,LTU,adventure,2
+Montenegro,MNE,adventure,3
+Malaysia,MYS,adventure,3
+Mauritius,MUS,adventure,3
+Oman,OMN,adventure,3
+South Africa,ZAF,adventure,3
+Moldova,MDA,adventure,2
+Suriname,SUR,adventure,3
+Thailand,THA,adventure,3
+United Kingdom,GBR,adventure,3
+Nicaragua,NIC,adventure,3
+Puerto Rico,PRI,adventure,3
+Paraguay,PRY,adventure,2
+Philippines,PHL,adventure,3
+Switzerland,CHE,adventure,3
+Portugal,PRT,adventure,3
+Sierra Leone,SLE,adventure,3
+Quebec,,adventure,3
+Réunion,,adventure,4
+Romania,ROU,adventure,3
+Saint Lucia,,adventure,4
+São Tomé and Príncipe,,adventure,4
+Seychelles,SYC,adventure,4
+Ukraine,UKR,adventure,3
+Madagascar,MDG,adventure,4
+Togo,TGO,adventure,3
+Trinidad and Tobago,TTO,adventure,3
+Tunisia,TUN,adventure,3
+Argentina,ARG,adventure,5
+U.S. Virgin Islands,,adventure,4
+Turkmenistan,TKM,adventure,2
+Uzbekistan,UZB,adventure,3
+Bangladesh,BGD,adventure,2
+Kyrgyzstan,,adventure,4
+Palau,PLW,adventure,5
+Grenada,GRD,adventure,3
+Papua New Guinea,PNG,adventure,4
+Malawi,MWI,adventure,3
+Venezuela,,adventure,3
+Bhutan,BTN,adventure,4
+Pakistan,PAK,adventure,3
+Czech Republic,,adventure,2
+Saint Kitts and Nevis,,adventure,3
+Solomon Islands,SLB,adventure,3
+Costa Rica,CRI,adventure,5
+Tonga,TON,adventure,3
+Vanuatu,VUT,adventure,4
+Turks and Caicos,,adventure,3
+Tajikistan,TJK,adventure,4
+Austria,AUT,adventure,2
+Azerbaijan,AZE,adventure,3
+Belarus,BLR,adventure,2
+Bolivia,BOL,adventure,4
+Burundi,BDI,adventure,3
+Cameroon,CMR,adventure,3
+Cape Verde,,adventure,3
+Kosovo,XKX,adventure,2
+Serbia,SRB,adventure,3
+Cyprus,CYP,adventure,3
+Cuba,CUB,adventure,3
+Dominica,DMA,adventure,4
+Estonia,EST,adventure,2
+Gabon,GAB,adventure,3
+Ivory Coast,,adventure,2
+Luxembourg,LUX,adventure,2
+Latvia,LVA,adventure,3
+Mongolia,MNG,adventure,4
+Republic of the Congo,,adventure,3
+Rwanda,RWA,adventure,3
+Samoa,WSM,adventure,3
+Uganda,UGA,adventure,3
+Bahrain,BHR,adventure,3
+Uruguay,URY,adventure,3
+Comoros,COM,adventure,3
+French Polynesia,PYF,adventure,4
+Gambia,,adventure,3
+Guatemala,GTM,adventure,3
+United Arab Emirates,ARE,adventure,4
+El Salvador,SLV,adventure,3
+Ghana,GHA,adventure,3
+French Guiana,,adventure,4
+Slovakia,,adventure,3
+Hong Kong,,adventure,3
+Belize,BLZ,adventure,4
+Zimbabwe,ZWE,adventure,3
+Russia,,adventure,3
+Tuvalu,TUV,adventure,2
+Iran,,adventure,3
+Kuwait,KWT,adventure,2
+Denmark,DNK,adventure,2
+Botswana,BWA,adventure,5
+Italy,ITA,beaches,1
+Fiji,FJI,beaches,5
+Canada,CAN,beaches,2
+Mexico,MEX,beaches,1
+Indonesia,IDN,beaches,2
+Greenland,GRL,beaches,2
+Namibia,NAM,beaches,1
+Jamaica,JAM,beaches,3
+Greece,GRC,beaches,3
+Georgia,GEO,beaches,1
+Germany,DEU,beaches,1
+Australia,AUS,beaches,3
+Japan,JPN,beaches,2
+Netherlands,NLD,beaches,1
+Myanmar,MMR,beaches,1
+Sweden,SWE,beaches,3
+United States,USA,beaches,2
+Norway,NOR,beaches,2
+Belgium,BEL,beaches,1
+Iceland,ISL,beaches,2
+South Korea,,beaches,2
+Turkey,,beaches,1
+Ireland,IRL,beaches,2
+Zambia,ZMB,beaches,2
+Poland,POL,beaches,1
+Jordan,JOR,beaches,1
+Maldives,MDV,beaches,5
+American Samoa,ASM,beaches,4
+Angola,AGO,beaches,3
+Barbados,BRB,beaches,5
+Spain,ESP,beaches,5
+Benin,BEN,beaches,3
+Bosnia and Herzegovina,BIH,beaches,1
+Albania,ALB,beaches,2
+Brazil,BRA,beaches,5
+Cambodia,KHM,beaches,1
+Morocco,MAR,beaches,1
+Mozambique,MOZ,beaches,4
+Tanzania,TZA,beaches,4
+Bermuda,BMU,beaches,5
+Chile,CHL,beaches,2
+China,CHN,beaches,1
+Nepal,NPL,beaches,1
+New Zealand,NZL,beaches,3
+Colombia,COL,beaches,1
+Cook Islands,,beaches,5
+North Macedonia,MKD,beaches,1
+Croatia,HRV,beaches,4
+Panama,PAN,beaches,5
+Dominican Republic,DOM,beaches,4
+Ecuador,ECU,beaches,1
+Egypt,,beaches,2
+Peru,PER,beaches,1
+France,FRA,beaches,3
+Equatorial Guinea,GNQ,beaches,3
+Eswatini,SWZ,beaches,1
+Bulgaria,BGR,beaches,1
+San Marino,SMR,beaches,1
+Finland,FIN,beaches,2
+Sri Lanka,LKA,beaches,3
+Senegal,SEN,beaches,4
+Singapore,SGP,beaches,3
+Slovenia,SVN,beaches,4
+Malta,MLT,beaches,3
+Guyana,GUY,beaches,2
+Vietnam,,beaches,3
+India,IND,beaches,1
+Hungary,HUN,beaches,1
+Monaco,MCO,beaches,3
+Taiwan,,beaches,2
+New Caledonia,NCL,beaches,4
+Kenya,KEN,beaches,1
+Lesotho,LSO,beaches,1
+Qatar,QAT,beaches,3
+Kazakhstan,KAZ,beaches,1
+Laos,,beaches,1
+Lithuania,LTU,beaches,1
+Montenegro,MNE,beaches,2
+Malaysia,MYS,beaches,2
+Mauritius,MUS,beaches,5
+Oman,OMN,beaches,4
+South Africa,ZAF,beaches,1
+Moldova,MDA,beaches,1
+Suriname,SUR,beaches,2
+Thailand,THA,beaches,1
+United Kingdom,GBR,beaches,5
+Nicaragua,NIC,beaches,2
+Puerto Rico,PRI,beaches,5
+Paraguay,PRY,beaches,1
+Philippines,PHL,beaches,2
+Switzerland,CHE,beaches,1
+Portugal,PRT,beaches,3
+Sierra Leone,SLE,beaches,4
+Quebec,,beaches,2
+Réunion,,beaches,4
+Romania,ROU,beaches,4
+Saint Lucia,,beaches,5
+São Tomé and Príncipe,,beaches,4
+Seychelles,SYC,beaches,5
+Ukraine,UKR,beaches,4
+Madagascar,MDG,beaches,2
+Togo,TGO,beaches,3
+Trinidad and Tobago,TTO,beaches,4
+Tunisia,TUN,beaches,3
+Argentina,ARG,beaches,1
+U.S. Virgin Islands,,beaches,5
+Turkmenistan,TKM,beaches,1
+Uzbekistan,UZB,beaches,1
+Bangladesh,BGD,beaches,1
+Kyrgyzstan,,beaches,1
+Palau,PLW,beaches,5
+Grenada,GRD,beaches,5
+Papua New Guinea,PNG,beaches,4
+Malawi,MWI,beaches,1
+Venezuela,,beaches,3
+Bhutan,BTN,beaches,1
+Pakistan,PAK,beaches,1
+Czech Republic,,beaches,1
+Saint Kitts and Nevis,,beaches,4
+Solomon Islands,SLB,beaches,3
+Costa Rica,CRI,beaches,1
+Tonga,TON,beaches,4
+Vanuatu,VUT,beaches,4
+Turks and Caicos,,beaches,5
+Tajikistan,TJK,beaches,1
+Austria,AUT,beaches,1
+Azerbaijan,AZE,beaches,2
+Belarus,BLR,beaches,1
+Bolivia,BOL,beaches,2
+Burundi,BDI,beaches,3
+Cameroon,CMR,beaches,1
+Cape Verde,,beaches,5
+Kosovo,XKX,beaches,1
+Serbia,SRB,beaches,2
+Cyprus,CYP,beaches,2
+Cuba,CUB,beaches,3
+Dominica,DMA,beaches,3
+Estonia,EST,beaches,2
+Gabon,GAB,beaches,3
+Ivory Coast,,beaches,1
+Luxembourg,LUX,beaches,1
+Latvia,LVA,beaches,2
+Mongolia,MNG,beaches,1
+Republic of the Congo,,beaches,1
+Rwanda,RWA,beaches,1
+Samoa,WSM,beaches,4
+Uganda,UGA,beaches,1
+Bahrain,BHR,beaches,3
+Uruguay,URY,beaches,3
+Comoros,COM,beaches,3
+French Polynesia,PYF,beaches,5
+Gambia,,beaches,4
+Guatemala,GTM,beaches,1
+United Arab Emirates,ARE,beaches,4
+El Salvador,SLV,beaches,3
+Ghana,GHA,beaches,3
+French Guiana,,beaches,3
+Slovakia,,beaches,1
+Hong Kong,,beaches,2
+Belize,BLZ,beaches,3
+Zimbabwe,ZWE,beaches,1
+Russia,,beaches,2
+Tuvalu,TUV,beaches,4
+Iran,,beaches,1
+Kuwait,KWT,beaches,3
+Denmark,DNK,beaches,3
+Botswana,BWA,beaches,1
+Italy,ITA,cuisine,5
+Fiji,FJI,cuisine,3
+Canada,CAN,cuisine,3
+Mexico,MEX,cuisine,4
+Indonesia,IDN,cuisine,4
+Greenland,GRL,cuisine,3
+Namibia,NAM,cuisine,3
+Jamaica,JAM,cuisine,4
+Greece,GRC,cuisine,4
+Georgia,GEO,cuisine,4
+Germany,DEU,cuisine,4
+Australia,AUS,cuisine,4
+Japan,JPN,cuisine,4
+Netherlands,NLD,cuisine,4
+Myanmar,MMR,cuisine,3
+Sweden,SWE,cuisine,4
+United States,USA,cuisine,5
+Norway,NOR,cuisine,3
+Belgium,BEL,cuisine,4
+Iceland,ISL,cuisine,3
+South Korea,,cuisine,5
+Turkey,,cuisine,4
+Ireland,IRL,cuisine,4
+Zambia,ZMB,cuisine,3
+Poland,POL,cuisine,4
+Jordan,JOR,cuisine,3
+Maldives,MDV,cuisine,3
+American Samoa,ASM,cuisine,3
+Angola,AGO,cuisine,4
+Barbados,BRB,cuisine,4
+Spain,ESP,cuisine,5
+Benin,BEN,cuisine,4
+Bosnia and Herzegovina,BIH,cuisine,4
+Albania,ALB,cuisine,3
+Brazil,BRA,cuisine,4
+Cambodia,KHM,cuisine,4
+Morocco,MAR,cuisine,4
+Mozambique,MOZ,cuisine,4
+Tanzania,TZA,cuisine,4
+Bermuda,BMU,cuisine,4
+Chile,CHL,cuisine,4
+China,CHN,cuisine,5
+Nepal,NPL,cuisine,4
+New Zealand,NZL,cuisine,4
+Colombia,COL,cuisine,4
+Cook Islands,,cuisine,3
+North Macedonia,MKD,cuisine,3
+Croatia,HRV,cuisine,4
+Panama,PAN,cuisine,3
+Dominican Republic,DOM,cuisine,4
+Ecuador,ECU,cuisine,3
+Egypt,,cuisine,4
+Peru,PER,cuisine,3
+France,FRA,cuisine,4
+Equatorial Guinea,GNQ,cuisine,3
+Eswatini,SWZ,cuisine,3
+Bulgaria,BGR,cuisine,4
+San Marino,SMR,cuisine,3
+Finland,FIN,cuisine,4
+Sri Lanka,LKA,cuisine,4
+Senegal,SEN,cuisine,4
+Singapore,SGP,cuisine,5
+Slovenia,SVN,cuisine,4
+Malta,MLT,cuisine,4
+Guyana,GUY,cuisine,3
+Vietnam,,cuisine,5
+India,IND,cuisine,5
+Hungary,HUN,cuisine,4
+Monaco,MCO,cuisine,4
+Taiwan,,cuisine,5
+New Caledonia,NCL,cuisine,4
+Kenya,KEN,cuisine,3
+Lesotho,LSO,cuisine,2
+Qatar,QAT,cuisine,4
+Kazakhstan,KAZ,cuisine,3
+Laos,,cuisine,4
+Lithuania,LTU,cuisine,3
+Montenegro,MNE,cuisine,3
+Malaysia,MYS,cuisine,4
+Mauritius,MUS,cuisine,4
+Oman,OMN,cuisine,3
+South Africa,ZAF,cuisine,4
+Moldova,MDA,cuisine,3
+Suriname,SUR,cuisine,4
+Thailand,THA,cuisine,4
+United Kingdom,GBR,cuisine,3
+Nicaragua,NIC,cuisine,4
+Puerto Rico,PRI,cuisine,4
+Paraguay,PRY,cuisine,3
+Philippines,PHL,cuisine,4
+Switzerland,CHE,cuisine,4
+Portugal,PRT,cuisine,5
+Sierra Leone,SLE,cuisine,3
+Quebec,,cuisine,3
+Réunion,,cuisine,4
+Romania,ROU,cuisine,4
+Saint Lucia,,cuisine,4
+São Tomé and Príncipe,,cuisine,3
+Seychelles,SYC,cuisine,4
+Ukraine,UKR,cuisine,4
+Madagascar,MDG,cuisine,3
+Togo,TGO,cuisine,3
+Trinidad and Tobago,TTO,cuisine,5
+Tunisia,TUN,cuisine,4
+Argentina,ARG,cuisine,3
+U.S. Virgin Islands,,cuisine,4
+Turkmenistan,TKM,cuisine,3
+Uzbekistan,UZB,cuisine,4
+Bangladesh,BGD,cuisine,4
+Kyrgyzstan,,cuisine,3
+Palau,PLW,cuisine,3
+Grenada,GRD,cuisine,4
+Papua New Guinea,PNG,cuisine,3
+Malawi,MWI,cuisine,3
+Venezuela,,cuisine,4
+Bhutan,BTN,cuisine,3
+Pakistan,PAK,cuisine,5
+Czech Republic,,cuisine,3
+Saint Kitts and Nevis,,cuisine,4
+Solomon Islands,SLB,cuisine,2
+Costa Rica,CRI,cuisine,3
+Tonga,TON,cuisine,3
+Vanuatu,VUT,cuisine,3
+Turks and Caicos,,cuisine,4
+Tajikistan,TJK,cuisine,3
+Austria,AUT,cuisine,5
+Azerbaijan,AZE,cuisine,4
+Belarus,BLR,cuisine,3
+Bolivia,BOL,cuisine,3
+Burundi,BDI,cuisine,3
+Cameroon,CMR,cuisine,4
+Cape Verde,,cuisine,3
+Kosovo,XKX,cuisine,3
+Serbia,SRB,cuisine,4
+Cyprus,CYP,cuisine,4
+Cuba,CUB,cuisine,4
+Dominica,DMA,cuisine,3
+Estonia,EST,cuisine,4
+Gabon,GAB,cuisine,3
+Ivory Coast,,cuisine,3
+Luxembourg,LUX,cuisine,4
+Latvia,LVA,cuisine,4
+Mongolia,MNG,cuisine,3
+Republic of the Congo,,cuisine,3
+Rwanda,RWA,cuisine,3
+Samoa,WSM,cuisine,3
+Uganda,UGA,cuisine,3
+Bahrain,BHR,cuisine,4
+Uruguay,URY,cuisine,4
+Comoros,COM,cuisine,3
+French Polynesia,PYF,cuisine,4
+Gambia,,cuisine,3
+Guatemala,GTM,cuisine,4
+United Arab Emirates,ARE,cuisine,4
+El Salvador,SLV,cuisine,4
+Ghana,GHA,cuisine,4
+French Guiana,,cuisine,3
+Slovakia,,cuisine,3
+Hong Kong,,cuisine,5
+Belize,BLZ,cuisine,4
+Zimbabwe,ZWE,cuisine,3
+Russia,,cuisine,3
+Tuvalu,TUV,cuisine,2
+Iran,,cuisine,4
+Kuwait,KWT,cuisine,4
+Denmark,DNK,cuisine,4
+Botswana,BWA,cuisine,3
+Italy,ITA,culture,5
+Fiji,FJI,culture,2
+Canada,CAN,culture,3
+Mexico,MEX,culture,5
+Indonesia,IDN,culture,4
+Greenland,GRL,culture,3
+Namibia,NAM,culture,3
+Jamaica,JAM,culture,4
+Greece,GRC,culture,4
+Georgia,GEO,culture,4
+Germany,DEU,culture,5
+Australia,AUS,culture,4
+Japan,JPN,culture,4
+Netherlands,NLD,culture,4
+Myanmar,MMR,culture,5
+Sweden,SWE,culture,4
+United States,USA,culture,5
+Norway,NOR,culture,4
+Belgium,BEL,culture,5
+Iceland,ISL,culture,3
+South Korea,,culture,5
+Turkey,,culture,4
+Ireland,IRL,culture,4
+Zambia,ZMB,culture,3
+Poland,POL,culture,5
+Jordan,JOR,culture,5
+Maldives,MDV,culture,2
+American Samoa,ASM,culture,3
+Angola,AGO,culture,3
+Barbados,BRB,culture,3
+Spain,ESP,culture,4
+Benin,BEN,culture,4
+Bosnia and Herzegovina,BIH,culture,4
+Albania,ALB,culture,3
+Brazil,BRA,culture,4
+Cambodia,KHM,culture,4
+Morocco,MAR,culture,5
+Mozambique,MOZ,culture,3
+Tanzania,TZA,culture,4
+Bermuda,BMU,culture,3
+Chile,CHL,culture,4
+China,CHN,culture,5
+Nepal,NPL,culture,5
+New Zealand,NZL,culture,3
+Colombia,COL,culture,4
+Cook Islands,,culture,3
+North Macedonia,MKD,culture,4
+Croatia,HRV,culture,5
+Panama,PAN,culture,3
+Dominican Republic,DOM,culture,4
+Ecuador,ECU,culture,3
+Egypt,,culture,5
+Peru,PER,culture,3
+France,FRA,culture,4
+Equatorial Guinea,GNQ,culture,3
+Eswatini,SWZ,culture,3
+Bulgaria,BGR,culture,4
+San Marino,SMR,culture,4
+Finland,FIN,culture,4
+Sri Lanka,LKA,culture,4
+Senegal,SEN,culture,4
+Singapore,SGP,culture,4
+Slovenia,SVN,culture,4
+Malta,MLT,culture,5
+Guyana,GUY,culture,4
+Vietnam,,culture,5
+India,IND,culture,5
+Hungary,HUN,culture,5
+Monaco,MCO,culture,4
+Taiwan,,culture,4
+New Caledonia,NCL,culture,3
+Kenya,KEN,culture,4
+Lesotho,LSO,culture,3
+Qatar,QAT,culture,4
+Kazakhstan,KAZ,culture,3
+Laos,,culture,5
+Lithuania,LTU,culture,4
+Montenegro,MNE,culture,3
+Malaysia,MYS,culture,4
+Mauritius,MUS,culture,4
+Oman,OMN,culture,3
+South Africa,ZAF,culture,4
+Moldova,MDA,culture,3
+Suriname,SUR,culture,4
+Thailand,THA,culture,4
+United Kingdom,GBR,culture,4
+Nicaragua,NIC,culture,4
+Puerto Rico,PRI,culture,4
+Paraguay,PRY,culture,3
+Philippines,PHL,culture,4
+Switzerland,CHE,culture,4
+Portugal,PRT,culture,4
+Sierra Leone,SLE,culture,3
+Quebec,,culture,3
+Réunion,,culture,4
+Romania,ROU,culture,3
+Saint Lucia,,culture,3
+São Tomé and Príncipe,,culture,3
+Seychelles,SYC,culture,3
+Ukraine,UKR,culture,4
+Madagascar,MDG,culture,4
+Togo,TGO,culture,3
+Trinidad and Tobago,TTO,culture,4
+Tunisia,TUN,culture,4
+Argentina,ARG,culture,2
+U.S. Virgin Islands,,culture,3
+Turkmenistan,TKM,culture,3
+Uzbekistan,UZB,culture,4
+Bangladesh,BGD,culture,4
+Kyrgyzstan,,culture,3
+Palau,PLW,culture,3
+Grenada,GRD,culture,3
+Papua New Guinea,PNG,culture,4
+Malawi,MWI,culture,3
+Venezuela,,culture,4
+Bhutan,BTN,culture,5
+Pakistan,PAK,culture,5
+Czech Republic,,culture,5
+Saint Kitts and Nevis,,culture,3
+Solomon Islands,SLB,culture,3
+Costa Rica,CRI,culture,3
+Tonga,TON,culture,3
+Vanuatu,VUT,culture,3
+Turks and Caicos,,culture,2
+Tajikistan,TJK,culture,3
+Austria,AUT,culture,5
+Azerbaijan,AZE,culture,4
+Belarus,BLR,culture,3
+Bolivia,BOL,culture,3
+Burundi,BDI,culture,3
+Cameroon,CMR,culture,4
+Cape Verde,,culture,2
+Kosovo,XKX,culture,3
+Serbia,SRB,culture,4
+Cyprus,CYP,culture,4
+Cuba,CUB,culture,5
+Dominica,DMA,culture,3
+Estonia,EST,culture,4
+Gabon,GAB,culture,3
+Ivory Coast,,culture,4
+Luxembourg,LUX,culture,4
+Latvia,LVA,culture,4
+Mongolia,MNG,culture,4
+Republic of the Congo,,culture,3
+Rwanda,RWA,culture,4
+Samoa,WSM,culture,4
+Uganda,UGA,culture,4
+Bahrain,BHR,culture,4
+Uruguay,URY,culture,4
+Comoros,COM,culture,3
+French Polynesia,PYF,culture,3
+Gambia,,culture,3
+Guatemala,GTM,culture,5
+United Arab Emirates,ARE,culture,4
+El Salvador,SLV,culture,3
+Ghana,GHA,culture,4
+French Guiana,,culture,3
+Slovakia,,culture,4
+Hong Kong,,culture,5
+Belize,BLZ,culture,3
+Zimbabwe,ZWE,culture,3
+Russia,,culture,4
+Tuvalu,TUV,culture,2
+Iran,,culture,5
+Kuwait,KWT,culture,3
+Denmark,DNK,culture,4
+Botswana,BWA,culture,3
+Italy,ITA,nature,2
+Fiji,FJI,nature,5
+Canada,CAN,nature,5
+Mexico,MEX,nature,3
+Indonesia,IDN,nature,3
+Greenland,GRL,nature,5
+Namibia,NAM,nature,4
+Jamaica,JAM,nature,3
+Greece,GRC,nature,4
+Georgia,GEO,nature,3
+Germany,DEU,nature,4
+Australia,AUS,nature,5
+Japan,JPN,nature,3
+Netherlands,NLD,nature,3
+Myanmar,MMR,nature,4
+Sweden,SWE,nature,3
+United States,USA,nature,3
+Norway,NOR,nature,4
+Belgium,BEL,nature,3
+Iceland,ISL,nature,5
+South Korea,,nature,3
+Turkey,,nature,3
+Ireland,IRL,nature,3
+Zambia,ZMB,nature,5
+Poland,POL,nature,3
+Jordan,JOR,nature,4
+Maldives,MDV,nature,5
+American Samoa,ASM,nature,5
+Angola,AGO,nature,3
+Barbados,BRB,nature,4
+Spain,ESP,nature,3
+Benin,BEN,nature,3
+Bosnia and Herzegovina,BIH,nature,3
+Albania,ALB,nature,3
+Brazil,BRA,nature,5
+Cambodia,KHM,nature,2
+Morocco,MAR,nature,2
+Mozambique,MOZ,nature,4
+Tanzania,TZA,nature,4
+Bermuda,BMU,nature,4
+Chile,CHL,nature,4
+China,CHN,nature,2
+Nepal,NPL,nature,4
+New Zealand,NZL,nature,4
+Colombia,COL,nature,3
+Cook Islands,,nature,4
+North Macedonia,MKD,nature,3
+Croatia,HRV,nature,4
+Panama,PAN,nature,5
+Dominican Republic,DOM,nature,3
+Ecuador,ECU,nature,5
+Egypt,,nature,3
+Peru,PER,nature,5
+France,FRA,nature,3
+Equatorial Guinea,GNQ,nature,4
+Eswatini,SWZ,nature,4
+Bulgaria,BGR,nature,3
+San Marino,SMR,nature,3
+Finland,FIN,nature,4
+Sri Lanka,LKA,nature,3
+Senegal,SEN,nature,3
+Singapore,SGP,nature,3
+Slovenia,SVN,nature,4
+Malta,MLT,nature,3
+Guyana,GUY,nature,5
+Vietnam,,nature,3
+India,IND,nature,3
+Hungary,HUN,nature,3
+Monaco,MCO,nature,3
+Taiwan,,nature,3
+New Caledonia,NCL,nature,4
+Kenya,KEN,nature,5
+Lesotho,LSO,nature,4
+Qatar,QAT,nature,2
+Kazakhstan,KAZ,nature,2
+Laos,,nature,4
+Lithuania,LTU,nature,3
+Montenegro,MNE,nature,4
+Malaysia,MYS,nature,4
+Mauritius,MUS,nature,4
+Oman,OMN,nature,5
+South Africa,ZAF,nature,4
+Moldova,MDA,nature,3
+Suriname,SUR,nature,4
+Thailand,THA,nature,4
+United Kingdom,GBR,nature,4
+Nicaragua,NIC,nature,4
+Puerto Rico,PRI,nature,3
+Paraguay,PRY,nature,3
+Philippines,PHL,nature,2
+Switzerland,CHE,nature,4
+Portugal,PRT,nature,3
+Sierra Leone,SLE,nature,4
+Quebec,,nature,3
+Réunion,,nature,5
+Romania,ROU,nature,3
+Saint Lucia,,nature,5
+São Tomé and Príncipe,,nature,5
+Seychelles,SYC,nature,5
+Ukraine,UKR,nature,3
+Madagascar,MDG,nature,5
+Togo,TGO,nature,3
+Trinidad and Tobago,TTO,nature,3
+Tunisia,TUN,nature,3
+Argentina,ARG,nature,5
+U.S. Virgin Islands,,nature,4
+Turkmenistan,TKM,nature,2
+Uzbekistan,UZB,nature,3
+Bangladesh,BGD,nature,2
+Kyrgyzstan,,nature,4
+Palau,PLW,nature,5
+Grenada,GRD,nature,4
+Papua New Guinea,PNG,nature,5
+Malawi,MWI,nature,4
+Venezuela,,nature,4
+Bhutan,BTN,nature,5
+Pakistan,PAK,nature,2
+Czech Republic,,nature,4
+Saint Kitts and Nevis,,nature,4
+Solomon Islands,SLB,nature,4
+Costa Rica,CRI,nature,5
+Tonga,TON,nature,4
+Vanuatu,VUT,nature,5
+Turks and Caicos,,nature,4
+Tajikistan,TJK,nature,4
+Austria,AUT,nature,3
+Azerbaijan,AZE,nature,3
+Belarus,BLR,nature,3
+Bolivia,BOL,nature,4
+Burundi,BDI,nature,4
+Cameroon,CMR,nature,3
+Cape Verde,,nature,3
+Kosovo,XKX,nature,2
+Serbia,SRB,nature,3
+Cyprus,CYP,nature,3
+Cuba,CUB,nature,3
+Dominica,DMA,nature,5
+Estonia,EST,nature,3
+Gabon,GAB,nature,4
+Ivory Coast,,nature,3
+Luxembourg,LUX,nature,3
+Latvia,LVA,nature,3
+Mongolia,MNG,nature,4
+Republic of the Congo,,nature,4
+Rwanda,RWA,nature,4
+Samoa,WSM,nature,4
+Uganda,UGA,nature,4
+Bahrain,BHR,nature,2
+Uruguay,URY,nature,3
+Comoros,COM,nature,4
+French Polynesia,PYF,nature,5
+Gambia,,nature,4
+Guatemala,GTM,nature,4
+United Arab Emirates,ARE,nature,2
+El Salvador,SLV,nature,3
+Ghana,GHA,nature,3
+French Guiana,,nature,5
+Slovakia,,nature,3
+Hong Kong,,nature,3
+Belize,BLZ,nature,4
+Zimbabwe,ZWE,nature,4
+Russia,,nature,4
+Tuvalu,TUV,nature,3
+Iran,,nature,3
+Kuwait,KWT,nature,2
+Denmark,DNK,nature,3
+Botswana,BWA,nature,5
+Italy,ITA,nightlife,4
+Fiji,FJI,nightlife,2
+Canada,CAN,nightlife,3
+Mexico,MEX,nightlife,3
+Indonesia,IDN,nightlife,3
+Greenland,GRL,nightlife,2
+Namibia,NAM,nightlife,3
+Jamaica,JAM,nightlife,4
+Greece,GRC,nightlife,3
+Georgia,GEO,nightlife,3
+Germany,DEU,nightlife,3
+Australia,AUS,nightlife,2
+Japan,JPN,nightlife,3
+Netherlands,NLD,nightlife,4
+Myanmar,MMR,nightlife,1
+Sweden,SWE,nightlife,3
+United States,USA,nightlife,5
+Norway,NOR,nightlife,3
+Belgium,BEL,nightlife,3
+Iceland,ISL,nightlife,3
+South Korea,,nightlife,5
+Turkey,,nightlife,3
+Ireland,IRL,nightlife,4
+Zambia,ZMB,nightlife,2
+Poland,POL,nightlife,4
+Jordan,JOR,nightlife,1
+Maldives,MDV,nightlife,2
+American Samoa,ASM,nightlife,2
+Angola,AGO,nightlife,3
+Barbados,BRB,nightlife,4
+Spain,ESP,nightlife,4
+Benin,BEN,nightlife,3
+Bosnia and Herzegovina,BIH,nightlife,3
+Albania,ALB,nightlife,3
+Brazil,BRA,nightlife,5
+Cambodia,KHM,nightlife,3
+Morocco,MAR,nightlife,2
+Mozambique,MOZ,nightlife,3
+Tanzania,TZA,nightlife,3
+Bermuda,BMU,nightlife,3
+Chile,CHL,nightlife,4
+China,CHN,nightlife,5
+Nepal,NPL,nightlife,2
+New Zealand,NZL,nightlife,4
+Colombia,COL,nightlife,4
+Cook Islands,,nightlife,2
+North Macedonia,MKD,nightlife,3
+Croatia,HRV,nightlife,3
+Panama,PAN,nightlife,3
+Dominican Republic,DOM,nightlife,4
+Ecuador,ECU,nightlife,3
+Egypt,,nightlife,3
+Peru,PER,nightlife,2
+France,FRA,nightlife,4
+Equatorial Guinea,GNQ,nightlife,2
+Eswatini,SWZ,nightlife,2
+Bulgaria,BGR,nightlife,3
+San Marino,SMR,nightlife,2
+Finland,FIN,nightlife,3
+Sri Lanka,LKA,nightlife,3
+Senegal,SEN,nightlife,3
+Singapore,SGP,nightlife,4
+Slovenia,SVN,nightlife,3
+Malta,MLT,nightlife,3
+Guyana,GUY,nightlife,3
+Vietnam,,nightlife,2
+India,IND,nightlife,3
+Hungary,HUN,nightlife,5
+Monaco,MCO,nightlife,5
+Taiwan,,nightlife,4
+New Caledonia,NCL,nightlife,3
+Kenya,KEN,nightlife,3
+Lesotho,LSO,nightlife,2
+Qatar,QAT,nightlife,3
+Kazakhstan,KAZ,nightlife,3
+Laos,,nightlife,2
+Lithuania,LTU,nightlife,3
+Montenegro,MNE,nightlife,3
+Malaysia,MYS,nightlife,3
+Mauritius,MUS,nightlife,3
+Oman,OMN,nightlife,2
+South Africa,ZAF,nightlife,3
+Moldova,MDA,nightlife,3
+Suriname,SUR,nightlife,3
+Thailand,THA,nightlife,2
+United Kingdom,GBR,nightlife,3
+Nicaragua,NIC,nightlife,3
+Puerto Rico,PRI,nightlife,4
+Paraguay,PRY,nightlife,3
+Philippines,PHL,nightlife,4
+Switzerland,CHE,nightlife,3
+Portugal,PRT,nightlife,4
+Sierra Leone,SLE,nightlife,3
+Quebec,,nightlife,3
+Réunion,,nightlife,3
+Romania,ROU,nightlife,3
+Saint Lucia,,nightlife,3
+São Tomé and Príncipe,,nightlife,2
+Seychelles,SYC,nightlife,3
+Ukraine,UKR,nightlife,4
+Madagascar,MDG,nightlife,3
+Togo,TGO,nightlife,2
+Trinidad and Tobago,TTO,nightlife,4
+Tunisia,TUN,nightlife,3
+Argentina,ARG,nightlife,2
+U.S. Virgin Islands,,nightlife,3
+Turkmenistan,TKM,nightlife,2
+Uzbekistan,UZB,nightlife,3
+Bangladesh,BGD,nightlife,3
+Kyrgyzstan,,nightlife,3
+Palau,PLW,nightlife,2
+Grenada,GRD,nightlife,3
+Papua New Guinea,PNG,nightlife,2
+Malawi,MWI,nightlife,2
+Venezuela,,nightlife,3
+Bhutan,BTN,nightlife,1
+Pakistan,PAK,nightlife,3
+Czech Republic,,nightlife,2
+Saint Kitts and Nevis,,nightlife,3
+Solomon Islands,SLB,nightlife,2
+Costa Rica,CRI,nightlife,2
+Tonga,TON,nightlife,2
+Vanuatu,VUT,nightlife,2
+Turks and Caicos,,nightlife,3
+Tajikistan,TJK,nightlife,2
+Austria,AUT,nightlife,4
+Azerbaijan,AZE,nightlife,4
+Belarus,BLR,nightlife,3
+Bolivia,BOL,nightlife,3
+Burundi,BDI,nightlife,2
+Cameroon,CMR,nightlife,3
+Cape Verde,,nightlife,3
+Kosovo,XKX,nightlife,3
+Serbia,SRB,nightlife,5
+Cyprus,CYP,nightlife,3
+Cuba,CUB,nightlife,4
+Dominica,DMA,nightlife,2
+Estonia,EST,nightlife,3
+Gabon,GAB,nightlife,3
+Ivory Coast,,nightlife,2
+Luxembourg,LUX,nightlife,3
+Latvia,LVA,nightlife,4
+Mongolia,MNG,nightlife,3
+Republic of the Congo,,nightlife,2
+Rwanda,RWA,nightlife,2
+Samoa,WSM,nightlife,2
+Uganda,UGA,nightlife,3
+Bahrain,BHR,nightlife,4
+Uruguay,URY,nightlife,3
+Comoros,COM,nightlife,2
+French Polynesia,PYF,nightlife,3
+Gambia,,nightlife,2
+Guatemala,GTM,nightlife,3
+United Arab Emirates,ARE,nightlife,5
+El Salvador,SLV,nightlife,3
+Ghana,GHA,nightlife,3
+French Guiana,,nightlife,2
+Slovakia,,nightlife,3
+Hong Kong,,nightlife,5
+Belize,BLZ,nightlife,3
+Zimbabwe,ZWE,nightlife,2
+Russia,,nightlife,3
+Tuvalu,TUV,nightlife,1
+Iran,,nightlife,3
+Kuwait,KWT,nightlife,3
+Denmark,DNK,nightlife,3
+Botswana,BWA,nightlife,2
+Italy,ITA,seclusion,2
+Fiji,FJI,seclusion,5
+Canada,CAN,seclusion,4
+Mexico,MEX,seclusion,2
+Indonesia,IDN,seclusion,2
+Greenland,GRL,seclusion,5
+Namibia,NAM,seclusion,4
+Jamaica,JAM,seclusion,2
+Greece,GRC,seclusion,4
+Georgia,GEO,seclusion,3
+Germany,DEU,seclusion,4
+Australia,AUS,seclusion,4
+Japan,JPN,seclusion,3
+Netherlands,NLD,seclusion,3
+Myanmar,MMR,seclusion,4
+Sweden,SWE,seclusion,2
+United States,USA,seclusion,1
+Norway,NOR,seclusion,4
+Belgium,BEL,seclusion,4
+Iceland,ISL,seclusion,4
+South Korea,,seclusion,2
+Turkey,,seclusion,2
+Ireland,IRL,seclusion,2
+Zambia,ZMB,seclusion,4
+Poland,POL,seclusion,2
+Jordan,JOR,seclusion,4
+Maldives,MDV,seclusion,3
+American Samoa,ASM,seclusion,4
+Angola,AGO,seclusion,2
+Barbados,BRB,seclusion,2
+Spain,ESP,seclusion,2
+Benin,BEN,seclusion,3
+Bosnia and Herzegovina,BIH,seclusion,3
+Albania,ALB,seclusion,2
+Brazil,BRA,seclusion,2
+Cambodia,KHM,seclusion,2
+Morocco,MAR,seclusion,3
+Mozambique,MOZ,seclusion,2
+Tanzania,TZA,seclusion,2
+Bermuda,BMU,seclusion,2
+Chile,CHL,seclusion,2
+China,CHN,seclusion,2
+Nepal,NPL,seclusion,2
+New Zealand,NZL,seclusion,2
+Colombia,COL,seclusion,2
+Cook Islands,,seclusion,4
+North Macedonia,MKD,seclusion,3
+Croatia,HRV,seclusion,2
+Panama,PAN,seclusion,4
+Dominican Republic,DOM,seclusion,2
+Ecuador,ECU,seclusion,4
+Egypt,,seclusion,2
+Peru,PER,seclusion,4
+France,FRA,seclusion,2
+Equatorial Guinea,GNQ,seclusion,4
+Eswatini,SWZ,seclusion,4
+Bulgaria,BGR,seclusion,2
+San Marino,SMR,seclusion,4
+Finland,FIN,seclusion,3
+Sri Lanka,LKA,seclusion,2
+Senegal,SEN,seclusion,2
+Singapore,SGP,seclusion,2
+Slovenia,SVN,seclusion,4
+Malta,MLT,seclusion,2
+Guyana,GUY,seclusion,4
+Vietnam,,seclusion,4
+India,IND,seclusion,2
+Hungary,HUN,seclusion,2
+Monaco,MCO,seclusion,2
+Taiwan,,seclusion,2
+New Caledonia,NCL,seclusion,3
+Kenya,KEN,seclusion,2
+Lesotho,LSO,seclusion,3
+Qatar,QAT,seclusion,2
+Kazakhstan,KAZ,seclusion,2
+Laos,,seclusion,5
+Lithuania,LTU,seclusion,3
+Montenegro,MNE,seclusion,3
+Malaysia,MYS,seclusion,4
+Mauritius,MUS,seclusion,2
+Oman,OMN,seclusion,4
+South Africa,ZAF,seclusion,2
+Moldova,MDA,seclusion,3
+Suriname,SUR,seclusion,3
+Thailand,THA,seclusion,4
+United Kingdom,GBR,seclusion,4
+Nicaragua,NIC,seclusion,3
+Puerto Rico,PRI,seclusion,2
+Paraguay,PRY,seclusion,3
+Philippines,PHL,seclusion,1
+Switzerland,CHE,seclusion,3
+Portugal,PRT,seclusion,3
+Sierra Leone,SLE,seclusion,3
+Quebec,,seclusion,2
+Réunion,,seclusion,3
+Romania,ROU,seclusion,2
+Saint Lucia,,seclusion,4
+São Tomé and Príncipe,,seclusion,4
+Seychelles,SYC,seclusion,4
+Ukraine,UKR,seclusion,2
+Madagascar,MDG,seclusion,4
+Togo,TGO,seclusion,3
+Trinidad and Tobago,TTO,seclusion,2
+Tunisia,TUN,seclusion,2
+Argentina,ARG,seclusion,4
+U.S. Virgin Islands,,seclusion,4
+Turkmenistan,TKM,seclusion,4
+Uzbekistan,UZB,seclusion,2
+Bangladesh,BGD,seclusion,1
+Kyrgyzstan,,seclusion,4
+Palau,PLW,seclusion,4
+Grenada,GRD,seclusion,4
+Papua New Guinea,PNG,seclusion,4
+Malawi,MWI,seclusion,4
+Venezuela,,seclusion,2
+Bhutan,BTN,seclusion,5
+Pakistan,PAK,seclusion,2
+Czech Republic,,seclusion,4
+Saint Kitts and Nevis,,seclusion,4
+Solomon Islands,SLB,seclusion,4
+Costa Rica,CRI,seclusion,4
+Tonga,TON,seclusion,4
+Vanuatu,VUT,seclusion,4
+Turks and Caicos,,seclusion,4
+Tajikistan,TJK,seclusion,4
+Austria,AUT,seclusion,2
+Azerbaijan,AZE,seclusion,2
+Belarus,BLR,seclusion,3
+Bolivia,BOL,seclusion,3
+Burundi,BDI,seclusion,4
+Cameroon,CMR,seclusion,2
+Cape Verde,,seclusion,4
+Kosovo,XKX,seclusion,3
+Serbia,SRB,seclusion,2
+Cyprus,CYP,seclusion,2
+Cuba,CUB,seclusion,2
+Dominica,DMA,seclusion,4
+Estonia,EST,seclusion,3
+Gabon,GAB,seclusion,3
+Ivory Coast,,seclusion,3
+Luxembourg,LUX,seclusion,3
+Latvia,LVA,seclusion,3
+Mongolia,MNG,seclusion,4
+Republic of the Congo,,seclusion,4
+Rwanda,RWA,seclusion,4
+Samoa,WSM,seclusion,4
+Uganda,UGA,seclusion,2
+Bahrain,BHR,seclusion,2
+Uruguay,URY,seclusion,3
+Comoros,COM,seclusion,4
+French Polynesia,PYF,seclusion,4
+Gambia,,seclusion,3
+Guatemala,GTM,seclusion,4
+United Arab Emirates,ARE,seclusion,2
+El Salvador,SLV,seclusion,2
+Ghana,GHA,seclusion,2
+French Guiana,,seclusion,4
+Slovakia,,seclusion,3
+Hong Kong,,seclusion,2
+Belize,BLZ,seclusion,2
+Zimbabwe,ZWE,seclusion,3
+Russia,,seclusion,3
+Tuvalu,TUV,seclusion,5
+Iran,,seclusion,2
+Kuwait,KWT,seclusion,2
+Denmark,DNK,seclusion,3
+Botswana,BWA,seclusion,4
+Italy,ITA,urban,5
+Fiji,FJI,urban,1
+Canada,CAN,urban,2
+Mexico,MEX,urban,4
+Indonesia,IDN,urban,4
+Greenland,GRL,urban,2
+Namibia,NAM,urban,3
+Jamaica,JAM,urban,3
+Greece,GRC,urban,3
+Georgia,GEO,urban,3
+Germany,DEU,urban,3
+Australia,AUS,urban,3
+Japan,JPN,urban,3
+Netherlands,NLD,urban,4
+Myanmar,MMR,urban,2
+Sweden,SWE,urban,4
+United States,USA,urban,5
+Norway,NOR,urban,3
+Belgium,BEL,urban,3
+Iceland,ISL,urban,3
+South Korea,,urban,5
+Turkey,,urban,4
+Ireland,IRL,urban,4
+Zambia,ZMB,urban,2
+Poland,POL,urban,4
+Jordan,JOR,urban,1
+Maldives,MDV,urban,3
+American Samoa,ASM,urban,2
+Angola,AGO,urban,3
+Barbados,BRB,urban,3
+Spain,ESP,urban,3
+Benin,BEN,urban,3
+Bosnia and Herzegovina,BIH,urban,3
+Albania,ALB,urban,3
+Brazil,BRA,urban,4
+Cambodia,KHM,urban,3
+Morocco,MAR,urban,3
+Mozambique,MOZ,urban,3
+Tanzania,TZA,urban,3
+Bermuda,BMU,urban,3
+Chile,CHL,urban,4
+China,CHN,urban,5
+Nepal,NPL,urban,3
+New Zealand,NZL,urban,4
+Colombia,COL,urban,4
+Cook Islands,,urban,2
+North Macedonia,MKD,urban,3
+Croatia,HRV,urban,3
+Panama,PAN,urban,2
+Dominican Republic,DOM,urban,4
+Ecuador,ECU,urban,2
+Egypt,,urban,4
+Peru,PER,urban,2
+France,FRA,urban,4
+Equatorial Guinea,GNQ,urban,2
+Eswatini,SWZ,urban,2
+Bulgaria,BGR,urban,3
+San Marino,SMR,urban,3
+Finland,FIN,urban,4
+Sri Lanka,LKA,urban,4
+Senegal,SEN,urban,3
+Singapore,SGP,urban,5
+Slovenia,SVN,urban,3
+Malta,MLT,urban,3
+Guyana,GUY,urban,3
+Vietnam,,urban,2
+India,IND,urban,4
+Hungary,HUN,urban,4
+Monaco,MCO,urban,5
+Taiwan,,urban,4
+New Caledonia,NCL,urban,3
+Kenya,KEN,urban,4
+Lesotho,LSO,urban,2
+Qatar,QAT,urban,5
+Kazakhstan,KAZ,urban,4
+Laos,,urban,2
+Lithuania,LTU,urban,3
+Montenegro,MNE,urban,3
+Malaysia,MYS,urban,3
+Mauritius,MUS,urban,3
+Oman,OMN,urban,2
+South Africa,ZAF,urban,4
+Moldova,MDA,urban,3
+Suriname,SUR,urban,3
+Thailand,THA,urban,2
+United Kingdom,GBR,urban,2
+Nicaragua,NIC,urban,3
+Puerto Rico,PRI,urban,4
+Paraguay,PRY,urban,3
+Philippines,PHL,urban,4
+Switzerland,CHE,urban,4
+Portugal,PRT,urban,4
+Sierra Leone,SLE,urban,2
+Quebec,,urban,3
+Réunion,,urban,3
+Romania,ROU,urban,3
+Saint Lucia,,urban,3
+São Tomé and Príncipe,,urban,2
+Seychelles,SYC,urban,2
+Ukraine,UKR,urban,4
+Madagascar,MDG,urban,3
+Togo,TGO,urban,3
+Trinidad and Tobago,TTO,urban,4
+Tunisia,TUN,urban,3
+Argentina,ARG,urban,1
+U.S. Virgin Islands,,urban,2
+Turkmenistan,TKM,urban,3
+Uzbekistan,UZB,urban,3
+Bangladesh,BGD,urban,3
+Kyrgyzstan,,urban,3
+Palau,PLW,urban,2
+Grenada,GRD,urban,2
+Papua New Guinea,PNG,urban,2
+Malawi,MWI,urban,3
+Venezuela,,urban,3
+Bhutan,BTN,urban,2
+Pakistan,PAK,urban,4
+Czech Republic,,urban,2
+Saint Kitts and Nevis,,urban,2
+Solomon Islands,SLB,urban,2
+Costa Rica,CRI,urban,1
+Tonga,TON,urban,2
+Vanuatu,VUT,urban,2
+Turks and Caicos,,urban,2
+Tajikistan,TJK,urban,2
+Austria,AUT,urban,5
+Azerbaijan,AZE,urban,4
+Belarus,BLR,urban,3
+Bolivia,BOL,urban,3
+Burundi,BDI,urban,2
+Cameroon,CMR,urban,3
+Cape Verde,,urban,2
+Kosovo,XKX,urban,3
+Serbia,SRB,urban,4
+Cyprus,CYP,urban,4
+Cuba,CUB,urban,3
+Dominica,DMA,urban,2
+Estonia,EST,urban,4
+Gabon,GAB,urban,3
+Ivory Coast,,urban,3
+Luxembourg,LUX,urban,4
+Latvia,LVA,urban,4
+Mongolia,MNG,urban,3
+Republic of the Congo,,urban,3
+Rwanda,RWA,urban,3
+Samoa,WSM,urban,2
+Uganda,UGA,urban,3
+Bahrain,BHR,urban,4
+Uruguay,URY,urban,4
+Comoros,COM,urban,2
+French Polynesia,PYF,urban,3
+Gambia,,urban,2
+Guatemala,GTM,urban,3
+United Arab Emirates,ARE,urban,5
+El Salvador,SLV,urban,3
+Ghana,GHA,urban,3
+French Guiana,,urban,2
+Slovakia,,urban,3
+Hong Kong,,urban,5
+Belize,BLZ,urban,3
+Zimbabwe,ZWE,urban,3
+Russia,,urban,3
+Tuvalu,TUV,urban,1
+Iran,,urban,4
+Kuwait,KWT,urban,4
+Denmark,DNK,urban,4
+Botswana,BWA,urban,2
+Italy,ITA,wellness,3
+Fiji,FJI,wellness,4
+Canada,CAN,wellness,4
+Mexico,MEX,wellness,3
+Indonesia,IDN,wellness,3
+Greenland,GRL,wellness,2
+Namibia,NAM,wellness,3
+Jamaica,JAM,wellness,3
+Greece,GRC,wellness,3
+Georgia,GEO,wellness,3
+Germany,DEU,wellness,3
+Australia,AUS,wellness,3
+Japan,JPN,wellness,3
+Netherlands,NLD,wellness,3
+Myanmar,MMR,wellness,2
+Sweden,SWE,wellness,3
+United States,USA,wellness,3
+Norway,NOR,wellness,3
+Belgium,BEL,wellness,3
+Iceland,ISL,wellness,4
+South Korea,,wellness,4
+Turkey,,wellness,3
+Ireland,IRL,wellness,3
+Zambia,ZMB,wellness,3
+Poland,POL,wellness,3
+Jordan,JOR,wellness,2
+Maldives,MDV,wellness,4
+American Samoa,ASM,wellness,3
+Angola,AGO,wellness,2
+Barbados,BRB,wellness,4
+Spain,ESP,wellness,3
+Benin,BEN,wellness,2
+Bosnia and Herzegovina,BIH,wellness,3
+Albania,ALB,wellness,3
+Brazil,BRA,wellness,3
+Cambodia,KHM,wellness,2
+Morocco,MAR,wellness,3
+Mozambique,MOZ,wellness,3
+Tanzania,TZA,wellness,3
+Bermuda,BMU,wellness,4
+Chile,CHL,wellness,3
+China,CHN,wellness,3
+Nepal,NPL,wellness,3
+New Zealand,NZL,wellness,3
+Colombia,COL,wellness,3
+Cook Islands,,wellness,4
+North Macedonia,MKD,wellness,2
+Croatia,HRV,wellness,3
+Panama,PAN,wellness,3
+Dominican Republic,DOM,wellness,3
+Ecuador,ECU,wellness,4
+Egypt,,wellness,3
+Peru,PER,wellness,2
+France,FRA,wellness,3
+Equatorial Guinea,GNQ,wellness,2
+Eswatini,SWZ,wellness,3
+Bulgaria,BGR,wellness,3
+San Marino,SMR,wellness,2
+Finland,FIN,wellness,4
+Sri Lanka,LKA,wellness,3
+Senegal,SEN,wellness,3
+Singapore,SGP,wellness,4
+Slovenia,SVN,wellness,3
+Malta,MLT,wellness,3
+Guyana,GUY,wellness,3
+Vietnam,,wellness,3
+India,IND,wellness,3
+Hungary,HUN,wellness,5
+Monaco,MCO,wellness,3
+Taiwan,,wellness,3
+New Caledonia,NCL,wellness,3
+Kenya,KEN,wellness,3
+Lesotho,LSO,wellness,2
+Qatar,QAT,wellness,4
+Kazakhstan,KAZ,wellness,3
+Laos,,wellness,4
+Lithuania,LTU,wellness,3
+Montenegro,MNE,wellness,3
+Malaysia,MYS,wellness,3
+Mauritius,MUS,wellness,3
+Oman,OMN,wellness,3
+South Africa,ZAF,wellness,3
+Moldova,MDA,wellness,2
+Suriname,SUR,wellness,3
+Thailand,THA,wellness,3
+United Kingdom,GBR,wellness,3
+Nicaragua,NIC,wellness,3
+Puerto Rico,PRI,wellness,3
+Paraguay,PRY,wellness,2
+Philippines,PHL,wellness,3
+Switzerland,CHE,wellness,4
+Portugal,PRT,wellness,3
+Sierra Leone,SLE,wellness,2
+Quebec,,wellness,3
+Réunion,,wellness,3
+Romania,ROU,wellness,3
+Saint Lucia,,wellness,4
+São Tomé and Príncipe,,wellness,3
+Seychelles,SYC,wellness,4
+Ukraine,UKR,wellness,3
+Madagascar,MDG,wellness,2
+Togo,TGO,wellness,2
+Trinidad and Tobago,TTO,wellness,3
+Tunisia,TUN,wellness,3
+Argentina,ARG,wellness,3
+U.S. Virgin Islands,,wellness,3
+Turkmenistan,TKM,wellness,2
+Uzbekistan,UZB,wellness,3
+Bangladesh,BGD,wellness,2
+Kyrgyzstan,,wellness,2
+Palau,PLW,wellness,3
+Grenada,GRD,wellness,4
+Papua New Guinea,PNG,wellness,2
+Malawi,MWI,wellness,2
+Venezuela,,wellness,2
+Bhutan,BTN,wellness,4
+Pakistan,PAK,wellness,3
+Czech Republic,,wellness,2
+Saint Kitts and Nevis,,wellness,3
+Solomon Islands,SLB,wellness,2
+Costa Rica,CRI,wellness,3
+Tonga,TON,wellness,3
+Vanuatu,VUT,wellness,4
+Turks and Caicos,,wellness,4
+Tajikistan,TJK,wellness,2
+Austria,AUT,wellness,4
+Azerbaijan,AZE,wellness,3
+Belarus,BLR,wellness,2
+Bolivia,BOL,wellness,3
+Burundi,BDI,wellness,2
+Cameroon,CMR,wellness,2
+Cape Verde,,wellness,3
+Kosovo,XKX,wellness,2
+Serbia,SRB,wellness,3
+Cyprus,CYP,wellness,3
+Cuba,CUB,wellness,2
+Dominica,DMA,wellness,4
+Estonia,EST,wellness,3
+Gabon,GAB,wellness,2
+Ivory Coast,,wellness,2
+Luxembourg,LUX,wellness,3
+Latvia,LVA,wellness,3
+Mongolia,MNG,wellness,2
+Republic of the Congo,,wellness,2
+Rwanda,RWA,wellness,3
+Samoa,WSM,wellness,3
+Uganda,UGA,wellness,2
+Bahrain,BHR,wellness,3
+Uruguay,URY,wellness,3
+Comoros,COM,wellness,2
+French Polynesia,PYF,wellness,4
+Gambia,,wellness,2
+Guatemala,GTM,wellness,3
+United Arab Emirates,ARE,wellness,5
+El Salvador,SLV,wellness,2
+Ghana,GHA,wellness,3
+French Guiana,,wellness,2
+Slovakia,,wellness,3
+Hong Kong,,wellness,3
+Belize,BLZ,wellness,3
+Zimbabwe,ZWE,wellness,2
+Russia,,wellness,2
+Tuvalu,TUV,wellness,2
+Iran,,wellness,3
+Kuwait,KWT,wellness,3
+Denmark,DNK,wellness,3
+Botswana,BWA,wellness,3
